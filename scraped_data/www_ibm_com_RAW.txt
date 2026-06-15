@@ -1,0 +1,170 @@
+--- PAGE D'ACCUEIL : IBM ---
+
+⚠️ DIRECTIVE DE CIBLAGE (APOLLO) ⚠️
+ADRESSE CIBLE : USA
+Instructions : L'utilisateur recherche spécifiquement cette entité régionale. Ignore le siège mondial global et focalise-toi sur les données (revenus, adresse, filiale) de CETTE localisation.
+
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+cs.ns1p.net, www-api.ibm.com, hybrid-cloud-widgets-production.s3.us.cloud-object-storage.appdomain.cloud, visitor-service-eu-central-1.tealiumiq.com, d2c7xlmseob604.cloudfront.net, www.ibm.com, consent.trustarc.com, web-chat.global.assistant.watson.appdomain.cloud, www.redditstatic.com, www.clarity.ms, tags.tiqcdn.com, scripts.clarity.ms, assets.adobedtm.com, 1.www.s81c.com, cloud.ibm.com, www.googletagmanager.com, munchkin.marketo.net, scripts.demandbase.com, rum.hlx.page, cdn.id5-sync.com
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+content-*, page-*, cmp-*, new-*, earth-*, short-*, theme-*, productive-*, text-*, leadspace-*, cds-*, expressive-*, enhanced-*, lead-*, cms-*, target-*, c4d-*, newsfeed__pagination-*, table-*, tile-*, ibmcom-*, image-*, mbox-*, logo-*, nested-*, statistic-*, aem-*, promotional-*, add-*, heading-*
+===================================
+--- MATCHES REGEX CLASSIQUES ---
+Marketo, Google Tag Manager
+
+IBM
+Support What's new
+- Overview Resolve product issues with self-service tools
+- Community Share knowledge in a collaborative environment to unlock innovation
+- Developer Access digital resources, code samples and code trials
+- Documentation Understand, develop and deploy our products with comprehensive technical resources
+- IBM Cloud platform Access subject matter experts and content to address questions and issues about IBM Cloud
+- Implementation Drive better business outcomes with an experienced team of IBM product experts
+- Training Develop your skills with premiere educational offerings and credentials
+- Technology Lifecycle Services Elevate your support experience with a holistic approach to data center management across your IT environment
+My IBM
+Log in
+Think 2026 is almost here
+Explore the session catalog and register today
+#
+Agentic, trusted, orchestrated
+Enterprises are racing to meet rising expectations, but agentic AI delivers impact only when it’s trusted, orchestrated and connected. Build on that foundation and turn insight into enterprise‑wide performance.
+Master customer intent
+Scale productivity with AI
+Latest News
+IBM RELEASES FIRST-QUARTER RESULTS
+IBM Introduces Industry Solutions for AI Powered Experience Orchestration with Adobe
+How IBM Quantum is Enabling Healthcare and Biology Research
+IBM and the University of Illinois Urbana-Champaign Expand Discovery Accelerator Institute to Advance AI and Quantum Computing
+IBM Announces New Cybersecurity Measures to Help Enterprises Confront Agentic Attacks
+Open Source, After Mythos
+IBM to Announce First-Quarter 2026 Financial Results
+First-Ever ‘Masters at Madison Square Park’ Watch Party Tee’d Up for April 9-12
+##### Recommended for you
+Services
+Unlock the full value of agentic AI with Adobe and IBM
+News
+Turn scattered data into seamless, loyalty‑building experiences with AI orchestration
+Insight
+Transform your sales workflow with connected, scalable AI automation
+Guide
+Get the 2026 Buyer's Guide for IBM's AI agents and assistants
+##
+Smarter business. Real impact.
+-
+-
+-
+-
+### IBM
+IBM unlocked USD 4.5 billion—and counting—in productivity gains through AI, hybrid cloud, automation and consulting expertise. The  goal wasn’t just to transform. It was to create a blueprint for enterprise-wide productivity using AI, hybrid cloud, and automation, along with strategic partner technologies and our consulting expertise.
+USD 4.5 Billion
+productivity gains unlocked over three years
+15K
+AI agents proposed by employees during the 2025 IBM watsonx Challenge
+Discover how IBM increased productivity with AI and innovation
+### US Open
+To help the USTA stay on the cutting edge of customer experience, IBM Consulting® works side by side with the USTA digital team to transform a massive volume and variety of US Open data into content and insight that informs and engages fans.
+14M
+World-class digital experiences for more than 14 million fans around the globe
+7M
+IBM captures and analyzes more than 7 million data points throughout the tournament
+Explore how the US Open is becoming a smarter business
+### Pfizer
+Pfizer needed the ability to scale up to run large SAP workloads. To accomplish this goal, the company selected the IBM® Power® solution as its mission-critical server platform for SAP applications and their supporting databases, as well as related business systems for track and trace, invoicing and more.
+93%
+database reduction from SAP ECC 6.0 to SAP S/4HANA
+20%
+cost avoidance forecasted for new projects
+Explore how Pfizer is digitally transforming to help save lives
+### Scuderia Ferrari HP
+The Ferrari brand is fueled by a relentless drive to innovate. They’re constantly evolving, testing new ideas and striving for peak performance. It’s this shared value of continuous innovation that makes the collaboration between Ferrari and IBM so powerful. To make that vision a reality, the F1 team partnered with IBM Consulting® to completely reimagine their mobile app.
+2x
+increase in daily active users
+35%
+increase in average time spent in-app
+Learn how Ferrari puts race day in your pocket
+IBM Technology Summit | 30 April 2026, 12:00 PM ET (11:00 AM CT)
+Join our session and learn how AI‑driven experiences transform mainframe efficiency and fuel organizational growth
+Register now
+##
+Enterprise technology
+From next-generation AI to cutting-edge  software , our deep expertise across industries can help you reinvent how your business works in the age of AI.
+AI productivity
+Automate work and drive smarter decisions with intelligent agents and applications
+Data management
+Unify and govern your data to power trusted, real‑time AI across the enterprise
+Security and governance
+Unify security, compliance and resilience to protect your most critical data​ and scale with confidence
+Integration and resilience
+Build a connected, resilient foundation for the agentic enterprise
+Hybrid infrastructure management
+Modernize and manage hybrid cloud with confidence
+AI models
+Get started with cost-efficient AI models, tailored for business and optimized for scale
+Analytics
+Support data-driven decisions for your business
+Consulting
+Engage with IBM Consulting® to design, build and operate high-performing businesses
+Training for what's next
+##
+Training for what's next
+Professional training
+Explore flexible courses and certifications to deepen your skills and prepare for new challenges.
+Strengthen your expertise
+Foundational skills
+Develop essential skills, unlock new possibilities and get ready for the next stage of your career.
+Start shaping tomorrow
+Student pathways
+Elevate your career readiness with learning paths and courses on the skills shaping tomorrow’s jobs.
+Begin your success journey
+##
+Stay connected
+Products
+Consulting services
+Industries
+Case studies
+Financing
+Research
+LinkedIn
+X
+Instagram
+YouTube
+Podcasts
+Business partners
+Documentation
+Events
+Newsletters
+Support
+TechXchange community
+Overview
+Careers
+Investor relations
+Leadership
+Newsroom
+Security, privacy and trust
+United States — English
+Contact IBM
+Privacy
+Terms of use
+Accessibility
+Latest News
+IBM RELEASES FIRST-QUARTER RESULTS
+IBM Introduces Industry Solutions for AI Powered Experience Orchestration with Adobe
+How IBM Quantum is Enabling Healthcare and Biology Research
+IBM and the University of Illinois Urbana-Champaign Expand Discovery Accelerator Institute to Advance AI and Quantum Computing
+IBM Announces New Cybersecurity Measures to Help Enterprises Confront Agentic Attacks
+Open Source, After Mythos
+IBM to Announce First-Quarter 2026 Financial Results
+First-Ever ‘Masters at Madison Square Park’ Watch Party Tee’d Up for April 9-12
+IBM web domains
+ibm.com, ibm.org, ibm-zcouncil.com, insights-on-business.com, jazz.net, mobilebusinessinsights.com, promontory.com, proveit.com, ptech.org, s81c.com, securityintelligence.com, skillsbuild.org, softlayer.com, storagecommunity.org, think-exchange.com, thoughtsoncloud.com, alphaevents.webcasts.com, ibm-cloud.github.io, ibmbigdatahub.com, bluemix.net, mybluemix.net, ibm.net, ibmcloud.com, galasa.dev, blueworkslive.com, swiss-quantum.ch, blueworkslive.com, cloudant.com, ibm.ie, ibm.fr, ibm.com.br, ibm.co, ibm.ca, community.watsonanalytics.com, datapower.com, skills.yourlearning.ibm.com, bluewolf.com, carbondesignsystem.com, openliberty.io About cookies on this site Our websites require some cookies to function properly (required). In addition, other cookies may be used with your consent to analyze site usage, improve the user experience and for advertising. For more information, please review your  options. By visiting our website, you agree to our processing of information as described in IBM’s privacy statement .  To provide a smooth navigation, your cookie preferences will be shared across the IBM web domains listed  here .
+# Chat window
+Return to assistant
+#### Powered by IBM watsonx
+IBM watsonx is powered by the latest AI models to intelligently process conversations and provide help whenever and wherever you may need it. Restart conversation Close the chat window
+#### Powered by IBM watsonx
+IBM watsonx is powered by the latest AI models to intelligently process conversations and provide help whenever and wherever you may need it. Restart conversation Close the chat window The chat window has been closed

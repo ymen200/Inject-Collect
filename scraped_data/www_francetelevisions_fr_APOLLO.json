@@ -1,0 +1,345 @@
+{
+    "identity": {
+        "domain": {
+            "value": "francetelevisions.fr",
+            "confidence": 1.0,
+            "source": "www.francetelevisions.fr",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.09,
+                "evidence_density": 0.83
+            }
+        },
+        "name": {
+            "value": "France Télévisions",
+            "confidence": 1.0,
+            "source": "Le site du groupe France Télévisions, premier média audiovisuel français",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.6,
+                "evidence_density": 0.25
+            }
+        },
+        "industry": {
+            "value": "Audiovisuel / Médias",
+            "confidence": 1.0,
+            "source": "premier média audiovisuel français",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.48,
+                "evidence_density": 0.59
+            }
+        },
+        "founded_year": {
+            "value": null,
+            "confidence": 0.2,
+            "source": null,
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.8,
+                "evidence_density": 1.0
+            }
+        },
+        "short_description": {
+            "value": "Premier média audiovisuel français de service public, proposant des chaînes nationales, des antennes locales et des plateformes de streaming.",
+            "confidence": 0.95,
+            "source": "premier média audiovisuel français... Avec des plateformes numériques, des chaînes nationales, des antennes locales",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.26,
+                "evidence_density": 1.23
+            }
+        },
+        "seo_description": {
+            "value": "Le site du groupe France Télévisions, premier média audiovisuel français",
+            "confidence": 0.9,
+            "source": "--- PAGE D'ACCUEIL : Le site du groupe France Télévisions, premier média audiovisuel français ---",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.05,
+                "evidence_density": 0.74
+            }
+        }
+    },
+    "performance": {
+        "annual_revenue": {
+            "value": null,
+            "confidence": 0.3,
+            "source": "Le texte mentionne '500 millions d'euros investis' mais pas le revenu total annuel exact.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.21,
+                "evidence_density": 0.04
+            }
+        },
+        "fiscal_year_end": {
+            "value": "Décembre",
+            "confidence": 0.6,
+            "source": "Déduction basée sur 'RAPPORT ANNUEL FINANCIER 2025' et cycle standard français.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.46,
+                "evidence_density": 0.1
+            }
+        },
+        "total_funding": {
+            "value": "Financements publics",
+            "confidence": 0.95,
+            "source": "Le budget de France Télévisions est constitué de financements publics votés par le Parlement",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.59,
+                "evidence_density": 0.22
+            }
+        },
+        "estimated_num_employees": {
+            "value": "3000+",
+            "confidence": 0.7,
+            "source": "3000 journalistes en métropole, en outre-mer et dans le monde",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.58,
+                "evidence_density": 0.08
+            }
+        },
+        "latest_funding_stage": {
+            "value": "Publicly Funded / State-owned",
+            "confidence": 0.95,
+            "source": "financements publics votés par le Parlement",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.67,
+                "evidence_density": 0.67
+            }
+        },
+        "annual_revenue_USD": {
+            "value": null,
+            "confidence": 0.2,
+            "source": "The source text mentions an investment of 500 million euros in production, but does not state the total consolidated annual revenue.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.14,
+                "evidence_density": 0.03
+            }
+        }
+    },
+    "contact_social": {
+        "linkedin_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "twitter_url": {
+            "value": "https://x.com/francetele",
+            "confidence": 0.98,
+            "source": "HTML direct + validation page",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.75,
+                "evidence_density": 0.83
+            }
+        },
+        "facebook_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "phone": {
+            "value": null,
+            "confidence": 0.1,
+            "source": null,
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.9,
+                "evidence_density": 1.0
+            }
+        }
+    },
+    "hierarchy": {
+        "is_subsidiary": {
+            "value": false,
+            "confidence": 0.9,
+            "source": "Le site du groupe France Télévisions (Siège/Groupe)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.72,
+                "evidence_density": 0.1
+            }
+        },
+        "parent_company": {
+            "value": "État Français",
+            "confidence": 0.9,
+            "source": "financements publics votés par le Parlement",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.76,
+                "evidence_density": 0.3
+            }
+        },
+        "num_suborganizations": {
+            "value": "130+",
+            "confidence": 0.8,
+            "source": "plus de 130 implantations en régions",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.65,
+                "evidence_density": 0.11
+            }
+        },
+        "subsidiaries_list": {
+            "value": [
+                "France Info",
+                "France 2",
+                "Réseau des 1ère",
+                "france.tv"
+            ],
+            "confidence": 0.95,
+            "source": "France Info, le premier site d'info... Ravi de vous retrouver sur France 2... Réseau des 1ère... france.tv",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.37,
+                "evidence_density": 0.56
+            }
+        }
+    },
+    "location_detailed": {
+        "raw_address": {
+            "value": "7 Esplanade Henri France, Paris, France",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE fournie dans les instructions",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.71,
+                "evidence_density": 0.91
+            }
+        },
+        "city": {
+            "value": "Paris",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.67,
+                "evidence_density": 0.38
+            }
+        },
+        "country": {
+            "value": "France",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.68,
+                "evidence_density": 0.46
+            }
+        }
+    },
+    "technologies": [
+        {
+            "name": "Microsoft IIS 4.0",
+            "category": "Web Server",
+            "confidence": 0.99,
+            "source": "server: Microsoft IIS 4.0",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.18,
+                "evidence_density": 0.68
+            }
+        },
+        {
+            "name": "Didomi",
+            "category": "Consent Management Platform",
+            "confidence": 0.99,
+            "source": "sdk.privacy-center.org / didomi-*",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.68,
+                "evidence_density": 0.18
+            }
+        },
+        {
+            "name": "AT Internet (Piano)",
+            "category": "Analytics",
+            "confidence": 0.99,
+            "source": "tag.aticdn.net",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.57,
+                "evidence_density": 1.36
+            }
+        },
+        {
+            "name": "TagCommander",
+            "category": "Tag Management",
+            "confidence": 0.99,
+            "source": "cdn.tagcommander.com",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.24,
+                "evidence_density": 0.6
+            }
+        },
+        {
+            "name": "Elfsight",
+            "category": "Widgets",
+            "confidence": 0.95,
+            "source": "static.elfsight.com",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.36,
+                "evidence_density": 0.42
+            }
+        },
+        {
+            "name": "Slick",
+            "category": "Slider JS",
+            "confidence": 0.9,
+            "source": "slick-*",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.07,
+                "evidence_density": 0.71
+            }
+        }
+    ],
+    "funding_events": [],
+    "keywords": {
+        "value": "Audiovisuel, Service Public, Information, Streaming, Cinéma, Documentaires, France Télévisions, Médias",
+        "confidence": 0.9,
+        "source": "premier média audiovisuel français... première plateforme de streaming gratuite... premier soutien au cinéma français",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.47,
+            "evidence_density": 0.87
+        }
+    },
+    "data_quality_score": {
+        "value": 0.78,
+        "confidence": 1.0,
+        "source": "Evaluation based on complete identity, hierarchy, and technology stacks, offset by missing financial figures and incomplete social media links.",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.99,
+            "evidence_density": 0.03
+        }
+    },
+    "market_intelligence": {
+        "competitors": [
+            "TF1",
+            "M6",
+            "Canal+",
+            "ARTE",
+            "Netflix"
+        ]
+    }
+}

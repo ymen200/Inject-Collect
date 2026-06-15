@@ -1,0 +1,355 @@
+--- PAGE D'ACCUEIL : Lidl, ça vaut le coup. En supermarché et en ligne. ---
+
+⚠️ DIRECTIVE DE CIBLAGE (APOLLO) ⚠️
+ADRESSE CIBLE : 2 Rue de Hanovre, Chatenay-Malabry, France
+Instructions : L'utilisateur recherche spécifiquement cette entité régionale. Ignore le siège mondial global et focalise-toi sur les données (revenus, adresse, filiale) de CETTE localisation.
+
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+server: myracloud
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+www.lidl.fr, cdn.cookielaw.org
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+optanon-*, theme-*, nuxt-*, n-*, one-*, won-*, start-*, m-*, s-*, screen-*, d-*, AStartPage__Section-*, ux-*, ods-*, category-*, block-*, APageRoot__Section-*, ATeaserSlider-*, APlayPauseButton-*, APlayPauseButton__Icon-*, AMarketingTeaser-*, AMarketingTeaser__Content-*, AMarketingTeaser__BlockAlignmentContent-*, ASrcsetVideo__poster-*, AWonSectionHead-*, tab-*, navigation-*, AHeroStageButton-*, AHeroStage__Body-*, ABaseContentTile__top-*
+===================================
+--- MATCHES REGEX CLASSIQUES ---
+Google Analytics
+
+Lidl, ça vaut le coup. En supermarché et en ligne.
+- Promotions
+- Maison & Aménagement
+- Cuisine & Ménage
+- Bricolage & Jardinage
+- Sports & Loisirs
+- Mode & Accessoires
+- Bébé, Enfant & Jouets
+- Alimentation & Boissons
+La Cour d’Appel de Paris, par jugement en date du 4 juillet 2025, ordonne à la SNC Lidl de publier le texte suivant :
+DÉCLARE recevable la demande relative à la protection du secret des affaires de la SNC Lidl,
+DIT que l’accès à la pièce n° 29, produite par la SNC Lidl, correspondant à l’attestation du commissaire aux comptes, relative aux charges nettes de publicité télévisuelle sur la période allant du 1er janvier 2017 au 31 mai 2021, communiquée au tribunal de commerce de Paris dans le cadre d’une note en délibéré, sera restreint sous sa version confidentielle à la Cour,
+INFIRME le jugement en ses dispositions soumises à la Cour,
+STATUANT À NOUVEAU,
+Y AJOUTANT,
+DIT que la SNC Lidl a engagé sa responsabilité civile à l’égard de la SASU ITM Alimentaire International en raison d’actes de concurrence déloyale,
+CONDAMNE la SNC Lidl à payer à la SASU ITM Alimentaire International la somme de 43.364.409 € en réparation de son préjudice,
+FAIT INJONCTION à la SNC Lidl de s’abstenir de diffuser des spots publicitaires à la télévision pour des produits assortis d’un prix sans assurer leur disponibilité pendant une durée de quinze semaines dans l’ensemble de ses magasins,
+DIT que cette interdiction sera assortie d’une astreinte de 10.000 € par infraction constatée, caractérisée par la diffusion au cours d’une journée sur une chaîne de télévision d’un spot publicitaire qui ne respecterait pas cette interdiction, dans les quinze jours suivant la signification du présent arrêt,
+ORDONNE, aux frais de la SNC Lidl, la publication du dispositif du présent arrêt :
+- sur le site internet www.LIDL.fr, en première page d’accueil du site LIDL.fr visible dès l’arrivée sur le site en police de caractère ARIAL 12 pendant une durée de deux mois,
+- sur les pages éditées par Lidl France sur les réseaux sociaux Facebook https://www.facebook.com/LIDLfrance, X https://x.com/lidlfrance?lang=en et Instagram https://www.instagram.com/LIDLfrance/?hl=fr, visible dès l’arrivée sur lesdites pages en police de caractère ARIAL 12 pendant une durée de deux mois,
+CONDAMNE la SNC Lidl aux dépens de première instance et d'appel,
+CONDAMNE la SNC Lidl à payer à la SASU ITM Alimentaire International la somme de 100.000 € sur le fondement de l'article 700 du code de procédure civile,
+Rejette le surplus des demandes de la SASU ITM Alimentaire International.
+-
+-
+-
+-
+-
+# Les bonnes affaires de la semaine
+- En ligne Fête des pères : -20% avec Lidl plus !
+- En ligne Jardinage : nos produits à batterie
+- En ligne Préparez-vous à vibrer !
+- En ligne Mode été : -30% de remise avec Lidl Plus
+- En ligne Jouets : jusqu'à 44% sur une sélection de jouets
+- En ligne Vos essentiels pour un été imbattable !
+- En ligne Tout votre équipement jardin !
+- En ligne Nos coupons de la semaine !
+- Du lundi 08/06 au 14/06 Notre sélection mode et accessoires à petit prix !
+- Du lundi 08/06 au 14/06 Notre sélection cuisine et ménage !
+- Du lundi 08/06 au 14/06 Votre intérieur à prix Lidl !
+- Du lundi 08/06 au 14/06 Des produits Sports & Loisirs !
+- Du lundi 08/06 au 14/06 Vos essentiels pour bricoler et jardiner !
+- Du lundi 08/06 au 14/06 Nos articles pour les plus petits !
+- Du 08/06 au 14/06 Le meilleur de Lidl Plus !
+- Du lundi 08/06 au 14/06 Fruits et légumes frais
+- Du lundi 08/06 au 14/06 Viandes, volailles et poissons
+- Du lundi 08/06 au 14/06 Pains et viennoiseries
+- Du lundi 08/06 au 14/06 Moins Cher cette semaine 🔥
+- Jeudi 11/06 Offres Flash ⚡
+- Jeudi 11/06 Italiamo : la dolce vita à chaque bouchée !
+- Le jeudi 11/06 L'été imbattable chez Lidl
+- Jeudi 11/06 Les Plantes & Fleurs
+- En ligne Fête des pères : -20% avec Lidl plus !
+- Du lundi 15/06 au 21/06 Vos essentiels auto/moto, bricolage er jardinage !
+- Du lundi 15/06 au 21/06 Notre sélection cuisine et ménage !
+- Du lundi 15/06 au 21/06 Nos produits sports et loisirs de la semaine
+- Du lundi 15/06 au 21/06 Pour équiper votre maison
+- Du lundi 15/06 au 21/06 La mode pour tous
+- Du lundi 15/06 au 21/06 Une sélection d'articles pour les petits !
+- Du 15/06 au 21/06 Le meilleur de Lidl Plus !
+- Du lundi 15/06 au 21/06 Viandes, volailles et poissons
+- Du lundi 15/06 au 21/06 Pains et viennoiseries
+- Du lundi 15/06 au 21/06 Moins Cher cette semaine 🔥
+- Le jeudi 18/06 Vivez le match jusque dans votre cuisine !
+- Le jeudi 18/06 Destination gourmande avec Lidl !
+- Jeudi 18/06 Offres flash à ne pas manquer ⚡
+- Jeudi 18/06 Saveurs d'Asie
+- Jeudi 18/06 Les Plantes & Fleurs Deals du jour !
+4 h
+23 min
+56 s
+Autres produits Autres produits
+- Ponceuse à bande PBSD 900 A2, 900 W Rendered: 2026-06-12T14:08:05.000Z 3.9/5 (100) 3.9 de 5 étoiles (100 total des évaluations) PARKSIDE® Ponceuse à bande PBSD 900 A2, 900 W 44.99 € -33% 29.99€
+- Machine à popcorn Rendered: 2026-06-14T12:12:44.000Z 2.9/5 (10) 2.9 de 5 étoiles (10 total des évaluations) SILVERCREST® Machine à popcorn 29.99 € -16% 24.99€
+- Crêpière, 1500 W Rendered: 2026-06-10T07:26:49.000Z 4.4/5 (39) 4.4 de 5 étoiles (39 total des évaluations) SILVERCREST® Crêpière, 1500 W 29.99 € -33% 19.99€
+- Set de badminton Rendered: 2026-06-11T09:40:25.000Z 4.3/5 (6) 4.3 de 5 étoiles (6 total des évaluations) CRIVIT Set de badminton 9.99 € -30% 6.99€
+- Perceuse-visseuse sans fil et 17 accessoires + batterie + chargeur, 12 V Rendered: 2026-06-14T12:57:23.000Z 4.8/5 (108) 4.8 de 5 étoiles (108 total des évaluations) PARKSIDE® Perceuse-visseuse sans fil et 17 accessoires + batterie + chargeur, 12 V 34.99 € -28% 24.99€
+## Toutes nos offres pour préparer votre jardin :
+- Barbecue et Grill Vos indispensables pour vos barbecues entre amis et famille !
+- Mobilier de jardin Découvrez un large choix de mobilier et salon de jardin
+- Cultiver son jardin Vos essentiels pour faire pousser vos plantes et votre potager.
+- Outils sur batterie Mobile et Performant
+- Outils & machines à essence Des machines puissantes et autonomes
+- Outils électriques Coup de propre dans votre jardin !
+- Outils manuels Pour entretenir votre jardin
+## Profitez des beaux jours avec les indispensables de cette saison ! 💐
+- Préparez vos looks d'été Vêtements femme, homme et enfants
+- Balades en vélo Profitez des beaux jours
+- Profitez de votre extérieur ! Salons de jardin, bains de soleil et fauteuils... à prix Lidl !
+- Course à pied Prêt(e)s à relever des défis ?
+- Cuisiner pour les beaux jours Pour se préparer des bons petits plats de saison
+- Profitez de la nature ! Tous vos équipements camping !
+- Tous les indispensables bébé Comment bien préparer l'arrivée de bébé ?
+- Décorations au Naturel Pour un style chaleureux et bohème chic
+## Bricolage & Jardinage avec PARKSIDE :
+- Tout pour l'entretien de votre jardin ! Découvrez les produits PARKSIDE
+- L'atelier de vos rêves chez vous Créez votre atelier avec PARKSIDE
+- Un système de batterie pour plus de 70 appareils Pleine puissance pour réaliser vos travaux
+- Découvrez Parkside Performance Notre gamme pour les professionnels
+- PARKSIDE - A vous de jouer ! Découvrez toute la gamme PARKSIDE
+## Sports & Loisirs avec CRIVIT :
+- Sport nautiques Paddle, kayak et matériel de plongée...
+- Vélos Vélos, accessoires et vêtements...
+- Course à pied Vêtements, chaussures et montres connectées
+- Randonnées & Camping Tentes, équipements et sacs à dos...
+- Loisirs & sport d'équipe Raquettes, balles et pêche...
+- Fitness & Yoga Haltères, poids et tapis de fitness...
+- Sport d'hiver Vêtements de ski, masques et casques de ski..
+## Cuisine & Ménage avec SILVERCREST :
+- Appareils de cuisine Tous vos indispensables du quotidien
+- Cuisiner & pâtisser Robots cuisine, mixeurs et tous ustensiles...
+- Nettoyage de la maison Aspirateurs, nettoyeurs vapeur, balais...
+- Café & Thé Machines à café et bouilloires..
+- Art de la table Vaisselles, couverts et saladiers...
+- Rangement & Organisation Boîtes de rangement et boîtes de conservation
+## Découvrez encore plus d'offres :
+Rendered: 2026-06-14T15:51:49.000Z Lot de 3 organiseurs de réfrigérateur Lot de 3 organiseurs de réfrigérateur €10.99 Rendered: 2026-06-14T15:51:49.000Z Lot de 3 organiseurs de réfrigérateur Lot de 3 organiseurs de réfrigérateur €8.99 Rendered: 2026-06-14T15:51:49.000Z Lot de 3 organisateurs de réfrigérateur Lot de 3 organisateurs de réfrigérateur €4.99 Rendered: 2026-06-14T16:25:15.000Z Lot de 3 organisateurs de réfrigérateur Lot de 3 organisateurs de réfrigérateur €6.99 Total : 31.96 Ajouter tous les produits au panier Plus malin au quotidien, tout simplement Lot de 3 organisateurs de réfrigérateur Rendered: 2026-06-07T22:04:10.000Z Lot de 3 organisateurs de réfrigérateur 6.99 Lot de 3 organisateurs de réfrigérateur Rendered: 2026-06-07T22:04:22.000Z Lot de 3 organisateurs de réfrigérateur 4.99 Lot de 3 organiseurs de réfrigérateur Rendered: 2026-06-07T22:05:07.000Z Lot de 3 organiseurs de réfrigérateur 8.99 Lot de 3 organiseurs de réfrigérateur Rendered: 2026-06-07T22:04:50.000Z Lot de 3 organiseurs de réfrigérateur 10.99
+## Nos recommandations
+-
+-
+-
+## Découvrez encore plus chez Lidl :
+- Menu de la semaine à prix Lidl Découvrez nos 7 recettes à moins de 30€ !
+- Blog : Tutos & Conseils Retrouvez tous nos articles sur les produits Lidl !
+- L'univers Monsieur Cuisine Tout ce qu'il faut savoir sur cet appareil multifonction !
+- Guide & Sélection de Jouets Trouver le cadeau idéal par âge pour un enfant
+- Mode : Guide des tailles Trouver la taille de vêtements qui vous convient
+- Abonnez-vous à notre Newsletter Découvrez nos promotions et exclusivités !
+- Lidl sur WhatsApp ! Recevez chaque semaine votre prospectus sur votre mobile !
+## Découvrez toutes les avantages de Lidl Plus
+- Des COUPONS de réduction à activer sur Lidl Plus pour bénéficier des réductions.
+- Des OFFRES exclusives appliquées directement après le scan de votre carte.
+- Tous les CATALOGUES en ligne avec les offres du moment à portée de main.
+- Collectez des POINTS LIDL à chaque passage en caisse.
+- Des CARTES À GRATTER pour tenter de gagner des coupons de réduction exclusifs.
+- Vos LISTES DE COURSES directement sur Lidl Plus pour gagner du temps.
+- Les SUPERMARCHÉS et HORAIRES retrouvez facilement toutes les infos de votre supermarché.
+- Vos TICKETS DE CAISSE numériques Conservez une vue d’ensemble sur vos achats.
+- Nos BORNES DE RECHARGE pour recharger votre véhicule électrique durant vos courses.
+## Rappels produits !
+Pour en savoir plus sur les rappels produits cliquez ici
+## Lidl, ça vaut le coup.
+Cuisine Mixeurs & blenders Machines à café Bouilloires Appareil de mise sous vide Boîtes de conservation Matériel de cuisson Monsieur Cuisine Robots de cuisine Jardinage Tondeuses à gazon Équipements pour le jardin Coupe-bordures Équipements pour l'arrosage Taille-haies & sécateurs Appareils de nettoyage Composteurs Batteries & chargeurs Sport Course à pied Vélos Vélos électriques Équipements camping Vêtements de sport Planches de stand-up paddle Équipements pour la pêche Sport de raquette Maison Mobilier de jardin Moustiquaires Parasols & pare-vues Rangement & boîtes de rangement Matelas Linge de lit Aspirateurs Rideaux et stores Mode Vêtements Femme Pulls Femme Vestes & Manteaux femme Chaussures Femme Vêtements Homme Pulls Homme Vestes & Manteaux Homme Chaussures Homme Enfants Jouets en bois Jeux de construction Combinaisons bébé Vestes bébé Vêtements enfants Chaussures enfants Équipements bébé Chambres bébé & enfant
+## LIDL, ça vaut le coup. En supermarché et dans votre boutique en ligne
+Votre supermarché LIDL possède tout ce dont vous avez besoin : courses du quotidien, préparatifs pour vos évènements ou simplement les derniers ingrédients qui manquent pour votre prochaine recette. Retrouvez vos
+produits alimentaires dans votre supermarché, à des prix avantageux et profitez d'offres exclusives.
+Pour vous aider dans votre organisation et faire de nombreuses économies, nous vous informons régulièrement des promotions grâce à nos
+catalogues Lidl .
+Faites encore plus d'
+économie avec Lidl Plus , votre carte de fidélité Lidl 100% digitale, vous retrouverez de nombreux coupons de réductions, des offres exclusives et bien plus encore…
+Dans votre boutique en ligne LIDL, vous trouverez les dernières offres sur l'ensemble de nos produits :
+mode ,
+bricolage & jardinage ,
+cuisine ,
+maison ,
+bébé & enfant et bien plus encore.
+Profitez des
+offres coupons Lidl Plus ainsi que nos
+promotions régulières sur des produits du quotidien.
+Bénéficiez d’ offres promotionnelles quotidiennes ainsi que lors de nos opérations incontournables de l’année, comme les
+Soldes , le
+Black Friday , les
+French Days ou pour acheter vos
+cadeaux de Noël pas chers !
+A chacun son shopping, il y en a pour tous les goûts et pour tous les budgets sur Lidl.fr !
+Quels que soient les produits que vous choisissez, votre commande arrivera confortablement chez vous.
+C'est la garantie d'une livraison rapide et sécurisée , à domicile ou dans un de nos points de retrait Mondial Relay à travers toute la France. Profitez de notre
+Click & Collect en locker Lidl .
+Produits du quotidien,
+décoration ,
+jouets ,
+puériculture ,
+vêtements de sport ,
+hygiène et beauté : les bonnes affaires sont sur Lidl.fr.
+N’hésitez pas à consulter les avis produits et à parcourir nos conseils et astuces en découvrant l'
+univers du Blog by Lidl.fr pour vous assurer de faire le bon choix.
+## Toujours une nouvelle expérience dans votre supermarché LIDL
+Vous recherchez des offres et des promotions intéressantes ? Faites confiance à LIDL, avec près de 1 600 supermarchés en France, vous pourrez réaliser tous vos achats à des prix avantageux où que vous soyez ! Pendant vos vacances, vous pourrez conserver vos habitudes d'achats et retrouver vos produits LIDL préférés, au même prix.
+LIDL garantit les mêmes prix partout en France !
+Tout le monde y trouve son bonheur. Que vous soyez célibataire, en colocation ou en famille, LIDL vous offre un large choix de produits pour vos petits-déjeuners, pique-niques et dîners entre amis. Si vous cherchez des nouvelles recettes, rendez-vous immédiatement sur
+lidl-recettes.fr , plus de 4 100 délicieuses recettes vous y attendent ! Vous pouvez réaliser votre liste de courses en ligne et y trouver tous les ingrédients dans votre supermarché LIDL .
+## Meilleures offres, conditions et droit de retour de 30 jours
+Dans votre boutique en ligne LIDL, vous trouverez les offres de la semaine et vous pourrez les commander directement ! Notre conseil,
+abonnez-vous à notre newsletter et soyez informé de toutes les offres, des promotions et profiter de réductions .
+En faisant vos achats dans votre boutique en ligne LIDL, vous avez le contrôle total de vos dépenses. Si un article ne vous convient pas, vous pouvez le renvoyer facilement et gratuitement dans les 30 jours . Si vous avez des questions sur nos produits, votre commande ou la livraison,
+notre service clients est disponible pour vous aider .
+L'ensemble des produits LIDL est à votre disposition 24 heures sur 24 dans votre boutique en ligne. Vous pouvez prendre tout votre temps pour faire votre sélection, qu'il s'agisse de nouveaux vêtements, de décoration pour votre salon, ou simplement de vous laisser inspirer par les offres du moment. LIDL vous accompagne partout : avec notre application mobile Lidl Plus , vous pouvez consulter notre catalogue et être informé des dernières nouveautés. Vous ne raterez plus aucune offre !
+## Avant de continuer : Traitement de vos données à caractère personnel
+En tant qu' exploitant des sites web Lidl et de l’application Lidl , nous traitons vos données sur nos sites internes et notre application (désignées collectivement par « services Lidl ») à l’aide de différentes technologies permettant de stocker et d’accéder à des informations sur votre appareil. Certaines de ces technologies sont techniquement nécessaires au bon fonctionnement du service. D’autres sont utilisées uniquement avec votre consentement notamment pour activer des préférences utilisateur, établir des statistiques ou vous proposer de la publicité personnalisée sur les services Lidl ou en dehors. Si vous êtes inscrit au programme Lidl Plus, les données relatives à vos achats en magasin pourront également être utilisées à ces mêmes fins.
+Si vous consentez à l’utilisation de vos données à des fins de publicité personnalisée, et que vous créez un compte Lidl Plus ou vous connectez à un compte existant, nous ainsi que notre partenaire Criteo S.A. pourrons générer un identifiant en ligne spécifique à partir de l’adresse e-mail que vous aurez fournie. Cet identifiant nous permettra de vous reconnaître sur des services exploités par des tiers et de vous proposer des publicités personnalisées. Pour cela, votre adresse e-mail sera préalablement chiffrée (hachée) et pourra être associée à d’autres identifiants, y compris ceux attribués par Criteo S.A.
+Sous réserve de votre consentement, des publicités ciblées basées sur vos centres d’intérêt (par exemple si vous avez consulté un produit ou l’avez ajouté à votre panier sans finaliser l’achat) pourront également s’afficher sur plusieurs de vos appareils. Cette personnalisation repose sur la reconnaissance de votre adresse e-mail hachée et, le cas échéant, d’autres identifiants utilisés par Criteo S.A.
+Dans la section « PERSONNALISER » , vous avez la possibilité de sélectionner précisément les finalités de traitement que vous autorisez et d’accéder à des informations détaillées sur l’utilisation de vos données.
+En cliquant sur « TOUT REFUSER » , seules les technologies strictement nécessaires au fonctionnement du site seront utilisées.
+En cliquant sur « TOUT ACCEPTER » , vous consentez à l’ensemble des traitements décrits ci-dessus.
+Pour en savoir plus sur l’utilisation de vos données à caractère personnel, notamment sur la durée de conservation de vos données et sur les droits dont vous disposez (comme le droit de retirer votre consentement à tout moment, avec effet pour l’avenir), veuillez consultez notre Politique de confidentialité . Les mentions légales sont disponibles ici.
+## Définir l'étendue du consentement
+Vous pouvez consentir de manière personnalisée au traitement de vos données à caractère personnel, en fonction des finalités et fonctionnalités indiqués ci-dessous. En développant chaque catégorie, vous obtiendrez des informations détaillées sur les technologies utilisées ainsi que sur les traitements de données associés. Pour en savoir plus sur l’utilisation de vos données à caractère personnel, notamment sur la durée de conservation de vos données et sur les droits dont vous disposez (comme le droit de retirer votre consentement à tout moment, avec effet pour l’avenir), veuillez consultez notre Politique de confidentialité .
+### Gérer les préférences de consentement
+#### Techniquement nécessaire
+Toujours actif
+Les cookies strictement nécessaires sont les cookies ou technologies indispensables au bon fonctionnement de nos services (sites web et applications). Sans eux, certaines fonctionnalités ne seraient pas accessibles.
+Par exemple, ils permettent :
+d’afficher correctement le site (langue, police, couleurs, etc.) ;
+de fournir les fonctionnalités que vous avez demandées ;
+de mémoriser vos préférences (notamment vos choix en matière de cookies) ;
+de sauvegarder votre session ou vos identifiants de connexion ;
+de remplir automatiquement votre panier lors de vos achats en ligne ;
+etc.
+#### Préférences
+Préférences
+Les cookies de préférence nous permettent de prendre en compte vos préférences réelles ou supposées afin d’optimiser l’utilisation de nos services.
+Par exemple, si vous quittez le site interne avant d’avoir finalisé votre commande, nous pouvons enregistrer les articles dans votre panier. Nous pouvons également éviter de vous proposer des produits indisponibles dans votre région.
+#### Statistiques
+Statistiques
+Les cookies statistiques nous permettent de produire des statistiques pseudonymisées, parfois sur plusieurs appareils, sur l’utilisation de nos services, afin de les adapter au mieux aux besoins des utilisateurs.
+Ces cookies nous aident à comprendre à quelle fréquence, de quelle manière et par quels types d’utilisateurs nos services sont utilisés, afin de les améliorer et de mieux les adapter aux besoins réels des utilisateurs.
+#### Marketing
+Marketing
+Ces technologies nous permettent, ainsi qu’à d’autres responsables du traitement, de vous proposer, ainsi qu’à d’autres utilisateurs, des contenus publicitaires adaptés sur nos services ou ceux de partenaires tiers (sites web, applications, réseaux sociaux).
+Ces cookies marketing reposent sur l’analyse de votre comportement pseudonymisé et permettent de mesurer l’efficacité de nos campagnes marketing.
+Votre comportement d’utilisation peut également être suivi sur différents sites, navigateurs ou appareils à l’aide d’un identifiant unique (User ID).
+### Liste des cookies
+- checkbox label label Consent Leg.Interest checkbox label label checkbox label label checkbox label label
+
+
+--- PAGE STRATÉGIQUE : https://www.lidl.fr/c/informations-legales/s10076359 ---
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+server: myracloud
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+www.lidl.fr, cdn.cookielaw.org
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+optanon-*, theme-*, nuxt-*, n-*, one-*, won-*, s-*, m-*, screen-*, d-*, APageRoot__Wrapper-*, APageRoot__Sections-*, APageRoot__SectionWrapper-*, ATheContent__Section-*, ATheSectionHead-*, ods-*, ATheSectionHead__Headline-*, ATheContentPageCardList-*, ATheContentPageCardList__Item-*, block-*, footer__flaps-*, footer__link-*, footer__flap-*, footer__sr-*, footer__trustbar-*, footer__icon-*, footer__accordion-*, footer__textblock-*, footer__content-*, footer__badge-*
+===================================
+Informations Légales
+## Informations Légales
+-
+-
+-
+## Avant de continuer : Traitement de vos données à caractère personnel
+En tant qu' exploitant des sites web Lidl et de l’application Lidl , nous traitons vos données sur nos sites internes et notre application (désignées collectivement par « services Lidl ») à l’aide de différentes technologies permettant de stocker et d’accéder à des informations sur votre appareil. Certaines de ces technologies sont techniquement nécessaires au bon fonctionnement du service. D’autres sont utilisées uniquement avec votre consentement notamment pour activer des préférences utilisateur, établir des statistiques ou vous proposer de la publicité personnalisée sur les services Lidl ou en dehors. Si vous êtes inscrit au programme Lidl Plus, les données relatives à vos achats en magasin pourront également être utilisées à ces mêmes fins.
+Si vous consentez à l’utilisation de vos données à des fins de publicité personnalisée, et que vous créez un compte Lidl Plus ou vous connectez à un compte existant, nous ainsi que notre partenaire Criteo S.A. pourrons générer un identifiant en ligne spécifique à partir de l’adresse e-mail que vous aurez fournie. Cet identifiant nous permettra de vous reconnaître sur des services exploités par des tiers et de vous proposer des publicités personnalisées. Pour cela, votre adresse e-mail sera préalablement chiffrée (hachée) et pourra être associée à d’autres identifiants, y compris ceux attribués par Criteo S.A.
+Sous réserve de votre consentement, des publicités ciblées basées sur vos centres d’intérêt (par exemple si vous avez consulté un produit ou l’avez ajouté à votre panier sans finaliser l’achat) pourront également s’afficher sur plusieurs de vos appareils. Cette personnalisation repose sur la reconnaissance de votre adresse e-mail hachée et, le cas échéant, d’autres identifiants utilisés par Criteo S.A.
+Dans la section « PERSONNALISER » , vous avez la possibilité de sélectionner précisément les finalités de traitement que vous autorisez et d’accéder à des informations détaillées sur l’utilisation de vos données.
+En cliquant sur « TOUT REFUSER » , seules les technologies strictement nécessaires au fonctionnement du site seront utilisées.
+En cliquant sur « TOUT ACCEPTER » , vous consentez à l’ensemble des traitements décrits ci-dessus.
+Pour en savoir plus sur l’utilisation de vos données à caractère personnel, notamment sur la durée de conservation de vos données et sur les droits dont vous disposez (comme le droit de retirer votre consentement à tout moment, avec effet pour l’avenir), veuillez consultez notre Politique de confidentialité . Les mentions légales sont disponibles ici.
+## Définir l'étendue du consentement
+Vous pouvez consentir de manière personnalisée au traitement de vos données à caractère personnel, en fonction des finalités et fonctionnalités indiqués ci-dessous. En développant chaque catégorie, vous obtiendrez des informations détaillées sur les technologies utilisées ainsi que sur les traitements de données associés. Pour en savoir plus sur l’utilisation de vos données à caractère personnel, notamment sur la durée de conservation de vos données et sur les droits dont vous disposez (comme le droit de retirer votre consentement à tout moment, avec effet pour l’avenir), veuillez consultez notre Politique de confidentialité .
+### Gérer les préférences de consentement
+#### Techniquement nécessaire
+Toujours actif
+Les cookies strictement nécessaires sont les cookies ou technologies indispensables au bon fonctionnement de nos services (sites web et applications). Sans eux, certaines fonctionnalités ne seraient pas accessibles.
+Par exemple, ils permettent :
+d’afficher correctement le site (langue, police, couleurs, etc.) ;
+de fournir les fonctionnalités que vous avez demandées ;
+de mémoriser vos préférences (notamment vos choix en matière de cookies) ;
+de sauvegarder votre session ou vos identifiants de connexion ;
+de remplir automatiquement votre panier lors de vos achats en ligne ;
+etc.
+#### Préférences
+Préférences
+Les cookies de préférence nous permettent de prendre en compte vos préférences réelles ou supposées afin d’optimiser l’utilisation de nos services.
+Par exemple, si vous quittez le site interne avant d’avoir finalisé votre commande, nous pouvons enregistrer les articles dans votre panier. Nous pouvons également éviter de vous proposer des produits indisponibles dans votre région.
+#### Statistiques
+Statistiques
+Les cookies statistiques nous permettent de produire des statistiques pseudonymisées, parfois sur plusieurs appareils, sur l’utilisation de nos services, afin de les adapter au mieux aux besoins des utilisateurs.
+Ces cookies nous aident à comprendre à quelle fréquence, de quelle manière et par quels types d’utilisateurs nos services sont utilisés, afin de les améliorer et de mieux les adapter aux besoins réels des utilisateurs.
+#### Marketing
+Marketing
+Ces technologies nous permettent, ainsi qu’à d’autres responsables du traitement, de vous proposer, ainsi qu’à d’autres utilisateurs, des contenus publicitaires adaptés sur nos services ou ceux de partenaires tiers (sites web, applications, réseaux sociaux).
+Ces cookies marketing reposent sur l’analyse de votre comportement pseudonymisé et permettent de mesurer l’efficacité de nos campagnes marketing.
+Votre comportement d’utilisation peut également être suivi sur différents sites, navigateurs ou appareils à l’aide d’un identifiant unique (User ID).
+### Liste des cookies
+- checkbox label label Consent Leg.Interest checkbox label label checkbox label label checkbox label label
+
+
+--- PAGE STRATÉGIQUE : https://www.lidl.fr/c/informations-clients/s10017545 ---
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+server: myracloud
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+www.lidl.fr, cdn.cookielaw.org
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+optanon-*, theme-*, nuxt-*, n-*, one-*, won-*, s-*, m-*, screen-*, d-*, APageRoot__Wrapper-*, APageRoot__Sections-*, APageRoot__SectionWrapper-*, ATheContent__Section-*, ATheSectionHead-*, ods-*, ATheSectionHead__Headline-*, ATheContentPageCardList-*, ATheContentPageCardList__Item-*, block-*, footer__flaps-*, footer__link-*, footer__flap-*, footer__sr-*, footer__trustbar-*, footer__icon-*, footer__accordion-*, footer__textblock-*, footer__content-*, footer__badge-*
+===================================
+Informations Clients
+## Informations Clients
+-
+-
+-
+## Avant de continuer : Traitement de vos données à caractère personnel
+En tant qu' exploitant des sites web Lidl et de l’application Lidl , nous traitons vos données sur nos sites internes et notre application (désignées collectivement par « services Lidl ») à l’aide de différentes technologies permettant de stocker et d’accéder à des informations sur votre appareil. Certaines de ces technologies sont techniquement nécessaires au bon fonctionnement du service. D’autres sont utilisées uniquement avec votre consentement notamment pour activer des préférences utilisateur, établir des statistiques ou vous proposer de la publicité personnalisée sur les services Lidl ou en dehors. Si vous êtes inscrit au programme Lidl Plus, les données relatives à vos achats en magasin pourront également être utilisées à ces mêmes fins.
+Si vous consentez à l’utilisation de vos données à des fins de publicité personnalisée, et que vous créez un compte Lidl Plus ou vous connectez à un compte existant, nous ainsi que notre partenaire Criteo S.A. pourrons générer un identifiant en ligne spécifique à partir de l’adresse e-mail que vous aurez fournie. Cet identifiant nous permettra de vous reconnaître sur des services exploités par des tiers et de vous proposer des publicités personnalisées. Pour cela, votre adresse e-mail sera préalablement chiffrée (hachée) et pourra être associée à d’autres identifiants, y compris ceux attribués par Criteo S.A.
+Sous réserve de votre consentement, des publicités ciblées basées sur vos centres d’intérêt (par exemple si vous avez consulté un produit ou l’avez ajouté à votre panier sans finaliser l’achat) pourront également s’afficher sur plusieurs de vos appareils. Cette personnalisation repose sur la reconnaissance de votre adresse e-mail hachée et, le cas échéant, d’autres identifiants utilisés par Criteo S.A.
+Dans la section « PERSONNALISER » , vous avez la possibilité de sélectionner précisément les finalités de traitement que vous autorisez et d’accéder à des informations détaillées sur l’utilisation de vos données.
+En cliquant sur « TOUT REFUSER » , seules les technologies strictement nécessaires au fonctionnement du site seront utilisées.
+En cliquant sur « TOUT ACCEPTER » , vous consentez à l’ensemble des traitements décrits ci-dessus.
+Pour en savoir plus sur l’utilisation de vos données à caractère personnel, notamment sur la durée de conservation de vos données et sur les droits dont vous disposez (comme le droit de retirer votre consentement à tout moment, avec effet pour l’avenir), veuillez consultez notre Politique de confidentialité . Les mentions légales sont disponibles ici.
+## Définir l'étendue du consentement
+Vous pouvez consentir de manière personnalisée au traitement de vos données à caractère personnel, en fonction des finalités et fonctionnalités indiqués ci-dessous. En développant chaque catégorie, vous obtiendrez des informations détaillées sur les technologies utilisées ainsi que sur les traitements de données associés. Pour en savoir plus sur l’utilisation de vos données à caractère personnel, notamment sur la durée de conservation de vos données et sur les droits dont vous disposez (comme le droit de retirer votre consentement à tout moment, avec effet pour l’avenir), veuillez consultez notre Politique de confidentialité .
+### Gérer les préférences de consentement
+#### Techniquement nécessaire
+Toujours actif
+Les cookies strictement nécessaires sont les cookies ou technologies indispensables au bon fonctionnement de nos services (sites web et applications). Sans eux, certaines fonctionnalités ne seraient pas accessibles.
+Par exemple, ils permettent :
+d’afficher correctement le site (langue, police, couleurs, etc.) ;
+de fournir les fonctionnalités que vous avez demandées ;
+de mémoriser vos préférences (notamment vos choix en matière de cookies) ;
+de sauvegarder votre session ou vos identifiants de connexion ;
+de remplir automatiquement votre panier lors de vos achats en ligne ;
+etc.
+#### Préférences
+Préférences
+Les cookies de préférence nous permettent de prendre en compte vos préférences réelles ou supposées afin d’optimiser l’utilisation de nos services.
+Par exemple, si vous quittez le site interne avant d’avoir finalisé votre commande, nous pouvons enregistrer les articles dans votre panier. Nous pouvons également éviter de vous proposer des produits indisponibles dans votre région.
+#### Statistiques
+Statistiques
+Les cookies statistiques nous permettent de produire des statistiques pseudonymisées, parfois sur plusieurs appareils, sur l’utilisation de nos services, afin de les adapter au mieux aux besoins des utilisateurs.
+Ces cookies nous aident à comprendre à quelle fréquence, de quelle manière et par quels types d’utilisateurs nos services sont utilisés, afin de les améliorer et de mieux les adapter aux besoins réels des utilisateurs.
+#### Marketing
+Marketing
+Ces technologies nous permettent, ainsi qu’à d’autres responsables du traitement, de vous proposer, ainsi qu’à d’autres utilisateurs, des contenus publicitaires adaptés sur nos services ou ceux de partenaires tiers (sites web, applications, réseaux sociaux).
+Ces cookies marketing reposent sur l’analyse de votre comportement pseudonymisé et permettent de mesurer l’efficacité de nos campagnes marketing.
+Votre comportement d’utilisation peut également être suivi sur différents sites, navigateurs ou appareils à l’aide d’un identifiant unique (User ID).
+### Liste des cookies
+- checkbox label label Consent Leg.Interest checkbox label label checkbox label label checkbox label label

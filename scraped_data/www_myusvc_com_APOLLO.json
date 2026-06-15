@@ -1,0 +1,318 @@
+{
+    "identity": {
+        "domain": {
+            "value": "myusvc.com",
+            "confidence": 1.0,
+            "source": "© Copyright 2017 myusvc.com",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.46,
+                "evidence_density": 0.37
+            }
+        },
+        "name": {
+            "value": "United States Veteran Corps",
+            "confidence": 1.0,
+            "source": "United States Veteran Corps: Cary, NC",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.16,
+                "evidence_density": 0.73
+            }
+        },
+        "industry": {
+            "value": "Non-profit Organization Management",
+            "confidence": 0.9,
+            "source": "Our Creed... The US Veterans Corps was an idea that was based on the experiences that Ft. Bragg & Camp Lejeune Veterans had while volunteering",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.7,
+                "evidence_density": 0.24
+            }
+        },
+        "founded_year": {
+            "value": "2009",
+            "confidence": 0.7,
+            "source": "USO Show (we produced the 2009 event and televised it to the Middle East)",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.6,
+                "evidence_density": 0.05
+            }
+        },
+        "short_description": {
+            "value": "Non-profit organization providing support to veterans through housing projects, disaster relief, and youth programs.",
+            "confidence": 0.9,
+            "source": "Operation Coming Home provides custom Hero Homes for troops... Toys For Lil’ Troops provides toys to the children",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.62,
+                "evidence_density": 1.03
+            }
+        },
+        "seo_description": {
+            "value": null,
+            "confidence": 0.1,
+            "source": null,
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.9,
+                "evidence_density": 1.0
+            }
+        }
+    },
+    "performance": {
+        "annual_revenue": {
+            "value": null,
+            "confidence": 0.1,
+            "source": "No financial figures found in the provided text for the Fuquay Varina entity.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.0,
+                "evidence_density": 0.05
+            }
+        },
+        "fiscal_year_end": {
+            "value": null,
+            "confidence": 0.1,
+            "source": null,
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.9,
+                "evidence_density": 1.0
+            }
+        },
+        "total_funding": {
+            "value": null,
+            "confidence": 0.1,
+            "source": null,
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.9,
+                "evidence_density": 1.0
+            }
+        },
+        "estimated_num_employees": {
+            "value": null,
+            "confidence": 0.3,
+            "source": "Mentions volunteers and leadership roles (President, Deputy Director) but no specific employee count.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.24,
+                "evidence_density": 0.04
+            }
+        },
+        "latest_funding_stage": {
+            "value": "Non-Profit / Donations",
+            "confidence": 0.9,
+            "source": "Sponsorship and Partners / Donate",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.43,
+                "evidence_density": 0.67
+            }
+        },
+        "annual_revenue_USD": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Financial data unavailable in the provided document for the specific local operation center in Fuquay-Varina.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.07,
+                "evidence_density": 0.04
+            }
+        }
+    },
+    "contact_social": {
+        "linkedin_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "twitter_url": {
+            "value": "https://twitter.com/usvc",
+            "confidence": 0.6,
+            "source": "LLM validated by page check",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.4,
+                "evidence_density": 0.89
+            }
+        },
+        "facebook_url": {
+            "value": "https://www.facebook.com/share/1B8Zg28wsk/",
+            "confidence": 0.98,
+            "source": "HTML direct + validation page",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.81,
+                "evidence_density": 1.45
+            }
+        },
+        "phone": {
+            "value": null,
+            "confidence": 0.1,
+            "source": null,
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.9,
+                "evidence_density": 1.0
+            }
+        }
+    },
+    "hierarchy": {
+        "is_subsidiary": {
+            "value": false,
+            "confidence": 0.7,
+            "source": "Identified as the Operation Center for the organization.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.57,
+                "evidence_density": 0.09
+            }
+        },
+        "parent_company": {
+            "value": null,
+            "confidence": 0.1,
+            "source": null,
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.9,
+                "evidence_density": 1.0
+            }
+        },
+        "num_suborganizations": {
+            "value": 0,
+            "confidence": 0.5,
+            "source": null,
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.5,
+                "evidence_density": 0.25
+            }
+        },
+        "subsidiaries_list": {
+            "value": [],
+            "confidence": 0.5,
+            "source": null,
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.5,
+                "evidence_density": 0.5
+            }
+        }
+    },
+    "location_detailed": {
+        "raw_address": {
+            "value": "2538 Waco Commercial Court, Fuquay-Varina NC 27526",
+            "confidence": 1.0,
+            "source": "US Veterans Corps Operation Center 2538 Waco Commercial Court Fuquay-Varina NC 27526",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.27,
+                "evidence_density": 0.6
+            }
+        },
+        "city": {
+            "value": "Fuquay-Varina",
+            "confidence": 1.0,
+            "source": "Fuquay-Varina NC 27526",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.26,
+                "evidence_density": 0.59
+            }
+        },
+        "country": {
+            "value": "United States",
+            "confidence": 1.0,
+            "source": "United States Veteran Corps",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.35,
+                "evidence_density": 0.48
+            }
+        }
+    },
+    "technologies": [
+        {
+            "name": "Apache",
+            "category": "Web Server",
+            "confidence": 1.0,
+            "source": "server: Apache",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.4,
+                "evidence_density": 0.43
+            }
+        },
+        {
+            "name": "WordPress",
+            "category": "CMS",
+            "confidence": 0.95,
+            "source": "MATCHES REGEX CLASSIQUES: WordPress",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.54,
+                "evidence_density": 0.26
+            }
+        },
+        {
+            "name": "Facebook Connect",
+            "category": "Social Media Plugin",
+            "confidence": 0.99,
+            "source": "connect.facebook.net",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.38,
+                "evidence_density": 0.8
+            }
+        },
+        {
+            "name": "Effigy Designs",
+            "category": "Agency/Development",
+            "confidence": 0.9,
+            "source": "Web Design by Effigy Designs",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.23,
+                "evidence_density": 0.5
+            }
+        }
+    ],
+    "funding_events": [],
+    "keywords": {
+        "value": "Veteran Support, Hero Homes, Disaster Relief, Toys For Lil' Troops, Rescue Ruck, Funeral Honors, Tactical Caisson Unit",
+        "confidence": 0.9,
+        "source": "Missions page program list",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.79,
+            "evidence_density": 4.54
+        }
+    },
+    "data_quality_score": {
+        "value": 0.65,
+        "confidence": 0.9,
+        "source": "Strong identification of physical location, leadership, and mission programs, but lacks quantitative financial and workforce metrics.",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.89,
+            "evidence_density": 0.03
+        }
+    },
+    "market_intelligence": {
+        "competitors": [
+            "Wounded Warrior Project",
+            "Homes For Our Troops",
+            "Team Rubicon",
+            "Toys for Tots",
+            "Gary Sinise Foundation"
+        ]
+    }
+}

@@ -1,0 +1,333 @@
+{
+    "identity": {
+        "domain": {
+            "value": "heinekenfrance.fr",
+            "confidence": 1.0,
+            "source": "https://www.heinekenfrance.fr/",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.28,
+                "evidence_density": 0.57
+            }
+        },
+        "name": {
+            "value": "HEINEKEN FRANCE",
+            "confidence": 1.0,
+            "source": "Le Site institutionnel HEINEKEN France (le « Site ») accessible via l’adresse www.heinekenfrance.fr appartient à HEINEKEN FRANCE, Société par Actions Simplifiée",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.83,
+                "evidence_density": 0.09
+            }
+        },
+        "industry": {
+            "value": "Brasseur & Distributeur",
+            "confidence": 0.95,
+            "source": "HEINEKEN FRANCE : UN BRASSEUR & UN DISTRIBUTEUR ENGAGÉ DANS LES TERRITOIRES",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.48,
+                "evidence_density": 0.31
+            }
+        },
+        "founded_year": {
+            "value": null,
+            "confidence": 0.3,
+            "source": "Information non explicitement mentionnée (seul le numéro RCS 328 730 759 est fourni)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.21,
+                "evidence_density": 0.05
+            }
+        },
+        "short_description": {
+            "value": "Brasseur et distributeur de bières engagé dans le développement durable et l'impact positif territorial.",
+            "confidence": 0.9,
+            "source": "En tant que brasseur et distributeur , nous sommes parfaitement conscients que notre activité a aussi un impact sur notre écosystème, tant sur le plan environnemental qu’économique et social.",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.47,
+                "evidence_density": 0.54
+            }
+        },
+        "seo_description": {
+            "value": "HEINEKEN FRANCE : UN BRASSEUR & UN DISTRIBUTEUR ENGAGÉ DANS LES TERRITOIRES",
+            "confidence": 0.95,
+            "source": "HEINEKEN FRANCE : UN BRASSEUR & UN DISTRIBUTEUR ENGAGÉ DANS LES TERRITOIRES",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.05,
+                "evidence_density": 1.0
+            }
+        }
+    },
+    "performance": {
+        "annual_revenue": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Seul le capital social (14 625 100 Euros) est mentionné, pas le revenu annuel.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.1,
+                "evidence_density": 0.05
+            }
+        },
+        "fiscal_year_end": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Donnée absente du texte scrapé.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.17,
+                "evidence_density": 0.13
+            }
+        },
+        "total_funding": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Donnée absente du texte scrapé.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.17,
+                "evidence_density": 0.13
+            }
+        },
+        "estimated_num_employees": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Donnée absente du texte scrapé.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.17,
+                "evidence_density": 0.13
+            }
+        },
+        "latest_funding_stage": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Donnée absente du texte scrapé.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.17,
+                "evidence_density": 0.13
+            }
+        },
+        "annual_revenue_USD": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Aucune donnée de revenu annuel n'est présente dans les textes extraits ; seul le capital social (14 625 100 Euros) est mentionné.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.06,
+                "evidence_density": 0.03
+            }
+        }
+    },
+    "contact_social": {
+        "linkedin_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "twitter_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "facebook_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "phone": {
+            "value": "01 47 14 36 50",
+            "confidence": 1.0,
+            "source": "La Société est joignable au 01 47 14 36 50.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.51,
+                "evidence_density": 0.33
+            }
+        }
+    },
+    "hierarchy": {
+        "is_subsidiary": {
+            "value": true,
+            "confidence": 1.0,
+            "source": "informations relatif aux activités et aux marques du groupe HEINEKEN en France",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.9,
+                "evidence_density": 0.05
+            }
+        },
+        "parent_company": {
+            "value": "Heineken N.V.",
+            "confidence": 0.95,
+            "source": "Déduction basée sur 'groupe HEINEKEN en France'",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.62,
+                "evidence_density": 0.28
+            }
+        },
+        "num_suborganizations": {
+            "value": 3,
+            "confidence": 0.7,
+            "source": "Identification de brasseries et marques régionales spécifiques (Schiltigheim, La Valentine, Mons-en-Barœul via Pelforth)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.7,
+                "evidence_density": 0.01
+            }
+        },
+        "subsidiaries_list": {
+            "value": [
+                "Brasserie de Schiltigheim",
+                "Brasserie La Valentine",
+                "France Boissons (sous-entendu par le rôle de distributeur)"
+            ],
+            "confidence": 0.6,
+            "source": "Née en 1995 dans notre brasserie de Schiltigheim; brassée dans l'une des plus anciennes brasseries de Marseille, La Valentine",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.2,
+                "evidence_density": 0.94
+            }
+        }
+    },
+    "location_detailed": {
+        "raw_address": {
+            "value": "2 rue des Martinets, 92569 RUEIL MALMAISON",
+            "confidence": 1.0,
+            "source": "dont le siège social est 2 rue des Martinets, 92569 RUEIL MALMAISON",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.23,
+                "evidence_density": 0.63
+            }
+        },
+        "city": {
+            "value": "Rueil-Malmaison",
+            "confidence": 1.0,
+            "source": "92569 RUEIL MALMAISON",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.22,
+                "evidence_density": 0.71
+            }
+        },
+        "country": {
+            "value": "France",
+            "confidence": 1.0,
+            "source": "immatriculée au Registre du Commerce et des sociétés de Nanterre",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.89,
+                "evidence_density": 0.09
+            }
+        }
+    },
+    "technologies": [
+        {
+            "name": "WordPress",
+            "category": "CMS",
+            "confidence": 0.99,
+            "source": "wp-json, wp-*, page-*",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.72,
+                "evidence_density": 0.43
+            }
+        },
+        {
+            "name": "Apache",
+            "category": "Web Server",
+            "confidence": 0.99,
+            "source": "server: Apache/2.4.52 (Ubuntu)",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.66,
+                "evidence_density": 0.2
+            }
+        },
+        {
+            "name": "OneTrust",
+            "category": "Consent Management",
+            "confidence": 0.99,
+            "source": "cdn.cookielaw.org, onetrust-*, ot-*",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.62,
+                "evidence_density": 0.23
+            }
+        },
+        {
+            "name": "Ubuntu",
+            "category": "Operating System",
+            "confidence": 0.99,
+            "source": "server: Apache/2.4.52 (Ubuntu)",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.66,
+                "evidence_density": 0.2
+            }
+        },
+        {
+            "name": "Waycom",
+            "category": "Hosting",
+            "confidence": 1.0,
+            "source": "Le Site est hébergé par société WAYCOM, 5 Quai Marcel Dassault, 92150 Suresnes",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.86,
+                "evidence_density": 0.08
+            }
+        }
+    ],
+    "funding_events": [],
+    "keywords": {
+        "value": "Bière, Brasseur, Distributeur, Heineken, Desperados, Affligem, Pelforth, Fischer, Consommation Responsable, RSE",
+        "confidence": 0.9,
+        "source": "Analyse des rubriques Nos Marques et Engagements",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.67,
+            "evidence_density": 2.31
+        }
+    },
+    "data_quality_score": {
+        "value": 0.75,
+        "confidence": 0.9,
+        "source": "Excellente précision sur l'identité légale, l'adresse et les technologies, mais absence de données financières (revenu) et d'effectifs précis.",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.89,
+            "evidence_density": 0.03
+        }
+    },
+    "market_intelligence": {
+        "competitors": [
+            "Kronenbourg (Groupe Carlsberg)",
+            "AB InBev France",
+            "Brasserie Meteor",
+            "Bavaria (Royal Swinkels)",
+            "Warsteiner"
+        ]
+    }
+}

@@ -1,0 +1,140 @@
+--- PAGE D'ACCUEIL : Choisissez l'entreprise faite pour vous ---
+
+⚠️ DIRECTIVE DE CIBLAGE (APOLLO) ⚠️
+ADRESSE CIBLE : 8-10 Rue Saint-Fiacre, Paris, France
+Instructions : L'utilisateur recherche spécifiquement cette entité régionale. Ignore le siège mondial global et focalise-toi sur les données (revenus, adresse, filiale) de CETTE localisation.
+
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+link: </_next/static/chunks/0lgag9g8093r3.css>; rel=preload; as="style", </_next/static/chunks/0wppkpxh~bcc5.css>; rel=preload; as="style", </_next/static/chunks/091k8fkiqdvpa.css>; rel=preload; as="style", </_next/static/chunks/0pzt6mt-1rfzt.css>; rel=preload; as="style", </_next/static/chunks/0w64hjqs5izp0.css>; rel=preload; as="style", </_next/static/chunks/0pe1oj8.dmtxp.css>; rel=preload; as="style", </_next/static/chunks/186oaix34y.cl.css>; rel=preload; as="style", </_next/static/chunks/01jg_8x6dx_a~.css>; rel=preload; as="style", </_next/static/chunks/02tp31uztom8..css>; rel=preload; as="style", </_next/static/chunks/0kl5b-m7n6.z9.css>; rel=preload; as="style", </_next/static/chunks/0y4~bljtz37h-.css>; rel=preload; as="style"
+via: 1.1 f654ea506b494b2985bba724ba642aca.cloudfront.net (CloudFront)
+x-powered-by: Next.js
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+accounts.google.com, static.axept.io, www.welcometothejungle.com
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+bg-*, min-*, sc-*, ax-*, sr-*, layout-*, mt-*, md:mt-*, [&>header]:xxl:mx-*, [&>header]:xxl:w-*, items-*, overflow-*, transition-*, duration-*, ease-*, mb-*, max-*, opacity-*, _variant-*, _size-*, gap-*, name-*, w-*, justify-*, font-*, ml-*, md:py-*, py-*, md:px-*, px-*
+===================================
+--- MATCHES REGEX CLASSIQUES ---
+Next.js
+
+Choisissez l'entreprise faite pour vous Blah blah blah Cookie !
+Bon ok, ces cookies ne sont ni sucrés, ni chocolatés, ni moelleux.
+Ils nous permettent de mieux vous connaître et de vous proposer les contenus que vous allez adorer dévorer. Et ça, ça vaut tous les cookies du monde.
+Pour modifier vos préférences par la suite, cliquez sur le lien 'Gestion des cookies' situé en bas de page.
+Lire la politique de confidentialité Déclaration de cookies Voici pourquoi nous utilisons des cookies.
+- Cookies de fonctionnalités et strictement nécessaires
+- Annonces personnalisées
+- Visibilité du contenu
+- Mesures d'audience et amélioration produit Axeptio consent
+Plateforme de Gestion du Consentement : Personnalisez vos Options
+Notre plateforme vous permet d'adapter et de gérer vos paramètres de confidentialité, en garantissant la conformité avec les réglementations. Personnalisez vos préférences pour contrôler la manière dont vos informations sont manipulées.
+Il y a du nouveau par ici ! Décrivez vos envies, le matching sélectionne les jobs faits pour vous. En savoir plus
+## Ne cherchez plus n’importe quel job,
+trouvez votre place.
+Matchez avec le job fait pour vous dans le marketing. les ventes. le marketing.
+Trouver LE job Explorer les entreprises
+## Enfin une recherche d’emploi qui motive.
+Trouver LE job
+Vous cherchez le bon fit ?
+Matchez ! Parlez-nous de vous, de vos envies, et on s'occupe du reste. Plus de scrolling à l’infini : place aux jobs qui vous correspondent vraiment.
+Et si l’entreprise
+venait à vous  ?
+C’est désormais possible. Complétez votre profil pour attirer les jobs faits pour vous, mais surtout, les recruteur·euse·s qui cherchent quelqu’un comme vous.
+Envie de voir l’envers du décor ?
+Rentrez dans les coulisses. Photos des bureaux, vidéos des collègues, chiffres clés, valeurs : tout pour savoir si ça vous correspond avant même de postuler.
+Vous cherchez le bon fit ?
+Matchez ! Parlez-nous de vous, de vos envies, et on s'occupe du reste. Plus de scrolling à l’infini : place aux jobs qui vous correspondent vraiment.
+Et si l’entreprise
+venait à vous  ?
+C’est désormais possible. Complétez votre profil pour attirer les jobs faits pour vous, mais surtout, les recruteur·euse·s qui cherchent quelqu’un comme vous.
+Envie de voir l’envers du décor ?
+Rentrez dans les coulisses. Photos des bureaux, vidéos des collègues, chiffres clés, valeurs : tout pour savoir si ça vous correspond avant même de postuler.
+Trouver LE job
+## Choisissez l’entreprise faite pour vous.
+Découvrez l’histoire, les équipes, la culture de plus de 6000 entreprises : et choisissez celle qui vous correspond vraiment.
+Explorer les entreprises
+eXalt
+Entre 250 et 2000 salariés Paris Valbonne Intelligence artificielle / Machine Learning IT / Digital Cybersécurité Suivre
+Teractys
+Entre 15 et 50 salariés Nantes Logiciels EdTech AdTech / MarTech Suivre
+CAUSSÜN
+Marseille E-commerce Marketing / Communication Suivre
+Riverbank SA
+Entre 50 et 250 salariés Paris Banque FinTech / InsurTech Suivre
+Atelier COS
+Entre 50 et 250 salariés Paris Aménagement / Design Design Architecture Suivre
+Vous recrutez ? Découvrez nos solutions pour trouver les meilleurs talents.
+## Comme 500 000 personnes, trouvez aussi votre place.
+Commencez votre recherche sur Welcome to the Jungle dès aujourd’hui.
+L’histoire de Camille “Être valorisée pour ce qu'on réalise, sans avoir à quémander ou à faire campagne, ça c'est satisfaisant.”
+Chaque minute
+une offre d’emploi est publiée sur Welcome to the Jungle.
+4 500
+entreprises comptent sur nous pour trouver leur équipe en France, au Royaume-Uni, et aux États-Unis.
+82 %
+des candidat·e·s affirment que Welcome to the Jungle les a aidés à choisir la bonne entreprise, pas seulement le bon job.
+## Décrocher le job : mode d’emploi
+On vous accompagne, du premier CV au premier jour dans votre nouvelle équipe.
+### Postuler efficacement
+### Suivre les tendances de recrutement
+### Réussir son entretien
+### Préparer son arrivée
+## Entre les lignes
+Entre vie pro et vie perso : et si on changeait de perspective sur le monde du travail ?
+### Reprendre sa vie pro en main : le mode d'emploi
+Workers Job hunters
+### Nespresso France : quand la marque employeur a du corps et de l'arôme
+Decision-makers
+### La bonne résolution 2026 ? Redevenir sa priorité n°1
+Workers Job hunters
+### 5 peurs au travail et comment les surmonter
+Job hunters Workers
+
+
+--- PAGE STRATÉGIQUE : https://www.welcometothejungle.com/fr/pages/legal ---
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+via: 1.1 f654ea506b494b2985bba724ba642aca.cloudfront.net (CloudFront)
+x-powered-by: Express
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+www.googletagmanager.com, cdn.welcometothejungle.com, googleads.g.doubleclick.net, static.axept.io
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+sc-*, ax-*, sr-*, w-*, bg-*, top-*, z-*, md:py-*, py-*, md:px-*, px-*, items-*, justify-*, max-*, mx-*, gap-*, lg:w-*, grid-*, lg:grid-*, h-*, md:h-*, lg:h-*, _variant-*, _size-*, inline-*, name-*, wui-*, text-*, col-*, fill-*
+===================================
+Mentions légales Blah blah blah Cookie !
+Bon ok, ces cookies ne sont ni sucrés, ni chocolatés, ni moelleux.
+Ils nous permettent de mieux vous connaître et de vous proposer les contenus que vous allez adorer dévorer. Et ça, ça vaut tous les cookies du monde.
+Pour modifier vos préférences par la suite, cliquez sur le lien 'Gestion des cookies' situé en bas de page.
+Lire la politique de confidentialité Déclaration de cookies Voici pourquoi nous utilisons des cookies.
+- Cookies de fonctionnalités et strictement nécessaires
+- Annonces personnalisées
+- Visibilité du contenu
+- Mesures d'audience et amélioration produit Axeptio consent
+Plateforme de Gestion du Consentement : Personnalisez vos Options
+Notre plateforme vous permet d'adapter et de gérer vos paramètres de confidentialité, en garantissant la conformité avec les réglementations. Personnalisez vos préférences pour contrôler la manière dont vos informations sont manipulées.
+## Mentions légales
+## Editeur
+Les sites www.welcometothejungle.co et www.solutions.welcometothejungle.com sont édités par la société CORUSCANT, SAS au capital de 9 388,81 EUR.
+Nom commercial : Welcome to the Jungle
+8-10 rue Saint Fiacre – 75002 Paris, France
+Téléphone : +33 (0) 9 67 17 53 86
+Email : contact@wttj.co
+N° SIREN : 802 162 628
+TVA Intracommunautaire : FR55802162628
+Code APE : 6312 Z
+## Directeur de la publication
+Monsieur Jérémy Clédat, fondateur et CEO
+## Hébergeur
+Les sites www.welcometothejungle.com et www.solutions.welcometothejungle.com sont hébergés par Amazon Web Services EMEA SARL (“AWS Europe”)
+38 avenue John F. Kennedy, L-1855 99137 Luxembourg, Luxembourg.
+Téléphone : +352 26 73 30 00
+Contact : https://aws.amazon.com
+SIREN : 831001334
+TVA Intracommunautaire : FR30831001334
+Code APE : 6203 Z

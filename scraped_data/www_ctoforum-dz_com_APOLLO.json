@@ -1,0 +1,173 @@
+{
+    "identity": {
+        "domain": {
+            "value": "ctoforum-dz.com",
+            "confidence": 1.0,
+            "source": "URL"
+        },
+        "name": {
+            "value": "CTO Forum Algeria",
+            "confidence": 1.0,
+            "source": "Page d'accueil"
+        },
+        "industry": {
+            "value": "Information Technology / Event Organizing",
+            "confidence": 0.9,
+            "source": "Site web / présentation"
+        },
+        "founded_year": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null
+        },
+        "short_description": {
+            "value": "Le rendez-vous des principaux acteurs IT, servant de vitrine aux technologies innovantes et favorisant le B2B entre décideurs et exposants.",
+            "confidence": 0.95,
+            "source": "Page d'accueil"
+        },
+        "seo_description": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null
+        }
+    },
+    "performance": {
+        "annual_revenue": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null
+        },
+        "fiscal_year_end": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null
+        },
+        "total_funding": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null
+        },
+        "estimated_num_employees": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null
+        },
+        "latest_funding_stage": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null
+        },
+        "annual_revenue_USD": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null
+        }
+    },
+    "contact_social": {
+        "linkedin_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link"
+        },
+        "twitter_url": {
+            "value": "https://x.com/CTOFORUMAlgeria",
+            "confidence": 0.98,
+            "source": "HTML direct + validation page"
+        },
+        "facebook_url": {
+            "value": "https://www.facebook.com/Ctoforumdz",
+            "confidence": 0.98,
+            "source": "HTML direct + validation page"
+        },
+        "phone": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null
+        }
+    },
+    "hierarchy": {
+        "is_subsidiary": {
+            "value": null,
+            "confidence": 0.3,
+            "source": "Déduction corporate"
+        },
+        "parent_company": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null
+        },
+        "num_suborganizations": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null
+        },
+        "subsidiaries_list": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null
+        }
+    },
+    "location_detailed": {
+        "raw_address": {
+            "value": "Algiers, Algeria",
+            "confidence": 1.0,
+            "source": "Directive de ciblage"
+        },
+        "city": {
+            "value": "Algiers",
+            "confidence": 1.0,
+            "source": "Directive de ciblage"
+        },
+        "country": {
+            "value": "Algeria",
+            "confidence": 1.0,
+            "source": "Directive de ciblage"
+        }
+    },
+    "technologies": [
+        {
+            "name": "Google Tag Manager",
+            "category": "Marketing / Analytics",
+            "confidence": 1.0,
+            "source": "Scripts externes"
+        },
+        {
+            "name": "Google Analytics",
+            "category": "Analytics",
+            "confidence": 0.9,
+            "source": "Regex match"
+        },
+        {
+            "name": "FontAwesome",
+            "category": "UI / Design",
+            "confidence": 0.9,
+            "source": "Préfixe CSS fa-*"
+        },
+        {
+            "name": "Owl Carousel",
+            "category": "UI / Design",
+            "confidence": 0.9,
+            "source": "Préfixe CSS owl-*"
+        }
+    ],
+    "funding_events": [],
+    "keywords": {
+        "value": "IT, B2B, IA, IOT, 5G, Cloud, Biotech, Green IT, Industrie 4.0, Cybersecurity, Open Innovation, Compétence numérique",
+        "confidence": 0.9,
+        "source": "Section Thématique"
+    },
+    "data_quality_score": {
+        "value": 0.6,
+        "confidence": 0.9,
+        "source": "Analysis of available identity and technology data vs missing performance and hierarchy metrics"
+    },
+    "market_intelligence": {
+        "competitors": [
+            "GITEX Africa",
+            "Digital Africa",
+            "SAFEX Trade Fairs",
+            "Algeria Tech Expo",
+            "Web Summit (Regional events)"
+        ]
+    }
+}

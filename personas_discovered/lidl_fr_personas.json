@@ -1,0 +1,238 @@
+[
+    {
+        "message": "You dont have enough credits",
+        "status": 400,
+        "raw_name_from_google": "John Paul Scally",
+        "clean_name_used": "John Paul Scally",
+        "linkedin_url": "https://ie.linkedin.com/in/john-paul-scally-3b1a946a",
+        "company": "Lidl",
+        "email": "Non trouvé",
+        "title": "Non trouvé",
+        "phone": "Non trouvé",
+        "source": "Serper + AeroLeads (Profil Enrichi)"
+    },
+    {
+        "message": "You dont have enough credits",
+        "status": 400,
+        "raw_name_from_google": "Martin Sepela",
+        "clean_name_used": "Martin Sepela",
+        "linkedin_url": "https://fr.linkedin.com/in/martin-sepela-a70b8037",
+        "company": "Lidl",
+        "email": "Non trouvé",
+        "title": "Non trouvé",
+        "phone": "Non trouvé",
+        "source": "Serper + AeroLeads (Profil Enrichi)"
+    },
+    {
+        "message": "You dont have enough credits",
+        "status": 400,
+        "raw_name_from_google": "Noa Blond",
+        "clean_name_used": "Noa Blond",
+        "linkedin_url": "https://fr.linkedin.com/in/noa-blond-52b004176",
+        "company": "Lidl",
+        "email": "noa.blond@lidl.fr",
+        "title": "Non trouvé",
+        "phone": "Non trouvé",
+        "source": "Serper + Hunter.io + AeroLeads (Profil Enrichi)"
+    },
+    {
+        "raw_name_from_google": "Philippe Florentin",
+        "clean_name_used": "Philippe Florentin",
+        "linkedin_url": "linkedin.com/in/philippe-florentin-59830395",
+        "company": "lidl france",
+        "email": "philippe.florentin@lidl.fr",
+        "title": "responsable technique",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Najet Aouej",
+        "clean_name_used": "Najet Aouej",
+        "linkedin_url": "linkedin.com/in/najet-aouej-1928aa95",
+        "company": "lidl france",
+        "email": "najet.aouej@lidl.fr",
+        "title": "Chef de projet",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Hayat Bentaher",
+        "clean_name_used": "Hayat Bentaher",
+        "linkedin_url": "linkedin.com/in/hayat-bentaher-896b449a",
+        "company": "lidl france",
+        "email": "hayat.bentaher@lidl.fr",
+        "title": "employÃ libre service",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Melanie Dussa",
+        "clean_name_used": "Melanie Dussa",
+        "linkedin_url": "linkedin.com/in/melanie-dussa-960bb424",
+        "company": "lidl france",
+        "email": "melanie.dussa@lidl.fr",
+        "title": "Mediaplanning / Mediabuying",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Corinne Corbel",
+        "clean_name_used": "Corinne Corbel",
+        "linkedin_url": "linkedin.com/in/corinne-corbel-128293ab",
+        "company": "lidl france",
+        "email": "Non trouvé",
+        "title": "caissiÃ re",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Maureen Vandamme",
+        "clean_name_used": "Maureen Vandamme",
+        "linkedin_url": "linkedin.com/in/maureen-vandamme-601b3148",
+        "company": "lidl france",
+        "email": "maureen.vandamme@lidl.fr",
+        "title": "Responsable de Pôle Logistique",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Hamdi Bouchoucha",
+        "clean_name_used": "Hamdi Bouchoucha",
+        "linkedin_url": "linkedin.com/in/hamdi-bouchoucha-938bb1133",
+        "company": "lidl france",
+        "email": "hamdi.bouchoucha@lidl.fr",
+        "title": "STUDENT JOB as Team Worker",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Adrian Tombois",
+        "clean_name_used": "Adrian Tombois",
+        "linkedin_url": "linkedin.com/in/adrian-tombois-b2b0bab0",
+        "company": "lidl france",
+        "email": "Non trouvé",
+        "title": "responsable de magasin",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Maxime Colbeaux",
+        "clean_name_used": "Maxime Colbeaux",
+        "linkedin_url": "linkedin.com/in/maxime-colbeaux-527465b1",
+        "company": "lidl france",
+        "email": "maxime.colbeaux@lidl.fr",
+        "title": "acheteur",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Mathieu Meurisse",
+        "clean_name_used": "Mathieu Meurisse",
+        "linkedin_url": "linkedin.com/in/mathieu-meurisse-8130b0111",
+        "company": "lidl france",
+        "email": "mathieu.meurisse@lidl.fr",
+        "title": "Caissier",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Joelle Plunian",
+        "clean_name_used": "Joelle Plunian",
+        "linkedin_url": "linkedin.com/in/joelle-plunian-979a80124",
+        "company": "lidl france",
+        "email": "Non trouvé",
+        "title": "responsable de caisse",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Megane Leroy",
+        "clean_name_used": "Megane Leroy",
+        "linkedin_url": "linkedin.com/in/megane-leroy-7085a0137",
+        "company": "lidl france",
+        "email": "Non trouvé",
+        "title": "ep",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Marylène Dantin",
+        "clean_name_used": "Marylène Dantin",
+        "linkedin_url": "linkedin.com/in/marylène-dantin-587a49112",
+        "company": "lidl france",
+        "email": "Non trouvé",
+        "title": "cels",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Elodie Martinez",
+        "clean_name_used": "Elodie Martinez",
+        "linkedin_url": "linkedin.com/in/elodiemartinez",
+        "company": "lidl france",
+        "email": "Non trouvé",
+        "title": "chargÃ projet",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Geoffrey Manciaux",
+        "clean_name_used": "Geoffrey Manciaux",
+        "linkedin_url": "linkedin.com/in/geoffrey-manciaux-01728882",
+        "company": "lidl france",
+        "email": "geoffrey.manciaux@lidl.fr",
+        "title": "responsable des ventes",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Axel Nouguerede",
+        "clean_name_used": "Axel Nouguerede",
+        "linkedin_url": "linkedin.com/in/axel-nouguerede-456488110",
+        "company": "lidl france",
+        "email": "axel.nouguerede@lidl.fr",
+        "title": "Caissier",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Matthieu Gerbe",
+        "clean_name_used": "Matthieu Gerbe",
+        "linkedin_url": "linkedin.com/in/matthieu-gerbe-7b9b45b8",
+        "company": "Lidl",
+        "email": "mgerbe@lidl.fr",
+        "title": "office manager et chargÃ de missions",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Valentine Trevisani",
+        "clean_name_used": "Valentine Trevisani",
+        "linkedin_url": "linkedin.com/in/valentine-trevisani-172019141",
+        "company": "lidl france",
+        "email": "Non trouvé",
+        "title": "adjointe manager magasin",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Jacques Schmitt",
+        "clean_name_used": "Jacques Schmitt",
+        "linkedin_url": "linkedin.com/in/jacques-schmitt-64898611b",
+        "company": "lidl france",
+        "email": "Non trouvé",
+        "title": "caissier",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    },
+    {
+        "raw_name_from_google": "Adil Derkaoui",
+        "clean_name_used": "Adil Derkaoui",
+        "linkedin_url": "linkedin.com/in/adil-derkaoui-32b3b131",
+        "company": "lidl france",
+        "email": "adil.derkaoui@lidl.fr",
+        "title": "Responsable adjoint",
+        "phone": "Non trouvé",
+        "source": "Apify / Pipeline Labs"
+    }
+]

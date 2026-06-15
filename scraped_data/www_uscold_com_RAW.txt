@@ -1,0 +1,175 @@
+--- PAGE D'ACCUEIL : United States Cold Storage ---
+
+⚠️ DIRECTIVE DE CIBLAGE (APOLLO) ⚠️
+ADRESSE CIBLE : 2 Aquarium Loop Drive, Camden, United States
+Instructions : L'utilisateur recherche spécifiquement cette entité régionale. Ignore le siège mondial global et focalise-toi sur les données (revenus, adresse, filiale) de CETTE localisation.
+
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+link: <https://www.uscold.com/wp-json/>; rel="https://api.w.org/", <https://www.uscold.com/wp-json/wp/v2/pages/4274>; rel="alternate"; title="JSON"; type="application/json", <https://www.uscold.com/>; rel=shortlink
+server: Sucuri/Cloudproxy
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+, js.zi-scripts.com, www.youtube.com, cdn.buttonizer.io, www.uscold.com, www.googletagmanager.com, img1.wsimg.com
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+fit-*, aioseo-*, wp-*, page-*, dt-*, wpb-*, js-*, pace-*, ls-*, loader-*, inner-*, sticky-*, is-*, header-*, menu-*, sub-*, content-*, post-*, type-*, status-*, has-*, vc_row-*, vc_col-*, vc_column-*, ult-*, spacer-*, vc_video-*, custom-*, icon-*, read-*
+===================================
+--- MATCHES REGEX CLASSIQUES ---
+Google Tag Manager, WordPress
+
+United States Cold Storage
+­
+# we are the
+## BEST IN COLD
+### United States Cold Storage is driven to advance, innovate, and serve companies seeking the best service, facilities, and logistics in the cold chain industry.
+### #BestinColdSolutions
+##### As industry leaders, we provide unparalleled cold storage solutions and logistics services, positioning ourselves at the forefront of the cold chain. Our innovative technology and cutting-edge infrastructure ensure optimal product preservation and efficient distribution. But what truly sets us apart is our people. Our dedicated team, with their relentless spirit and innovative minds, propels us to excellence.
+### #BestinColdStorage
+##### Our state-of-the-art cold storage facilities set the industry standard. Every facility is equipped with cutting-edge technology, optimal product preservation safety standards for storage, and highly skilled cold crew members caring for our customers’ products. Each facility is designed with precision, adhering to the highest quality and safety standards to maintain product integrity.
+### #BestinColdLogistics
+##### At the forefront of ensuring the safe transport of refrigerated and frozen goods, our logistics and transportation solutions prioritize precision, reliability, and efficiency. Recognizing the pivotal role of consolidation, we meticulously streamline our operations to optimize load capacities, reduce transportation costs, and enhance the overall sustainability of the supply chain.
+#### 125 YEARS SERVING THE COLD CHAIN
+#### Facilities
+Spanning from coast to coast and equipped with diverse automation technologies, our temperature-controlled warehouses stand prepared to meet your storage and distribution needs.
+See our Locations
+#### Logistics
+Leveraging precision, reliability, and efficiency, our logistics and consolidated transportation solutions optimize cold chain operations, ensuring safe, cost-effective, and sustainable delivery of your goods from origin to destination.
+View our Services
+#### Leadership
+Our commitment to excellence is reflected not only in our selection of skilled professionals but also in our ongoing efforts to stay at the forefront of industry advancements, ensuring that our team is equipped to handle every customer’s unique needs with the utmost proficiency and care.
+Meet Our Leadership Team
+### Indiana’s Cold Chain Powerhouse is Opening its Doors
+##### Hebron IN is the latest reflection of that promise. Strategically located just outside Chicagoland, this facility was designed with purpose: to serve brands who demand precision, scalability, and reliability in their cold storage and logistics partners.
+##### Hebron combines advanced automation, CO2-based refrigeration systems, 100 percent renewable energy, and real-time performance monitoring to ensure your product is handled with the highest standards in safety, sustainability, and service.
+##### But beyond the four walls, Hebron is your gateway to movement. With full integration into US Cold’s national transportation network and our ColdShare Consolidation program, we help unlock cost savings, speed-to-shelf, and a smarter way to ship.
+##### Whether you’re a regional food innovator or a national brand expanding your footprint, Hebron was built to help you grow. We are opening our doors soon and actively looking to connect with companies ready to explore what’s possible with the best in cold. If you’re interested in learning more or scheduling a tour, please reach out to our Business Development Manager, Julia Giarratana, at jgiarra@uscold.com .
+Take a Virtual Tour Now
+### Tune into our podcast, The ColdCast, dedicated exclusively to the innovations within the cold chain industry. The ColdCast platform enables us to share our extensive knowledge and experience, engage with experts and thought leaders, and foster a community aimed at driving continuous improvement and setting new standards of excellence in cold chain management.
+#### Smart decisions do not happen by accident. They are built on insight, discipline, and the courage to ask better questions.
+#### That is exactly the space Liz Eachus operates in every day. As a key member of the Business Intelligence Group at US Cold, Liz plays a vital role in transforming complex operational and customer data into clear, actionable intelligence.
+#### Through her contributions on ColdCast, Liz brings this analytical lens to life, helping translate data into meaningful stories about efficiency, service excellence, and strategic growth. She is part of the engine behind smarter forecasting, stronger network planning, and more responsive solutions for customers navigating an increasingly dynamic supply chain environment.
+#### WATCH NOW / SUBSCRIBE TO THE PODCAST ON YOUTUBE
+###### President and CEO Larry Alderfer joins Dr. Anna Johnson, EVP of Marketing, Commercial Strategy& Development on our second season of the ColdCast! In this podcast, Anna & Larry discuss all things Cold Chain related.
+###### Dr.  Anna Johnson, DBA , VP Corporate Development, Marketing, & PMO and  Mickey Hoffmann , EVP Commercial Strategy and Development talk about the status of the cold chain and our role as  #BestinCold  in warehousing, automation, transportation and customer growth.
+###### Dr. Anna Johnson is joined by Mike Lynch, our Senior Vice President of Sustainable Engineering, who is committed to advancing the cold chain through precision, reliability, and sustainability. Join us in exploring how engineering excellence drives the future of cold storage.
+###### 
+#### THE SHIELD
+#### In the ever-evolving cold chain sector, leading the pack involves more than mere pace–it demands innovation, insightful viewpoints, and a dedication to forging the cold chain’s future.
+#### Our Quarterly Newsletter, The Shield, has been our emblematic platform, offering cold chain insights, perspectives, and that amplify our industry.
+#### Read Our 2026 Q1 Issue of The Shield:
+###### 01: Message from Larry Alderfer, President & CEO
+###### 02: US US Cold assets and services are perfect for partners growing in the Southeast.
+###### 03: US Cold creates enhanced “Welcome Center” experience for carrier partners.
+###### 04: As the USA turns 250, US Cold celebrates over a century of service.
+###### 05: US Cold partners with customers, vendors to rescue food, avoid landfill waste.
+###### 06: US Cold celebrates five years of “Connect for a Cause” non-profit community outreach, impact.
+###### 07: US Cold celebrates annual labor safety goals, successful 13-year journey.
+###### 08: From Data to Decisions: How Business Intelligence Is Powering the Future of the Cold Chain.
+Read THE SHIELD Q1 2026 Issue Now
+23-24 ISR Report
+The 2023/24 Integrated Sustainability Report covers the activities of all facilities within United States Cold Storage during the 2023/24 calendar year. This report focuses on the USCS workforce and their protection both financially and on the job, the impact that our operations have on the environment, and how we plan to impact future generations. This is the 9th iteration of this report to follow the Global Reporting Initiative (GRI) Standard for sustainability reporting. While previous annual reports have been issued to Swire without GRI standards in place, thus some metrics are not fully reported due to limited data availability and recording.
+Download Now!
+US Cold Expanding in Georgia to Match Industry Demand
+United States Cold Storage plans Phase 3 Build-Out at Award-Winning McDonough, GA, site. US Cold expects by May 2027 to complete a 14.8 million-cubic-foot refrigerated addition at its McDonough, GA, warehouse, located less than 30 miles southeast of Atlanta. The third and final build-out will include some of the industry’s latest storage and retrieval automation and bring the operation’s total footprint to more than 21 million cubic feet.
+Download Now!
+#### Follow Us
+-
+-
+-
+To Top
+
+
+--- PAGE STRATÉGIQUE : https://www.uscold.com/company/ ---
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+link: <https://www.uscold.com/wp-json/>; rel="https://api.w.org/", <https://www.uscold.com/wp-json/wp/v2/pages/5951>; rel="alternate"; title="JSON"; type="application/json", <https://www.uscold.com/?p=5951>; rel=shortlink
+server: Sucuri/Cloudproxy
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+cdn.buttonizer.io, img1.wsimg.com, www.googletagmanager.com, www.uscold.com
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+fit-*, aioseo-*, wp-*, page-*, dt-*, wpb-*, js-*, pace-*, ls-*, loader-*, inner-*, sticky-*, is-*, header-*, menu-*, current-*, sub-*, content-*, post-*, type-*, status-*, has-*, vc_row-*, vc_col-*, vc_column-*, vc_single_image-*, attachment-*, top-*, rs_col-*, white-*
+===================================
+Company | United States Cold Storage
+­
+## BEST IN COLD FOR 124 YEARS
+United States Cold Storage is driven to advance, innovate, and serve companies seeking the best service, facilities, and logistics in the cold chain industry.
+As a key player in the cold chain industry, we form an essential link in the food supply chain, playing a critical role in feeding America with efficiency, expediency, and integrity. Our facilities stretch coast to coast, anticipating and surpassing the needs of our customers, guaranteeing satisfaction and reliability at every touchpoint.
+##
+## 406
+Million Cubic Feet
+## 37
+Facilities
+## 3500
+Cold Crew Members
+## 11
+STATES
+## 126
+Years in Service
+## OUR COMMITMENTS
+#### Our values are internal commitments our company makes to itself. Our commitments are the anchor of our business and deeply engrained principles that guide employee behavior, company decisions and direction. Our values are what set us apart in the cold chain industry by clarifying our identity and serve as a rallying point for USCS employees.
+#### CONNECT
+We connect the links throughout the entire cold chain industry.
+We cultivate interpersonal, diverse connections among our customers, employees, partners, stakeholders, and community.
+We sustain our connections for long-term growth and success.
+#### PROTECT
+We protect our people and focus on safety.
+We protect our customers and their products.
+We protect food for those who grow it, make it, and eat it.
+We protect the environment by reducing our footprint and focusing on sustainability.
+#### RESPECT
+We respect each and every member of our crew and care for each other.
+We respect each role, responsibility, and contribution of every member of our crew.
+We respect our customers and the food they entrust to us.
+#### AFFECT
+We positively affect the cold chain industry by being our best and doing our best.
+We affect growth by driving innovation instead of chasing it.
+We affect our company’s success by building a future for generations to come.
+#### PROGRESS
+With dedication and determination, we strive on perfecting all aspects of the cold chain.
+We continually learn, with a focus on improving every day.
+We train and train again in everything that can make us a better business and better people.
+## LISTEN TO OUR LATEST COLDCAST
+##### In this ColdCast, the conversation explores how HR at US Cold is evolving to meet the needs of a dynamic, nationwide workforce. From investing in leadership development—training over 350 leaders in 2024—to piloting flexible shift programs and modernizing internal communications, the episode shines a light on the people-first strategies shaping the future of the cold chain.
+Michelle and Nicole also unpack initiatives like the RACK Program (Recognition, Appreciation, and Crew Kudos), mental health certification for managers, and US Cold’s growing relocation and career pathing programs. Together, they show how HR is partnering with operations to create culture, connection, and opportunity across all 38 facilities.
+To Top
+
+
+--- PAGE STRATÉGIQUE : https://www.uscold.com/contact-us/ ---
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+link: <https://www.uscold.com/wp-json/>; rel="https://api.w.org/", <https://www.uscold.com/wp-json/wp/v2/pages/6133>; rel="alternate"; title="JSON"; type="application/json", <https://www.uscold.com/?p=6133>; rel=shortlink
+server: Sucuri/Cloudproxy
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+, www.googletagmanager.com, cdn.buttonizer.io, www.uscold.com, js.zi-scripts.com, img1.wsimg.com
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+fit-*, aioseo-*, wp-*, page-*, dt-*, wpb-*, js-*, pace-*, ls-*, loader-*, inner-*, sticky-*, is-*, header-*, menu-*, sub-*, current-*, content-*, post-*, type-*, status-*, has-*, vc_row-*, vc_col-*, vc_column-*, ult-*, spacer-*, vc_single_image-*, attachment-*, vc_icon_element-*
+===================================
+Contact Us | United States Cold Storage
+­
+## Customer Support
+## Cold Crew Support
+## Carrier Support
+###### 856.354.8181
+###### Ferry Terminal Building
+2 Aquarium Drive Suite 400
+Camden NJ, 08103
+###### info@uscold.com
+###
+### Head Office
+- Ferry Terminal Building
+2 Aquarium Drive
+Suite 400
+Camden, NJ 08103
+- 856.354.8181
+- 856.772.1876
+- uscold.com
+- info@uscold.com
+To Top

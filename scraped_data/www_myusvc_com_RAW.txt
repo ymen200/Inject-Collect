@@ -1,0 +1,284 @@
+--- PAGE D'ACCUEIL : United States Veteran Corps: Cary, NC ---
+
+⚠️ DIRECTIVE DE CIBLAGE (APOLLO) ⚠️
+ADRESSE CIBLE : 2538 Waco Commercial Ct, Fuquay Varina, United States
+Instructions : L'utilisateur recherche spécifiquement cette entité régionale. Ignore le siège mondial global et focalise-toi sur les données (revenus, adresse, filiale) de CETTE localisation.
+
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+server: Apache
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+connect.facebook.net, www.myusvc.com
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+sidebar-*, fb-*
+===================================
+--- MATCHES REGEX CLASSIQUES ---
+WordPress
+
+United States Veteran Corps: Cary, NC
+- Home
+- About USVC
+- Sponsorship
+- ToysForLilTroops
+- Thank You
+- Contact
+Missions
+Teams
+Awards
+Volunteer
+Sponsorship and Partners
+Donate
+UPCOMING EVENTS
+See video of What A Few Can Do
+Click for more Info
+Home
+Donate
+Sponsorship
+Events
+ToysForLilTroops
+Contact
+© Copyright 2017 myusvc.com   All Rights Reserved Web Design by Effigy Designs
+Home
+About USVC
+Missions
+Teams
+Awards
+Volunteer
+Sponsorship
+Sponsorship and Partners
+Donate
+ToysForLilTroops
+Thank You
+Contact Us
+
+
+--- PAGE STRATÉGIQUE : https://www.myusvc.com/index.html ---
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+server: Apache
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+connect.facebook.net, www.myusvc.com
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+sidebar-*, fb-*
+===================================
+United States Veteran Corps: Cary, NC
+- Home
+- About USVC
+- Sponsorship
+- ToysForLilTroops
+- Thank You
+- Contact
+Missions
+Teams
+Awards
+Volunteer
+Sponsorship and Partners
+Donate
+UPCOMING EVENTS
+See video of What A Few Can Do
+Click for more Info
+Home
+Donate
+Sponsorship
+Events
+ToysForLilTroops
+Contact
+© Copyright 2017 myusvc.com   All Rights Reserved Web Design by Effigy Designs
+Home
+About USVC
+Missions
+Teams
+Awards
+Volunteer
+Sponsorship
+Sponsorship and Partners
+Donate
+ToysForLilTroops
+Thank You
+Contact Us
+
+
+--- PAGE STRATÉGIQUE : https://www.myusvc.com/contact.html ---
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+server: Apache
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+www.myusvc.com
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+sidebar-*
+===================================
+United States Veteran Corps: Contact: Cary, NC
+- Home
+- About USVC
+- Sponsorship
+- ToysForLilTroops
+- Thank You
+- Contact
+Missions
+Teams
+Awards
+Volunteer
+Sponsorship and Partners
+Donate
+Contact USVC
+If you have any questions about the U.S. Veterans Corps, our programs or events, or just need general information about our organization, please feel free to contact us via any of the methods below. You can also follow us on Twitter and connect with us on Facebook .
+Email the USVC:
+President
+Andrew Ladner : aladner@myusvc.com
+Deputy Director
+Jennifer Woods : jwoods@myusvc.com
+US Veterans Corps
+Operation Center
+2538 Waco Commercial Court
+Fuquay-Varina NC 27526
+Home
+Donate
+Sponsorship
+Events
+ToysForLilTroops
+Contact
+© Copyright 2017 myusvc.com   All Rights Reserved Web Design by Effigy Designs
+Home
+About USVC
+Missions
+Teams
+Awards
+Volunteer
+Sponsorship
+Sponsorship and Partners
+Donate
+ToysForLilTroops
+Thank You
+Contact Us
+
+
+--- PAGE STRATÉGIQUE : https://www.myusvc.com/missions.html ---
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+server: Apache
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+www.myusvc.com
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+sidebar-*
+===================================
+United States Veteran Corps: Missions: Cary, NC
+- Home
+- About USVC
+- Sponsorship
+- ToysForLilTroops
+- Thank You
+- Contact
+Missions
+Teams
+Awards
+Volunteer
+Sponsorship and Partners
+Donate
+Our Creed
+The US Veterans Corps was an idea that was based on the experiences that Ft. Bragg & Camp Lejeune Veterans had while volunteering for ABC’s Extreme Makeover Home Edition and Operation: Coming Home.
+Operation Coming Home was a project where the members of the Home Builders Association (HBA) built and donated a brand new Hero Home for a disabled combat veteran. The US Veterans Corps Team produced and directed the Operation: Coming Home Key Ceremony event (click here for video) for the HBA. When the keys were delivered and the event ended there was a strong urge from these Veterans to continue the mission; Thus the creation of the US Veterans Corps.
+Today we have volunteers from every US Military Branch, Military Spouses, Military BRATS, ROTC, Patriotic Citizens, Foreign Allied Military, and a Parachute and Rappel Team.
+Operation Coming Home
+Operation Coming Home provides custom Hero Homes for troops that have been injured in combat operations.
+Toys For Lil’ Troops
+Toys For Lil’ Troops provides toys to the children of deployed or low income troops.
+*Guinness World Record
+Rescue Ruck
+Rescue Ruck provides food for US Military & First Responder Veteran families in need.
+*Guinness World Record
+Rescue Response Team
+The Rescue Response Team provides aid during natural disasters. We also respond to other emergency and contingency missions.
+Tactical Caisson Unit/Funeral Honors
+The US Veterans Corps Tactical Caisson Unit transports US Military & First Responder Veterans. No hearse for our Heroes.
+SEE CALENDAR OF CURRENTLY SCHEDULED MISSIONS
+Past Missions
+- Hurricane Helene 2024
+- Hurricane Idalia 2023
+- NC Nash County Tornado Relief 2023
+- Arkansas Tornado Relief 2023
+- Mississippi Tornado Relief 2023
+- Hurriane Ian 2022
+- Hurriane Ida 2021
+- Hayward County Floods 2021
+- Feed A Hero Friday 2021 - 2022
+- 2020 Food Runs for Covid Relief
+- Hurricane Sally
+- North Carolina Floods 2020
+- Hurricane Laura
+- Tornado due to Hurricane Isaias
+- Corona Virus Shutdown Food Run
+- Ocracoke Island Recovery
+- Hurricane Dorian
+- Hurricane Michael
+- Hurricane Florence
+- Transport remains of Marine
+- Transport Disabled WWII Veteran from Georgia to North Carolina VA Hospital
+- Created a food pantry for NC State, UNC Wilmington, Cape Fear Community College, USMC Unit at Cape Lejeune, Joint Force Headquarters
+- Guinness World Record Toy Drive
+- Hurricane Irma
+- Hurricane Harvey
+- Hurricane Matthew
+- South Carolina Floods
+- Louisiana Floods
+- Annual - Operation Coming Home National Award Winning Wound Warrior Housing Project
+- Library of Congress (4 of our Combat Veterans will be placed into the LOC for a video history) 2014
+- Hurricane Sandy, New York
+- Wounded Warriors & PBR Adventure Day
+- Annual Salute Our Troops Tour
+- Wreaths Across America “Arlington Cemetery
+- 18,000 toys in 24 Hours to 4 US Military Installations
+- Hurricane Irene clean up
+- Extreme Makeover Home Edition Fayetteville NC 2011
+- Operation Coming Home National Award Winning Project
+- Toys for Lil Troops (Toy drive for the children of deployed US Marine & Army soldiers)
+- Guinness Book of World Records for Food Drive 2011
+- Military Advisor to Breach the video game by Atomic Games
+- USO Lounge Remodels and Moves
+- USO Show (we produced the 2009 event and televised it to the Middle East)
+- Combat Fitness Challenge ( annual fund raiser for the US Marine Corps)
+- Care package drives for Special Operation Teams to include Seals, SF, Marines, & Delta
+- Kids on Guard (National Guard camp for kids of deployed parents)
+- Welcome Home & Deployment Ceremonies
+- Military Appreciation Games for NC State Sports
+- Wounded Warriors fund raisers
+- Veteran furniture moves
+- US Flag flown for the US Veterans Corps on September 11, 2009 from US Navy Seal Team
+- Home Town Heroes (Fund raiser for care packages, Operation Coming Home and a local fire station)
+- Annual Movie for membership drive (GI Joe, A-Team, Captain America)
+- Just Serve TV Pilot: 3 missions were filmed
+- Annual Military Appreciation Night with Carolina Hurricanes
+- Carolina Hurricanes Wards Warriors Suite for 2009/2010 Season
+- Armed Forces Day event 2009
+- NBC Today Show – George to The Rescue
+- Washington DC Trip to meet with senators and Congressmen
+Home
+Donate
+Sponsorship
+Events
+ToysForLilTroops
+Contact
+© Copyright 2017 myusvc.com   All Rights Reserved Web Design by Effigy Designs
+Home
+About USVC
+Missions
+Teams
+Awards
+Volunteer
+Sponsorship
+Sponsorship and Partners
+Donate
+ToysForLilTroops
+Thank You
+Contact Us

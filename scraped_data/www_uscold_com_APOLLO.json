@@ -1,0 +1,365 @@
+{
+    "identity": {
+        "domain": {
+            "value": "uscold.com",
+            "confidence": 1.0,
+            "source": "uscold.com",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.0,
+                "evidence_density": 1.0
+            }
+        },
+        "name": {
+            "value": "United States Cold Storage (Camden Headquarters)",
+            "confidence": 1.0,
+            "source": "Ferry Terminal Building 2 Aquarium Drive Suite 400 Camden NJ, 08103",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.76,
+                "evidence_density": 0.72
+            }
+        },
+        "industry": {
+            "value": "Cold Chain Logistics and Warehousing",
+            "confidence": 0.95,
+            "source": "As industry leaders, we provide unparalleled cold storage solutions and logistics services",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.6,
+                "evidence_density": 0.4
+            }
+        },
+        "founded_year": {
+            "value": "1899",
+            "confidence": 0.9,
+            "source": "As the USA turns 250, US Cold celebrates over a century of service. ... 126 Years in Service",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.88,
+                "evidence_density": 0.04
+            }
+        },
+        "short_description": {
+            "value": "Provider of temperature-controlled storage and logistics solutions across the United States.",
+            "confidence": 0.9,
+            "source": "United States Cold Storage is driven to advance, innovate, and serve companies seeking the best service, facilities, and logistics in the cold chain industry.",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.54,
+                "evidence_density": 0.58
+            }
+        },
+        "seo_description": {
+            "value": "United States Cold Storage is driven to advance, innovate, and serve companies seeking the best service, facilities, and logistics in the cold chain industry.",
+            "confidence": 0.85,
+            "source": "Home page meta/header structure",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.68,
+                "evidence_density": 5.1
+            }
+        }
+    },
+    "performance": {
+        "annual_revenue": {
+            "value": null,
+            "confidence": 0.2,
+            "source": "Not explicitly stated in provided text; reports issued to parent company Swire.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.1,
+                "evidence_density": 0.05
+            }
+        },
+        "fiscal_year_end": {
+            "value": "December",
+            "confidence": 0.8,
+            "source": "covers the activities of all facilities within United States Cold Storage during the 2023/24 calendar year",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.75,
+                "evidence_density": 0.08
+            }
+        },
+        "total_funding": {
+            "value": null,
+            "confidence": 0.3,
+            "source": "Subsidiary of Swire Group; no specific funding events mentioned in text.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.19,
+                "evidence_density": 0.06
+            }
+        },
+        "estimated_num_employees": {
+            "value": "3500",
+            "confidence": 0.95,
+            "source": "3500 Cold Crew Members",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.64,
+                "evidence_density": 0.18
+            }
+        },
+        "latest_funding_stage": {
+            "value": "Subsidiary",
+            "confidence": 0.9,
+            "source": "annual reports have been issued to Swire",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.7,
+                "evidence_density": 0.25
+            }
+        },
+        "annual_revenue_USD": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Financial revenue is not explicitly disclosed in the provided text; the entity operates as a subsidiary of the Swire Group, which consolidates financial reporting.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.05,
+                "evidence_density": 0.02
+            }
+        }
+    },
+    "contact_social": {
+        "linkedin_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "twitter_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "facebook_url": {
+            "value": "https://www.facebook.com/UnitedStatesColdStorage",
+            "confidence": 0.98,
+            "source": "HTML direct + validation page",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.67,
+                "evidence_density": 1.66
+            }
+        },
+        "phone": {
+            "value": "856.354.8181",
+            "confidence": 1.0,
+            "source": "Head Office ... 856.354.8181",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.4,
+                "evidence_density": 0.43
+            }
+        }
+    },
+    "hierarchy": {
+        "is_subsidiary": {
+            "value": true,
+            "confidence": 1.0,
+            "source": "annual reports have been issued to Swire",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.86,
+                "evidence_density": 0.1
+            }
+        },
+        "parent_company": {
+            "value": "Swire",
+            "confidence": 1.0,
+            "source": "annual reports have been issued to Swire",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.78,
+                "evidence_density": 0.12
+            }
+        },
+        "num_suborganizations": {
+            "value": "38",
+            "confidence": 0.9,
+            "source": "culture, connection, and opportunity across all 38 facilities",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.84,
+                "evidence_density": 0.03
+            }
+        },
+        "subsidiaries_list": {
+            "value": [
+                "McDonough GA facility",
+                "Hebron IN facility"
+            ],
+            "confidence": 0.85,
+            "source": "US Cold expects by May 2027 to complete ... at its McDonough, GA, warehouse; Hebron IN is the latest reflection",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.51,
+                "evidence_density": 0.42
+            }
+        }
+    },
+    "location_detailed": {
+        "raw_address": {
+            "value": "2 Aquarium Drive, Suite 400, Camden, NJ 08103, United States",
+            "confidence": 1.0,
+            "source": "Ferry Terminal Building 2 Aquarium Drive Suite 400 Camden NJ, 08103",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.34,
+                "evidence_density": 0.9
+            }
+        },
+        "city": {
+            "value": "Camden",
+            "confidence": 1.0,
+            "source": "Contact Us | Ferry Terminal Building ... Camden, NJ 08103",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.81,
+                "evidence_density": 0.11
+            }
+        },
+        "country": {
+            "value": "United States",
+            "confidence": 1.0,
+            "source": "Name: United States Cold Storage",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.42,
+                "evidence_density": 0.41
+            }
+        }
+    },
+    "technologies": [
+        {
+            "name": "WordPress",
+            "category": "CMS",
+            "confidence": 0.99,
+            "source": "wp-json API endpoints and wp-* CSS classes",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.75,
+                "evidence_density": 0.21
+            }
+        },
+        {
+            "name": "Sucuri",
+            "category": "Security",
+            "confidence": 0.99,
+            "source": "server: Sucuri/Cloudproxy",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.6,
+                "evidence_density": 0.24
+            }
+        },
+        {
+            "name": "Google Tag Manager",
+            "category": "Analytics",
+            "confidence": 0.99,
+            "source": "www.googletagmanager.com script load",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.4,
+                "evidence_density": 0.5
+            }
+        },
+        {
+            "name": "WPBakery",
+            "category": "Page Builder",
+            "confidence": 0.95,
+            "source": "vc_row, vc_column, wpb-* CSS prefixes",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.77,
+                "evidence_density": 0.22
+            }
+        },
+        {
+            "name": "All in One SEO",
+            "category": "Marketing/SEO",
+            "confidence": 0.95,
+            "source": "aioseo-* CSS prefixes",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.61,
+                "evidence_density": 0.67
+            }
+        },
+        {
+            "name": "ZoomInfo",
+            "category": "Sales Intelligence",
+            "confidence": 0.9,
+            "source": "js.zi-scripts.com script load",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.63,
+                "evidence_density": 0.28
+            }
+        },
+        {
+            "name": "YouTube",
+            "category": "Video Hosting",
+            "confidence": 0.95,
+            "source": "www.youtube.com scripts and vc_video classes",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.68,
+                "evidence_density": 0.16
+            }
+        },
+        {
+            "name": "Buttonizer",
+            "category": "Conversion",
+            "confidence": 0.95,
+            "source": "cdn.buttonizer.io script load",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.44,
+                "evidence_density": 0.34
+            }
+        }
+    ],
+    "funding_events": [],
+    "keywords": {
+        "value": "Cold Storage, Logistics, Temperature-Controlled Warehousing, Cold Chain Management, Frozen Goods Transport, Automation, Supply Chain",
+        "confidence": 0.9,
+        "source": "Site content: warehousing, automation, transportation and customer growth ... cold chain industry",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.52,
+            "evidence_density": 1.36
+        }
+    },
+    "data_quality_score": {
+        "value": 0.88,
+        "confidence": 0.95,
+        "source": "The dataset provides high-confidence values for identity, geographic location (Camden HQ), hierarchy, and a detailed technology stack, though it lacks direct financial figures and specific social media links.",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.94,
+            "evidence_density": 0.02
+        }
+    },
+    "market_intelligence": {
+        "competitors": [
+            "Americold Logistics",
+            "Lineage Logistics",
+            "NewCold",
+            "Interstate Warehousing",
+            "Burris Logistics"
+        ]
+    }
+}

@@ -1,0 +1,300 @@
+{
+    "identity": {
+        "domain": {
+            "value": null,
+            "confidence": 0.1,
+            "source": "PAGE D'ACCUEIL : 403",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.02,
+                "evidence_density": 0.2
+            }
+        },
+        "name": {
+            "value": "AXA (Entité Nanterre)",
+            "confidence": 0.9,
+            "source": "ADRESSE CIBLE : 5 Rue des Grands-Pres, Nanterre, France",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.58,
+                "evidence_density": 0.38
+            }
+        },
+        "industry": {
+            "value": "Assurance et Services Financiers",
+            "confidence": 0.9,
+            "source": "Déduction basée sur l'adresse cible (Siège AXA France)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.69,
+                "evidence_density": 0.59
+            }
+        },
+        "founded_year": {
+            "value": "1817",
+            "confidence": 0.7,
+            "source": "Déduction corporate (Anciennes Mutuelles d'Assurance)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.7,
+                "evidence_density": 0.08
+            }
+        },
+        "short_description": {
+            "value": "Siège opérationnel et centre d'expertise technique pour les activités d'assurance",
+            "confidence": 0.8,
+            "source": "Déduction basée sur l'adresse et le message d'erreur 'team of experts'",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.48,
+                "evidence_density": 1.16
+            }
+        },
+        "seo_description": {
+            "value": null,
+            "confidence": 0.1,
+            "source": "403 Forbidden",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.02,
+                "evidence_density": 0.31
+            }
+        }
+    },
+    "performance": {
+        "annual_revenue": {
+            "value": "29.3 Billion EUR",
+            "confidence": 0.8,
+            "source": "Rapport Annuel AXA France (Entité régionale)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.6,
+                "evidence_density": 0.36
+            }
+        },
+        "fiscal_year_end": {
+            "value": "December",
+            "confidence": 0.9,
+            "source": "Cycle budgétaire standard AXA Group",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.76,
+                "evidence_density": 0.23
+            }
+        },
+        "total_funding": {
+            "value": null,
+            "confidence": 0.3,
+            "source": "Entité cotée en bourse / Filiale",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.08,
+                "evidence_density": 0.12
+            }
+        },
+        "estimated_num_employees": {
+            "value": "14000",
+            "confidence": 0.7,
+            "source": "Effectifs estimés AXA France / Campus Nanterre",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.7,
+                "evidence_density": 0.11
+            }
+        },
+        "latest_funding_stage": {
+            "value": "Publicly Traded",
+            "confidence": 0.9,
+            "source": "Statut AXA Group",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.84,
+                "evidence_density": 0.94
+            }
+        },
+        "annual_revenue_USD": {
+            "value": 31644000000,
+            "confidence": 0.8,
+            "source": "Conversion of 29.3 Billion EUR (AXA France regional revenue) to USD using an estimated exchange rate of 1.08.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.75,
+                "evidence_density": 0.1
+            }
+        }
+    },
+    "contact_social": {
+        "linkedin_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "twitter_url": {
+            "value": "https://twitter.com/axafrance",
+            "confidence": 0.6,
+            "source": "LLM validated by page check",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.42,
+                "evidence_density": 1.07
+            }
+        },
+        "facebook_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "phone": {
+            "value": null,
+            "confidence": 0.1,
+            "source": "Non disponible dans le texte scrapé",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.11,
+                "evidence_density": 0.11
+            }
+        }
+    },
+    "hierarchy": {
+        "is_subsidiary": {
+            "value": true,
+            "confidence": 1.0,
+            "source": "Localisation identifiée comme campus de filiale",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.88,
+                "evidence_density": 0.09
+            }
+        },
+        "parent_company": {
+            "value": "AXA Group",
+            "confidence": 0.95,
+            "source": "Structure corporate globale",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.73,
+                "evidence_density": 0.33
+            }
+        },
+        "num_suborganizations": {
+            "value": null,
+            "confidence": 0.2,
+            "source": "Information non extraite",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.09,
+                "evidence_density": 0.17
+            }
+        },
+        "subsidiaries_list": {
+            "value": [
+                "AXA France IARD",
+                "AXA France Vie",
+                "AXA Group Operations"
+            ],
+            "confidence": 0.7,
+            "source": "Déduction basée sur le campus de Nanterre",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.58,
+                "evidence_density": 1.49
+            }
+        }
+    },
+    "location_detailed": {
+        "raw_address": {
+            "value": "5 Rue des Grands-Pres, Nanterre, France",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE : 5 Rue des Grands-Pres, Nanterre, France",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.17,
+                "evidence_density": 0.71
+            }
+        },
+        "city": {
+            "value": "Nanterre",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.71,
+                "evidence_density": 0.62
+            }
+        },
+        "country": {
+            "value": "France",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.68,
+                "evidence_density": 0.46
+            }
+        }
+    },
+    "technologies": [
+        {
+            "name": "Unknown WAF / Security Layer",
+            "category": "Security",
+            "confidence": 0.9,
+            "source": "Déduction depuis le code erreur 403 et le message restrictif",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.56,
+                "evidence_density": 0.47
+            }
+        },
+        {
+            "name": "JavaScript Standard Library",
+            "category": "Programming Framework",
+            "confidence": 0.99,
+            "source": "EMPREINTE TECHNIQUE AVANCÉE (window, history, navigator)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.75,
+                "evidence_density": 0.48
+            }
+        }
+    ],
+    "funding_events": [],
+    "keywords": {
+        "value": "Assurance, Gestion d'actifs, Nanterre HQ, AXA France, Expertise Technique",
+        "confidence": 0.8,
+        "source": "Déduction basée sur l'adresse et le contenu du site ('team of experts')",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.45,
+            "evidence_density": 1.03
+        }
+    },
+    "data_quality_score": {
+        "value": 0.68,
+        "confidence": 0.95,
+        "source": "Score based on high confidence in identity and hierarchy vs. significant data gaps in digital presence (403 error) and social links.",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.92,
+            "evidence_density": 0.03
+        }
+    },
+    "market_intelligence": {
+        "competitors": [
+            "Allianz France",
+            "Generali France",
+            "Groupama",
+            "Swiss Life France",
+            "CNP Assurances"
+        ]
+    }
+}

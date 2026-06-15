@@ -1,0 +1,340 @@
+{
+    "identity": {
+        "domain": {
+            "value": "welcometothejungle.com",
+            "confidence": 1.0,
+            "source": "Les sites www.welcometothejungle.co et www.solutions.welcometothejungle.com",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.55,
+                "evidence_density": 0.29
+            }
+        },
+        "name": {
+            "value": "Welcome to the Jungle",
+            "confidence": 1.0,
+            "source": "Nom commercial : Welcome to the Jungle",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.29,
+                "evidence_density": 0.55
+            }
+        },
+        "industry": {
+            "value": "Recruitment & Media",
+            "confidence": 0.9,
+            "source": "Ne cherchez plus n’importe quel job, trouvez votre place. Matchez avec le job fait pour vous",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.77,
+                "evidence_density": 0.21
+            }
+        },
+        "founded_year": {
+            "value": null,
+            "confidence": 0.2,
+            "source": "Not explicitly mentioned in the text",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.0,
+                "evidence_density": 0.11
+            }
+        },
+        "short_description": {
+            "value": "Plateforme de recrutement et média focalisé sur l'expérience candidat et la marque employeur.",
+            "confidence": 0.9,
+            "source": "Photos des bureaux, vidéos des collègues, chiffres clés, valeurs : tout pour savoir si ça vous correspond avant même de postuler.",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.76,
+                "evidence_density": 0.72
+            }
+        },
+        "seo_description": {
+            "value": "Choisissez l'entreprise faite pour vous",
+            "confidence": 1.0,
+            "source": "--- PAGE D'ACCUEIL : Choisissez l'entreprise faite pour vous ---",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.24,
+                "evidence_density": 0.61
+            }
+        }
+    },
+    "performance": {
+        "annual_revenue": {
+            "value": null,
+            "confidence": 0.1,
+            "source": "Text only mentions share capital: 9 388,81 EUR",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.02,
+                "evidence_density": 0.09
+            }
+        },
+        "fiscal_year_end": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Not found in text",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.38,
+                "evidence_density": 0.24
+            }
+        },
+        "total_funding": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Not found in text",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.38,
+                "evidence_density": 0.24
+            }
+        },
+        "estimated_num_employees": {
+            "value": null,
+            "confidence": 0.1,
+            "source": "Not found for the specific entity (only ranges for listed partner companies)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.0,
+                "evidence_density": 0.05
+            }
+        },
+        "latest_funding_stage": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Not found in text",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.38,
+                "evidence_density": 0.24
+            }
+        },
+        "annual_revenue_USD": {
+            "value": null,
+            "confidence": 0.1,
+            "source": "No annual revenue data found; only share capital (9 388,81 EUR) was mentioned, which is not convertible to annual revenue.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.04,
+                "evidence_density": 0.03
+            }
+        }
+    },
+    "contact_social": {
+        "linkedin_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "twitter_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "facebook_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "phone": {
+            "value": "+33 (0) 9 67 17 53 86",
+            "confidence": 1.0,
+            "source": "Téléphone : +33 (0) 9 67 17 53 86",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.22,
+                "evidence_density": 0.64
+            }
+        }
+    },
+    "hierarchy": {
+        "is_subsidiary": {
+            "value": true,
+            "confidence": 0.95,
+            "source": "Les sites [...] sont édités par la société CORUSCANT, SAS",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.85,
+                "evidence_density": 0.07
+            }
+        },
+        "parent_company": {
+            "value": "CORUSCANT",
+            "confidence": 1.0,
+            "source": "édités par la société CORUSCANT, SAS au capital de 9 388,81 EUR",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.75,
+                "evidence_density": 0.14
+            }
+        },
+        "num_suborganizations": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Not found in text",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.38,
+                "evidence_density": 0.24
+            }
+        },
+        "subsidiaries_list": {
+            "value": [],
+            "confidence": 0.3,
+            "source": "Not found in text",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.3,
+                "evidence_density": 0.12
+            }
+        }
+    },
+    "location_detailed": {
+        "raw_address": {
+            "value": "8-10 rue Saint Fiacre – 75002 Paris, France",
+            "confidence": 1.0,
+            "source": "8-10 rue Saint Fiacre – 75002 Paris, France",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.0,
+                "evidence_density": 1.0
+            }
+        },
+        "city": {
+            "value": "Paris",
+            "confidence": 1.0,
+            "source": "8-10 rue Saint Fiacre – 75002 Paris, France",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.79,
+                "evidence_density": 0.12
+            }
+        },
+        "country": {
+            "value": "France",
+            "confidence": 1.0,
+            "source": "8-10 rue Saint Fiacre – 75002 Paris, France",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.76,
+                "evidence_density": 0.14
+            }
+        }
+    },
+    "technologies": [
+        {
+            "name": "Next.js",
+            "category": "Frontend Framework",
+            "confidence": 1.0,
+            "source": "x-powered-by: Next.js",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.5,
+                "evidence_density": 0.33
+            }
+        },
+        {
+            "name": "Express",
+            "category": "Backend Framework",
+            "confidence": 1.0,
+            "source": "x-powered-by: Express",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.5,
+                "evidence_density": 0.33
+            }
+        },
+        {
+            "name": "Amazon CloudFront",
+            "category": "CDN",
+            "confidence": 0.99,
+            "source": "via: 1.1 f654ea506b494b2985bba724ba642aca.cloudfront.net (CloudFront)",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.71,
+                "evidence_density": 0.25
+            }
+        },
+        {
+            "name": "Axeptio",
+            "category": "Consent Management Platform",
+            "confidence": 1.0,
+            "source": "static.axept.io",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.36,
+                "evidence_density": 0.47
+            }
+        },
+        {
+            "name": "Amazon Web Services",
+            "category": "Cloud Hosting",
+            "confidence": 1.0,
+            "source": "sont hébergés par Amazon Web Services EMEA SARL",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.42,
+                "evidence_density": 0.4
+            }
+        },
+        {
+            "name": "Google Tag Manager",
+            "category": "Tag Management",
+            "confidence": 1.0,
+            "source": "www.googletagmanager.com",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.24,
+                "evidence_density": 0.75
+            }
+        }
+    ],
+    "funding_events": [],
+    "keywords": {
+        "value": "Recrutement, Jobs, Marque employeur, Culture d'entreprise, Marketing, Ventes, IT, Digital",
+        "confidence": 0.9,
+        "source": "Matchez avec le job fait pour vous dans le marketing. les ventes... Photos des bureaux, vidéos des collègues",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.47,
+            "evidence_density": 0.82
+        }
+    },
+    "data_quality_score": {
+        "value": 0.65,
+        "confidence": 1.0,
+        "source": "Identity, location, and technologies are well-populated and confident. Performance, funding events, and most social media links are missing or have very low confidence, indicating significant data gaps in key areas.",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.99,
+            "evidence_density": 0.02
+        }
+    },
+    "market_intelligence": {
+        "competitors": [
+            "Indeed",
+            "LinkedIn Jobs",
+            "Glassdoor",
+            "Hellowork",
+            "Monster"
+        ]
+    }
+}

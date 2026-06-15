@@ -1,0 +1,331 @@
+{
+    "identity": {
+        "domain": {
+            "value": "lidl.fr",
+            "confidence": 1.0,
+            "source": "URL",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.8,
+                "evidence_density": 2.33
+            }
+        },
+        "name": {
+            "value": "SNC Lidl",
+            "confidence": 1.0,
+            "source": "ordonne à la SNC Lidl de publier le texte suivant",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.72,
+                "evidence_density": 0.16
+            }
+        },
+        "industry": {
+            "value": "Retail / Supermarket",
+            "confidence": 0.95,
+            "source": "En supermarché et dans votre boutique en ligne",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.59,
+                "evidence_density": 0.43
+            }
+        },
+        "founded_year": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null,
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 1.0,
+                "evidence_density": 1.0
+            }
+        },
+        "short_description": {
+            "value": "Enseigne de grande distribution proposant des produits alimentaires, bricolage, jardinage, mode et maison.",
+            "confidence": 0.9,
+            "source": "Lidl, ça vaut le coup. En supermarché et en ligne.",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.78,
+                "evidence_density": 2.12
+            }
+        },
+        "seo_description": {
+            "value": "Lidl, ça vaut le coup. En supermarché et en ligne.",
+            "confidence": 0.9,
+            "source": "PAGE D'ACCUEIL : Lidl, ça vaut le coup. En supermarché et en ligne.",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.05,
+                "evidence_density": 0.75
+            }
+        }
+    },
+    "performance": {
+        "annual_revenue": {
+            "value": null,
+            "confidence": 0.2,
+            "source": "Donnée non trouvée; mention d'une condamnation de 43.364.409 € en réparation de préjudice",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.11,
+                "evidence_density": 0.04
+            }
+        },
+        "fiscal_year_end": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null,
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 1.0,
+                "evidence_density": 1.0
+            }
+        },
+        "total_funding": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null,
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 1.0,
+                "evidence_density": 1.0
+            }
+        },
+        "estimated_num_employees": {
+            "value": "30000-45000",
+            "confidence": 0.5,
+            "source": "Inférence basée sur 'près de 1 600 supermarchés en France'",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.44,
+                "evidence_density": 0.19
+            }
+        },
+        "latest_funding_stage": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null,
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 1.0,
+                "evidence_density": 1.0
+            }
+        },
+        "annual_revenue_USD": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Aucune donnée de chiffre d'affaires n'est présente dans le texte source; seule une amende de 43,3 millions d'euros est mentionnée.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.06,
+                "evidence_density": 0.03
+            }
+        }
+    },
+    "contact_social": {
+        "linkedin_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "twitter_url": {
+            "value": "https://twitter.com/lidlfrance",
+            "confidence": 0.98,
+            "source": "HTML direct + validation page",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.67,
+                "evidence_density": 1.03
+            }
+        },
+        "facebook_url": {
+            "value": "https://fr-fr.facebook.com/lidlfrance",
+            "confidence": 0.98,
+            "source": "HTML direct + validation page",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.68,
+                "evidence_density": 1.28
+            }
+        },
+        "phone": {
+            "value": null,
+            "confidence": 0.0,
+            "source": null,
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 1.0,
+                "evidence_density": 1.0
+            }
+        }
+    },
+    "hierarchy": {
+        "is_subsidiary": {
+            "value": true,
+            "confidence": 0.9,
+            "source": "Mention de SNC Lidl comme exploitant des sites",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.82,
+                "evidence_density": 0.09
+            }
+        },
+        "parent_company": {
+            "value": "Schwarz Gruppe",
+            "confidence": 0.8,
+            "source": "Inférence corporate externe (non explicite dans le texte mais structure SNC sous-entendue)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.68,
+                "evidence_density": 0.16
+            }
+        },
+        "num_suborganizations": {
+            "value": "1600",
+            "confidence": 0.8,
+            "source": "près de 1 600 supermarchés en France",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.6,
+                "evidence_density": 0.11
+            }
+        },
+        "subsidiaries_list": {
+            "value": [
+                "Réseau de 1600 magasins en France"
+            ],
+            "confidence": 0.8,
+            "source": "près de 1 600 supermarchés en France",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.14,
+                "evidence_density": 1.03
+            }
+        }
+    },
+    "location_detailed": {
+        "raw_address": {
+            "value": "2 Rue de Hanovre, Chatenay-Malabry, France",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE fournie dans les instructions",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.79,
+                "evidence_density": 0.98
+            }
+        },
+        "city": {
+            "value": "Chatenay-Malabry",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.86,
+                "evidence_density": 1.23
+            }
+        },
+        "country": {
+            "value": "France",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.68,
+                "evidence_density": 0.46
+            }
+        }
+    },
+    "technologies": [
+        {
+            "name": "MyraCloud",
+            "category": "Security / CDN",
+            "confidence": 1.0,
+            "source": "server: myracloud",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.31,
+                "evidence_density": 0.53
+            }
+        },
+        {
+            "name": "OneTrust",
+            "category": "Consent Management",
+            "confidence": 0.99,
+            "source": "cdn.cookielaw.org / optanon-*",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.88,
+                "evidence_density": 0.28
+            }
+        },
+        {
+            "name": "Nuxt.js",
+            "category": "Frontend Framework",
+            "confidence": 0.99,
+            "source": "nuxt-* / n-* CSS prefixes",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.68,
+                "evidence_density": 0.28
+            }
+        },
+        {
+            "name": "Criteo",
+            "category": "Advertising",
+            "confidence": 0.95,
+            "source": "notre partenaire Criteo S.A. pourrons générer un identifiant",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.77,
+                "evidence_density": 0.1
+            }
+        },
+        {
+            "name": "Google Analytics",
+            "category": "Analytics",
+            "confidence": 0.9,
+            "source": "Regex Match Google Analytics",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.17,
+                "evidence_density": 0.57
+            }
+        }
+    ],
+    "funding_events": [],
+    "keywords": {
+        "value": "supermarché, bricolage, jardinage, cuisine, maison, mode, alimentation, promotion, Lidl Plus, discount",
+        "confidence": 0.9,
+        "source": "Promotions, Maison & Aménagement, Cuisine & Ménage, Bricolage & Jardinage, Mode & Accessoires",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.52,
+            "evidence_density": 1.1
+        }
+    },
+    "data_quality_score": {
+        "value": 0.85,
+        "confidence": 1.0,
+        "source": "Le profil est très complet concernant l'identité, l'adresse précise, la hiérarchie et la pile technologique, mais il manque des indicateurs financiers réels et la date de création.",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.99,
+            "evidence_density": 0.02
+        }
+    },
+    "market_intelligence": {
+        "competitors": [
+            "Intermarché (ITM Alimentaire)",
+            "E.Leclerc",
+            "Aldi",
+            "Carrefour",
+            "Auchan"
+        ]
+    }
+}

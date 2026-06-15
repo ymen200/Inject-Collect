@@ -1,0 +1,332 @@
+--- PAGE D'ACCUEIL : Heineken France ---
+
+⚠️ DIRECTIVE DE CIBLAGE (APOLLO) ⚠️
+ADRESSE CIBLE : 2 Rue des Martinets, Rueil-Malmaison, France
+Instructions : L'utilisateur recherche spécifiquement cette entité régionale. Ignore le siège mondial global et focalise-toi sur les données (revenus, adresse, filiale) de CETTE localisation.
+
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+link: <https://www.heinekenfrance.fr/wp-json/>; rel="https://api.w.org/"
+<https://www.heinekenfrance.fr/wp-json/wp/v2/pages/7870>; rel="alternate"; title="JSON"; type="application/json"
+<https://www.heinekenfrance.fr/>; rel=shortlink
+server: Apache/2.4.52 (Ubuntu)
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+www.heinekenfrance.fr, cdn.cookielaw.org
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+wp-*, page-*, et-*, skip-*, visually-*, hk-*, custom-*, menu-*, dfc-*, beer-*, attachment-*, size-*, breadcrumb-*, is-*, post-*, type-*, status-*, entry-*, carousel-*, nos-*, slide-*, prev-*, current-*, next-*, Gate-*, sr-*, copilot-*, onetrust-*, ot-*, vertical-*
+===================================
+--- MATCHES REGEX CLASSIQUES ---
+WordPress
+
+Heineken France
+Aller à la navigation
+Aller au contenu
+# HEINEKEN FRANCE : UN BRASSEUR & UN DISTRIBUTEUR ENGAGÉ DANS LES TERRITOIRES
+Découvrir
+## Nos engagements
+### BRASSONS UN MONDE MEILLEUR
+En tant qu’acteur majeur de notre secteur , notre objectif est de brasser un monde meilleur, en réinventant sans cesse nos processus de manière à préserver les ressources et à réduire notre impact carbone . En œuvrant pour promouvoir une consommation responsable auprès de nos consommateurs, clients et collaborateurs, nous créons les conditions d’un lieu de travail équitable et sûr . Enfin, en agissant au sein de notre entreprise et de notre écosystème pour une société inclusive, égalitaire et solidaire , nous développons notre impact positif sur le monde.
+### ENGAGEMENT ENVIRONNEMENTAL
+EN SAVOIR PLUS
+### ENGAGEMENT SOCIAL
+EN SAVOIR PLUS
+### ENGAGEMENT CONSOMMATION RESPONSABLE
+EN SAVOIR PLUS
+## Nos engagements
+### BRASSONS UN MONDE MEILLEUR
+En tant qu’acteur majeur de notre secteur , notre objectif est de brasser un monde meilleur, en réinventant sans cesse nos processus de manière à préserver les ressources et à réduire notre impact carbone . En œuvrant pour promouvoir une consommation responsable auprès de nos consommateurs, clients et collaborateurs, nous créons les conditions d’un lieu de travail équitable et sûr . Enfin, en agissant au sein de notre entreprise et de notre écosystème pour une société inclusive, égalitaire et solidaire , nous développons notre impact positif sur le monde.
+### ENGAGEMENT ENVIRONNEMENTAL
+EN SAVOIR PLUS
+### ENGAGEMENT SOCIAL
+EN SAVOIR PLUS
+### ENGAGEMENT CONSOMMATION RESPONSABLE
+EN SAVOIR PLUS
+EN SAVOIR PLUS
+## Nos actualités
+### Innover & agir
+En tant que brasseur et distributeur , nous sommes parfaitement conscients que notre activité a aussi un impact sur notre écosystème, tant sur le plan environnemental qu’économique et social.
+Nous innovons sans cesse dans tous ces domaines en mettant en place des actions très concrètes sur le terrain.
+En savoir plus
+## Nos marques
+### Une gamme riche et diversifiée
+### Desperados
+LA PIONNIÈRE DES BIÈRES MODERNES
+Née en 1995 dans notre brasserie de Schiltigheim en Alsace, Desperados® est la première bière aromatisée à un spiritueux à base d’agave commercialisée en France.
+En savoir plus
+### Heineken
+LA RÉFÉRENCE INCONTOURNABLE
+Nommée dès sa création du nom de son fondateur, elle représente aujourd’hui la référence au sein des bières blondes, de fermentation basse, de type Lager.
+En savoir plus
+### Pélican
+NON FILTRÉE ET PLEINE DE CARACTÈRE
+Une nouvelle gamme de deux bières de fermentation haute non filtrées et typique des Flandres : une Blonde de caractère et une Rouge saveur cerise griotte.
+En savoir plus
+### Affligem
+LA BLONDE D’ABBAYE
+Une bière d’Abbaye issue d’un savoir-faire, de recettes et d’une exigence qui ont traversé les siècles.
+En savoir plus
+### Gallia
+Des bières hautes en couleur et en goût
+GALLIA 1890, la brasserie qui propose des bières pour tous les goûts grâce à la créativité de ses brasseurs.
+En savoir plus
+### Fischer
+L'ALSACIENNE ENGAGÉE
+Notre bière inscrite dans le patrimoine alsacien depuis 1821, brassée avec des ingrédients issus de l'approvisionnement durable.
+En savoir plus
+### Pelforth
+LA BLONDE NORDISTE
+Cette belle bière du Nord affirme fièrement son origine et le symbole de la brasserie : le Pélican.
+En savoir plus
+### Mort Subite
+LAMBIC KRIEK, LA BRUXELLOISE CULTE
+Un subtil assemblage de jeune lambic et lambic vieilli auquel est ajouté du jus de cerise (à base de concentré) de Belgique.
+En savoir plus
+### La Phocéenne
+LA MARSEILLAISE
+Une nouvelle bière régionale brassée dans l'une des plus anciennes brasseries de Marseille, La Valentine.
+En savoir plus
+### Lagunitas
+IPA, LA CALIFORNIENNE
+Une blonde aux notes fruitées et florales typiques des IPA Californiennes.
+En savoir plus
+### Birra Moretti
+L’ITALIENNE
+Une bière blonde de type Lager née il y a plus de 150 ans, dans le Nord Est de l’Italie.
+En savoir plus
+### Ciney
+BLONDE, UNE VRAIE BELGE
+Douce et équilibrée, cette bière a été créée à Ciney en Wallonie (Belgique) en 1980.
+En savoir plus
+### Ancre Pils
+AU CARACTÈRE ALSACIEN
+Cette blonde au corps bien dense affirme son caractère par une belle amertume.
+En savoir plus
+### La Slavia
+LA RICHESSE DE LA CHAMPAGNE
+De nouveau disponible depuis 2015, cette pils fait honneur à son terroir riche de ses cultures d’orges.
+En savoir plus
+### Old Lager
+LA BIÈRE OLD LAGER MÜTZIG
+Héritage brassicole transmis à travers cinq générations de la famille Wagner.
+En savoir plus
+### Record
+BIÈRE À FERMENTATION BASSE
+Une blonde de tradition forte et authentique.
+En savoir plus Bière affichée : Pélican (3 sur 16)
+## Nos bières sans alcool
+### Proposer une véritable alternative
+Notre portefeuille de bières sans alcool s’est développé ces dernières années avec désormais cinq références majeures sur le marché, sans compromis sur le goût et la qualité .
+Découvrir notre offre 0.0%
+# BIENVENUE SUR LE SITE Heineken France
+Échangez avec Max, le chatbot
+Chatbot service consommateurs
+En entrant sur ce site, vous acceptez nos CONDITIONS D'UTILISATION* et reconnaissez avoir lu et compris notre POLITIQUE DE COOKIES* et POLITIQUE DE CONFIDENTIALITÉ.
+*Voir les liens supplémentaires ci-dessous.
+Nous utilisons des technologies, telles que les cookies, sur ce site, comme décrit dans notre politique de cookies. Certains de ces cookies sont essentiels au bon fonctionnement du site. D'autres cookies sont utilisés pour analyser les performances du site, obtenir des informations et personnaliser les annonces en fonction de vos intérêts – nous ne les activerons pas sans votre consentement. Vous pouvez accepter ou refuser tous les cookies non essentiels, ou définir vos propres préférences, en utilisant les boutons ci-dessous.
+Politique de Confidentialité (nouvelle fenêtre)
+## Centre de préférences de la confidentialité
+## Centre de préférences de la confidentialité
+-
+### Votre confidentialité
+-
+### Cookies strictement nécessaires
+#### Votre confidentialité
+Lorsque vous consultez un site Web, des données peuvent être stockées dans votre navigateur ou récupérées à partir de celui-ci, généralement sous la forme de cookies. Ces informations peuvent porter sur vous, sur vos préférences ou sur votre appareil et sont principalement utilisées pour s'assurer que le site Web fonctionne correctement. Les informations ne permettent généralement pas de vous identifier directement, mais peuvent vous permettre de bénéficier d'une expérience Web personnalisée. Parce que nous respectons votre droit à la vie privée, nous vous donnons la possibilité de ne pas autoriser certains types de cookies. Cliquez sur les différentes catégories pour obtenir plus de détails sur chacune d'entre elles, et modifier les paramètres par défaut. Toutefois, si vous bloquez certains types de cookies, votre expérience de navigation et les services que nous sommes en mesure de vous offrir peuvent être impactés.
+#### Cookies strictement nécessaires
+Toujours actif
+Ces cookies sont nécessaires au fonctionnement du site Web et ne peuvent pas être désactivés dans nos systèmes. Ils sont généralement établis en tant que réponse à des actions que vous avez effectuées et qui constituent une demande de services, telles que la définition de vos préférences en matière de confidentialité, la connexion ou le remplissage de formulaires. Vous pouvez configurer votre navigateur afin de bloquer ou être informé de l'existence de ces cookies, mais certaines parties du site Web peuvent être affectées. Ces cookies ne stockent aucune information d’identification personnelle.
+### Liste des cookies
+Consent Leg.Interest checkbox label label checkbox label label checkbox label label
+- checkbox label label (nouvelle fenêtre)
+
+
+--- PAGE STRATÉGIQUE : https://www.heinekenfrance.fr/mentions-legales/ ---
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+link: <https://www.heinekenfrance.fr/wp-json/>; rel="https://api.w.org/"
+<https://www.heinekenfrance.fr/wp-json/wp/v2/pages/8679>; rel="alternate"; title="JSON"; type="application/json"
+<https://www.heinekenfrance.fr/?p=8679>; rel=shortlink
+server: Apache/2.4.52 (Ubuntu)
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+www.heinekenfrance.fr, cdn.cookielaw.org
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+wp-*, page-*, et-*, skip-*, visually-*, hk-*, custom-*, menu-*, dfc-*, beer-*, attachment-*, size-*, breadcrumb-*, entry-*, Gate-*, sr-*, copilot-*, onetrust-*, ot-*, category-*, back-*, save-*
+===================================
+Mentions légales | Heineken France
+Aller à la navigation
+Aller au contenu
+## Article 1 : Identification
+Le Site institutionnel HEINEKEN France (le « Site ») accessible via l’adresse www.heinekenfrance.fr appartient à HEINEKEN FRANCE, Société par Actions Simplifiée au capital de 14 625 100 Euros, dont le siège social est 2 rue des Martinets, 92569 RUEIL MALMAISON immatriculée au Registre du Commerce et des sociétés de Nanterre sous le numéro 328 730 759 (ci-après « la Société »).
+Le numéro de TVA intracommunautaire de la Société est le suivant : FR96414842062.
+La Société est joignable au 01 47 14 36 50.
+Le Site est hébergé par société WAYCOM, 5 Quai Marcel Dassault, 92150 Suresnes, France.
+## Article 2 : Conditions d’utilisation du Site
+Les présentes conditions d’utilisation et la charte de protection des données ont pour objet d’assurer l’utilisation du Site, dans le respect des droits de toute personne, incluant le respect de la vie privée et de la propriété intellectuelle.
+Le Site est un service de communication en ligne pour donner accès aux internautes majeurs à un espace d’informations relatif aux activités et aux marques du groupe HEINEKEN en France.
+À ce titre, et considérant que le Site est soumis notamment aux dispositions de la Loi Évin du 10 janvier 1991, son accès est exclusivement destiné aux seules personnes majeures.
+L’accès au Site et son utilisation sont soumis aux conditions stipulées ci-après. Par l’accession au Site et sa navigation, l’Internaute accepte sans réserve les présentes conditions d’utilisation et s’engage à les respecter.
+Si l’internaute n’accepte pas ces conditions, il est prié de ne pas accéder au Site et de ne pas l’utiliser.
+Les présentes mentions légales peuvent être modifiées à tout moment. Toute modification sera publiée sur le Site et tout utilisateur accédant au Site après leur publication sera présumé avoir accepté ces modifications.
+## Article 3 : Propriété intellectuelle
+Le contenu du Site y compris, mais sans limitation, tout logo, marque, photo, illustration, image, texte sur le Site, est protégé en vertu des droits de propriété intellectuelle, ou de toute autre disposition légale applicable en l’espèce.
+La Société est titulaire de tous les droits de propriété relatifs au contenu du Site, à l’exclusion de contenus expressément attribués à d’autres.
+La reproduction, la distribution, l’adaptation de ses logos, marques et autres contenus sur le Site est interdite sans autorisation préalable de la Société titulaire des droits, que ce soit à des fins commerciales ou non. La Société se réserve la possibilité de poursuivre toute personne contrevenant à ces dispositions.
+La Société respecte les droits de propriété intellectuelle de tiers, et toutes les dispositions légales en vigueur pour la protection des droits et intérêts des tiers et prend l’ensemble des mesures à hauteur de ses moyens en conséquence.
+## Article 4 : Hyperliens
+Le Site peut contenir des liens vers des sites web tiers.
+Le fait de cliquer sur l’un de ces liens dirigera automatiquement l’utilisateur du Site vers ces sites qui sont soumis à des conditions d’utilisation qui leur sont propres, et non aux présentes.
+Il appartient à chaque internaute de prendre connaissance des engagements de chaque site web vers lequel il a été redirigé avant de procéder à sa navigation, afin de vous assurer de n’utiliser que des sites dont le contenu et les règles d’utilisation ont été acceptées.
+La Société n’a pas la maîtrise de ces autres sites tiers, et ne peut en aucun cas en surveiller le contenu ou les conditions d’utilisation, notamment en matière de respect de la vie privée. La Société ne pourra en aucun cas être tenu responsable pour tout dommage subi sur un site vers lequel un de ses internautes aurait été redirigé.
+Tout lien vers le Site présent depuis un site Tiers est prohibé en l’absence d’autorisation préalable de La Société qui se réserve le droit de poursuivre tout contrevenant. La Société décline toute responsabilité concernant tout lien présent sur un site externe et renvoyant vers le Site. En outre, La Société ne pourra en aucun cas être présumé associé à un contenu présent au sein de ce site tiers par la simple existence de cet hyperlien.
+## Article 5 : Responsabilité — Absence de garanties
+Le Site est mis à jour régulièrement, afin de permettre l’accès et l’utilisation du Site dans les meilleures conditions par tout utilisateur majeur.
+Cependant l’utilisateur a dans ce cadre pleinement conscience que les contenus présents sur le Site sont donnés à titre indicatif.
+La Société ne pourra être tenu responsable de toute conséquence directe et indirecte de la reproduction et l’utilisation du contenu du Site par l’Internaute, sans préjudice de l’application des dispositions relatives à la propriété intellectuelle.
+En outre, la Société se réserve le droit de porter modification sur le Site à tout moment, et ne peut donc garantir l’accessibilité du Site à tout moment, sans interruption, en temps utile, en toute sécurité et sans erreur, ni l’absence d’erreurs et bogues.
+La Société ne peut être tenu responsable de tout désagrément et/ou dommage causé à un internaute par les actions de tiers qui, par un moyen technique déloyal, a utilisé les informations diffusées sur le Site. La Société assure toutefois mettre tous les moyens à sa disposition pour lutter contre toute action de ce type, étant limitée par les contraintes techniques inhérentes à Internet.
+La Société ne peut être tenu responsable d’un quelconque dommage subi du fait notamment de la qualité du réseau Internet et/ou des configurations techniques.
+Les présentes conditions d’utilisation sont soumises à la loi Française, et tous litiges concernant notamment leur application et leur interprétation seront présentés devant le tribunal de commerce de Nanterre.
+## Article 6 : Politique de confidentialité — Protection des données personnelles
+La Société a mis en place une Politique de confidentialité relative au respect de la vie privée des internautes accédant au Site accessible ici : Politique de protection des données personnelles .
+# BIENVENUE SUR LE SITE Heineken France
+Échangez avec Max, le chatbot
+Chatbot service consommateurs
+## Centre de préférences de la confidentialité
+## Centre de préférences de la confidentialité
+-
+### Votre confidentialité
+-
+### Cookies strictement nécessaires
+#### Votre confidentialité
+Lorsque vous consultez un site Web, des données peuvent être stockées dans votre navigateur ou récupérées à partir de celui-ci, généralement sous la forme de cookies. Ces informations peuvent porter sur vous, sur vos préférences ou sur votre appareil et sont principalement utilisées pour s'assurer que le site Web fonctionne correctement. Les informations ne permettent généralement pas de vous identifier directement, mais peuvent vous permettre de bénéficier d'une expérience Web personnalisée. Parce que nous respectons votre droit à la vie privée, nous vous donnons la possibilité de ne pas autoriser certains types de cookies. Cliquez sur les différentes catégories pour obtenir plus de détails sur chacune d'entre elles, et modifier les paramètres par défaut. Toutefois, si vous bloquez certains types de cookies, votre expérience de navigation et les services que nous sommes en mesure de vous offrir peuvent être impactés.
+#### Cookies strictement nécessaires
+Toujours actif
+Ces cookies sont nécessaires au fonctionnement du site Web et ne peuvent pas être désactivés dans nos systèmes. Ils sont généralement établis en tant que réponse à des actions que vous avez effectuées et qui constituent une demande de services, telles que la définition de vos préférences en matière de confidentialité, la connexion ou le remplissage de formulaires. Vous pouvez configurer votre navigateur afin de bloquer ou être informé de l'existence de ces cookies, mais certaines parties du site Web peuvent être affectées. Ces cookies ne stockent aucune information d’identification personnelle.
+### Liste des cookies
+Consent Leg.Interest checkbox label label checkbox label label checkbox label label
+- checkbox label label (nouvelle fenêtre)
+
+
+--- PAGE STRATÉGIQUE : https://www.heinekenfrance.fr/nous-contacter/ ---
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+link: <https://www.heinekenfrance.fr/wp-json/>; rel="https://api.w.org/"
+<https://www.heinekenfrance.fr/wp-json/wp/v2/pages/7552>; rel="alternate"; title="JSON"; type="application/json"
+<https://www.heinekenfrance.fr/?p=7552>; rel=shortlink
+server: Apache/2.4.52 (Ubuntu)
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+www.heinekenfrance.fr, cdn.cookielaw.org
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+wp-*, page-*, et-*, skip-*, visually-*, hk-*, custom-*, menu-*, dfc-*, beer-*, attachment-*, size-*, breadcrumb-*, post-*, type-*, status-*, entry-*, Gate-*, sr-*, copilot-*, onetrust-*, ot-*, category-*, back-*, save-*
+===================================
+Nous Contacter | Heineken France
+Aller à la navigation
+Aller au contenu
+# NOUS CONTACTER
+JE SUIS UN PROFESSIONNEL CHR*
+AUTRES DEMANDES
+# BIENVENUE SUR LE SITE Heineken France
+Échangez avec Max, le chatbot
+Chatbot service consommateurs
+## Centre de préférences de la confidentialité
+## Centre de préférences de la confidentialité
+-
+### Votre confidentialité
+-
+### Cookies strictement nécessaires
+#### Votre confidentialité
+Lorsque vous consultez un site Web, des données peuvent être stockées dans votre navigateur ou récupérées à partir de celui-ci, généralement sous la forme de cookies. Ces informations peuvent porter sur vous, sur vos préférences ou sur votre appareil et sont principalement utilisées pour s'assurer que le site Web fonctionne correctement. Les informations ne permettent généralement pas de vous identifier directement, mais peuvent vous permettre de bénéficier d'une expérience Web personnalisée. Parce que nous respectons votre droit à la vie privée, nous vous donnons la possibilité de ne pas autoriser certains types de cookies. Cliquez sur les différentes catégories pour obtenir plus de détails sur chacune d'entre elles, et modifier les paramètres par défaut. Toutefois, si vous bloquez certains types de cookies, votre expérience de navigation et les services que nous sommes en mesure de vous offrir peuvent être impactés.
+#### Cookies strictement nécessaires
+Toujours actif
+Ces cookies sont nécessaires au fonctionnement du site Web et ne peuvent pas être désactivés dans nos systèmes. Ils sont généralement établis en tant que réponse à des actions que vous avez effectuées et qui constituent une demande de services, telles que la définition de vos préférences en matière de confidentialité, la connexion ou le remplissage de formulaires. Vous pouvez configurer votre navigateur afin de bloquer ou être informé de l'existence de ces cookies, mais certaines parties du site Web peuvent être affectées. Ces cookies ne stockent aucune information d’identification personnelle.
+### Liste des cookies
+Consent Leg.Interest checkbox label label checkbox label label checkbox label label
+- checkbox label label (nouvelle fenêtre)
+
+
+--- PAGE STRATÉGIQUE : https://www.heinekenfrance.fr/medias/ ---
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+link: <https://www.heinekenfrance.fr/wp-json/>; rel="https://api.w.org/"
+<https://www.heinekenfrance.fr/wp-json/wp/v2/pages/6050>; rel="alternate"; title="JSON"; type="application/json"
+<https://www.heinekenfrance.fr/?p=6050>; rel=shortlink
+server: Apache/2.4.52 (Ubuntu)
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+www.heinekenfrance.fr, cdn.cookielaw.org
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+wp-*, page-*, et-*, skip-*, visually-*, hk-*, custom-*, menu-*, dfc-*, beer-*, attachment-*, size-*, breadcrumb-*, post-*, type-*, status-*, entry-*, Gate-*, sr-*, copilot-*, onetrust-*, ot-*, category-*, back-*, save-*
+===================================
+Médias | Heineken France
+Aller à la navigation
+Aller au contenu
+# MÉDIAS
+Bienvenue sur l’espace média. Pour toute demande de renseignement si vous êtes journaliste, merci d’écrire au service de presse :
+heinekenfrance@edelman.com
+Pour toute autre demande, merci d’écrire directement à notre service communication : servicecommunication@heineken.fr
+# BIENVENUE SUR LE SITE Heineken France
+Échangez avec Max, le chatbot
+Chatbot service consommateurs
+## Centre de préférences de la confidentialité
+## Centre de préférences de la confidentialité
+-
+### Votre confidentialité
+-
+### Cookies strictement nécessaires
+#### Votre confidentialité
+Lorsque vous consultez un site Web, des données peuvent être stockées dans votre navigateur ou récupérées à partir de celui-ci, généralement sous la forme de cookies. Ces informations peuvent porter sur vous, sur vos préférences ou sur votre appareil et sont principalement utilisées pour s'assurer que le site Web fonctionne correctement. Les informations ne permettent généralement pas de vous identifier directement, mais peuvent vous permettre de bénéficier d'une expérience Web personnalisée. Parce que nous respectons votre droit à la vie privée, nous vous donnons la possibilité de ne pas autoriser certains types de cookies. Cliquez sur les différentes catégories pour obtenir plus de détails sur chacune d'entre elles, et modifier les paramètres par défaut. Toutefois, si vous bloquez certains types de cookies, votre expérience de navigation et les services que nous sommes en mesure de vous offrir peuvent être impactés.
+#### Cookies strictement nécessaires
+Toujours actif
+Ces cookies sont nécessaires au fonctionnement du site Web et ne peuvent pas être désactivés dans nos systèmes. Ils sont généralement établis en tant que réponse à des actions que vous avez effectuées et qui constituent une demande de services, telles que la définition de vos préférences en matière de confidentialité, la connexion ou le remplissage de formulaires. Vous pouvez configurer votre navigateur afin de bloquer ou être informé de l'existence de ces cookies, mais certaines parties du site Web peuvent être affectées. Ces cookies ne stockent aucune information d’identification personnelle.
+### Liste des cookies
+Consent Leg.Interest checkbox label label checkbox label label checkbox label label
+- checkbox label label (nouvelle fenêtre)
+
+
+--- PAGE STRATÉGIQUE : https://www.heinekenfrance.fr/plan-du-site/ ---
+
+=== EMPREINTE TECHNIQUE AVANCÉE ===
+--- HEADERS HTTP ---
+link: <https://www.heinekenfrance.fr/wp-json/>; rel="https://api.w.org/"
+<https://www.heinekenfrance.fr/wp-json/wp/v2/pages/8670>; rel="alternate"; title="JSON"; type="application/json"
+<https://www.heinekenfrance.fr/?p=8670>; rel=shortlink
+server: Apache/2.4.52 (Ubuntu)
+--- SCRIPTS EXTERNES CHARGÉS (Échantillon) ---
+www.heinekenfrance.fr, cdn.cookielaw.org
+--- OBJETS GLOBAUX JS (WINDOW) ---
+self, name, customElements, history, navigation, locationbar, menubar, personalbar, scrollbars, statusbar, toolbar, status, closed, frames, length, opener, parent, frameElement, navigator, origin, external, screen, innerWidth, innerHeight, scrollX, pageXOffset, scrollY, pageYOffset, visualViewport, screenX, screenY, outerWidth, outerHeight, devicePixelRatio, event, clientInformation, screenLeft, screenTop, styleMedia, onsearch
+--- PRÉFIXES CSS DÉTECTÉS ---
+wp-*, page-*, et-*, skip-*, visually-*, hk-*, custom-*, menu-*, dfc-*, beer-*, attachment-*, size-*, breadcrumb-*, post-*, type-*, status-*, entry-*, sitemap-*, level-*, Gate-*, sr-*, copilot-*, onetrust-*, ot-*, category-*, back-*, save-*
+===================================
+Plan du site | Heineken France
+Aller à la navigation
+Aller au contenu
+# Plan du site
+# BIENVENUE SUR LE SITE Heineken France
+Échangez avec Max, le chatbot
+Chatbot service consommateurs
+## Centre de préférences de la confidentialité
+## Centre de préférences de la confidentialité
+-
+### Votre confidentialité
+-
+### Cookies strictement nécessaires
+#### Votre confidentialité
+Lorsque vous consultez un site Web, des données peuvent être stockées dans votre navigateur ou récupérées à partir de celui-ci, généralement sous la forme de cookies. Ces informations peuvent porter sur vous, sur vos préférences ou sur votre appareil et sont principalement utilisées pour s'assurer que le site Web fonctionne correctement. Les informations ne permettent généralement pas de vous identifier directement, mais peuvent vous permettre de bénéficier d'une expérience Web personnalisée. Parce que nous respectons votre droit à la vie privée, nous vous donnons la possibilité de ne pas autoriser certains types de cookies. Cliquez sur les différentes catégories pour obtenir plus de détails sur chacune d'entre elles, et modifier les paramètres par défaut. Toutefois, si vous bloquez certains types de cookies, votre expérience de navigation et les services que nous sommes en mesure de vous offrir peuvent être impactés.
+#### Cookies strictement nécessaires
+Toujours actif
+Ces cookies sont nécessaires au fonctionnement du site Web et ne peuvent pas être désactivés dans nos systèmes. Ils sont généralement établis en tant que réponse à des actions que vous avez effectuées et qui constituent une demande de services, telles que la définition de vos préférences en matière de confidentialité, la connexion ou le remplissage de formulaires. Vous pouvez configurer votre navigateur afin de bloquer ou être informé de l'existence de ces cookies, mais certaines parties du site Web peuvent être affectées. Ces cookies ne stockent aucune information d’identification personnelle.
+### Liste des cookies
+Consent Leg.Interest checkbox label label checkbox label label checkbox label label
+- checkbox label label (nouvelle fenêtre)

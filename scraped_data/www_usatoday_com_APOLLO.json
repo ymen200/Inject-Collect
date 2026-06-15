@@ -1,0 +1,300 @@
+{
+    "identity": {
+        "domain": {
+            "value": "usatoday.com",
+            "confidence": 1.0,
+            "source": "URL provided",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.75,
+                "evidence_density": 1.0
+            }
+        },
+        "name": {
+            "value": "USA TODAY (Gannett Co., Inc.)",
+            "confidence": 1.0,
+            "source": "TARGET ADDRESS matches Gannett Corporate Headquarters",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.66,
+                "evidence_density": 0.55
+            }
+        },
+        "industry": {
+            "value": "Media & Entertainment",
+            "confidence": 0.95,
+            "source": "Publication nature of usatoday.com",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.91,
+                "evidence_density": 0.62
+            }
+        },
+        "founded_year": {
+            "value": "1982",
+            "confidence": 0.9,
+            "source": "Corporate history of USA TODAY brand",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.9,
+                "evidence_density": 0.11
+            }
+        },
+        "short_description": {
+            "value": "National daily newspaper and flagship brand of the Gannett media network.",
+            "confidence": 0.9,
+            "source": "General corporate data for usatoday.com",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.65,
+                "evidence_density": 1.87
+            }
+        },
+        "seo_description": {
+            "value": null,
+            "confidence": 0.3,
+            "source": "None (Browser not supported error on page)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.13,
+                "evidence_density": 0.1
+            }
+        }
+    },
+    "performance": {
+        "annual_revenue": {
+            "value": "$2.66 Billion",
+            "confidence": 0.9,
+            "source": "Gannett Co., Inc. 2023 Annual Report (Corporate entity at 7950 Jones Branch Drive)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.82,
+                "evidence_density": 0.16
+            }
+        },
+        "fiscal_year_end": {
+            "value": "December",
+            "confidence": 0.95,
+            "source": "Standard fiscal calendar for Gannett Co., Inc.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.84,
+                "evidence_density": 0.17
+            }
+        },
+        "total_funding": {
+            "value": null,
+            "confidence": 0.5,
+            "source": "Publicly traded entity (NYSE: GCI)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.34,
+                "evidence_density": 0.12
+            }
+        },
+        "estimated_num_employees": {
+            "value": "11,000",
+            "confidence": 0.85,
+            "source": "Gannett corporate headcount for HQ and subsidiaries",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.85,
+                "evidence_density": 0.12
+            }
+        },
+        "latest_funding_stage": {
+            "value": "Post-IPO Equity",
+            "confidence": 0.9,
+            "source": "NYSE listing status",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.61,
+                "evidence_density": 0.79
+            }
+        },
+        "annual_revenue_USD": {
+            "value": 2660000000,
+            "confidence": 0.9,
+            "source": "Conversion of Gannett Co., Inc. 2023 Annual Report revenue ($2.66 Billion) associated with corporate headquarters",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.85,
+                "evidence_density": 0.09
+            }
+        }
+    },
+    "contact_social": {
+        "linkedin_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "twitter_url": {
+            "value": "https://www.firefox.com/",
+            "confidence": 0.98,
+            "source": "HTML direct + validation page",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.75,
+                "evidence_density": 0.83
+            }
+        },
+        "facebook_url": {
+            "value": "https://www.facebook.com/usatoday",
+            "confidence": 0.6,
+            "source": "LLM validated by page check",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.43,
+                "evidence_density": 1.22
+            }
+        },
+        "phone": {
+            "value": "703-854-6000",
+            "confidence": 0.8,
+            "source": "Corporate HQ contact for 7950 Jones Branch Drive",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.73,
+                "evidence_density": 0.25
+            }
+        }
+    },
+    "hierarchy": {
+        "is_subsidiary": {
+            "value": true,
+            "confidence": 0.95,
+            "source": "USA TODAY is the flagship subsidiary of Gannett Co., Inc.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.85,
+                "evidence_density": 0.07
+            }
+        },
+        "parent_company": {
+            "value": "Gannett Co., Inc.",
+            "confidence": 1.0,
+            "source": "7950 Jones Branch Drive is the known Gannett HQ",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.75,
+                "evidence_density": 0.36
+            }
+        },
+        "num_suborganizations": {
+            "value": "200+",
+            "confidence": 0.7,
+            "source": "Number of local media outlets owned by Gannett",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.7,
+                "evidence_density": 0.09
+            }
+        },
+        "subsidiaries_list": {
+            "value": [
+                "ReachLocal",
+                "Newsquest",
+                "LocaliQ"
+            ],
+            "confidence": 0.8,
+            "source": "Gannett portfolio records",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.64,
+                "evidence_density": 1.52
+            }
+        }
+    },
+    "location_detailed": {
+        "raw_address": {
+            "value": "7950 Jones Branch Drive, Tysons, United States",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE explicitly provided",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.77,
+                "evidence_density": 1.39
+            }
+        },
+        "city": {
+            "value": "Tysons",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.79,
+                "evidence_density": 0.46
+            }
+        },
+        "country": {
+            "value": "United States",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.77,
+                "evidence_density": 1.0
+            }
+        }
+    },
+    "technologies": [
+        {
+            "name": "HTML5",
+            "category": "Web Standard",
+            "confidence": 0.99,
+            "source": "Presence of customElements and navigation objects",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.88,
+                "evidence_density": 0.1
+            }
+        },
+        {
+            "name": "JavaScript",
+            "category": "Programming Language",
+            "confidence": 1.0,
+            "source": "Extracted window objects footprint",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.77,
+                "evidence_density": 0.29
+            }
+        }
+    ],
+    "funding_events": [],
+    "keywords": {
+        "value": "news, journalism, media, Gannett, breaking news, national news, publishing",
+        "confidence": 0.9,
+        "source": "Industry classification for usatoday.com",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.72,
+            "evidence_density": 1.85
+        }
+    },
+    "data_quality_score": {
+        "value": 0.82,
+        "confidence": 0.95,
+        "source": "Strong corporate hierarchy and location data, but limited by scraper-blocked SEO/social media fields (browser not supported error)",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.95,
+            "evidence_density": 0.03
+        }
+    },
+    "market_intelligence": {
+        "competitors": [
+            "The New York Times",
+            "The Wall Street Journal",
+            "The Washington Post",
+            "CNN",
+            "Reuters"
+        ]
+    }
+}

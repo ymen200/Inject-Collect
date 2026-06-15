@@ -1,0 +1,343 @@
+{
+    "identity": {
+        "domain": {
+            "value": "unitedstatesbeverage.com",
+            "confidence": 1.0,
+            "source": "https://www.unitedstatesbeverage.com/",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.21,
+                "evidence_density": 0.65
+            }
+        },
+        "name": {
+            "value": "United States Beverage",
+            "confidence": 0.95,
+            "source": "Home - USBeverage",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.44,
+                "evidence_density": 1.29
+            }
+        },
+        "industry": {
+            "value": "Beverage Import and Distribution (Beer, Spirits, Ciders)",
+            "confidence": 0.9,
+            "source": "prominent importer of some of the world¹s leading beer brands, United States Beverage is currently the largest independent beer importer in the nation and seventh largest of all U.S. beer importers. U.S. Beverage has become one of America¹s leading comprehensive beverage companies, focusing on imports, U.S. craft beer and spirits, ciders, non-alcoholic and specialty beverages.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.9,
+                "evidence_density": 0.15
+            }
+        },
+        "founded_year": {
+            "value": "1997",
+            "confidence": 0.9,
+            "source": "Founded in 1997 and celebrating our 29th year",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.74,
+                "evidence_density": 0.09
+            }
+        },
+        "short_description": {
+            "value": "United States Beverage (USB) is a leading independent U.S. beer importer and one of America's comprehensive beverage companies. Founded in 1997, USB specializes in the sales, marketing, and distribution of international beer brands, domestic craft beers, spirits, ciders, and non-alcoholic specialty brands across the U.S. market.",
+            "confidence": 0.85,
+            "source": "Founded in 1997 and celebrating our 29th year as a prominent importer of some of the world¹s leading beer brands, United States Beverage is currently the largest independent beer importer in the nation and seventh largest of all U.S. beer importers. U.S. Beverage has become one of America¹s leading comprehensive beverage companies, focusing on imports, U.S. craft beer and spirits, ciders, non-alcoholic and specialty beverages.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.7,
+                "evidence_density": 0.77
+            }
+        },
+        "seo_description": {
+            "value": "United States Beverage (USB) is a prominent U.S. importer and distributor of international beer, domestic craft beer, spirits, and ciders. Explore our portfolio of premium brands and learn about our market leadership.",
+            "confidence": 0.8,
+            "source": "Synthesized from 'About USB' sections and website content",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.6,
+                "evidence_density": 3.81
+            }
+        }
+    },
+    "performance": {
+        "annual_revenue": {
+            "value": null,
+            "confidence": 0.2,
+            "source": "No specific annual revenue figure found for the targeted entity or global operations.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.11,
+                "evidence_density": 0.05
+            }
+        },
+        "fiscal_year_end": {
+            "value": null,
+            "confidence": 0.1,
+            "source": "No fiscal year end month mentioned in the provided text.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.03,
+                "evidence_density": 0.07
+            }
+        },
+        "total_funding": {
+            "value": null,
+            "confidence": 0.2,
+            "source": "No traditional funding rounds (e.g., Seed, Series A) mentioned. Acquisitions are not classified as funding events for the main company.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.14,
+                "evidence_density": 0.03
+            }
+        },
+        "estimated_num_employees": {
+            "value": null,
+            "confidence": 0.2,
+            "source": "No specific number of employees mentioned.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.03,
+                "evidence_density": 0.1
+            }
+        },
+        "latest_funding_stage": {
+            "value": null,
+            "confidence": 0.1,
+            "source": "No traditional funding stages mentioned.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.08,
+                "evidence_density": 0.1
+            }
+        },
+        "annual_revenue_USD": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "No financial data or revenue figures are disclosed in the provided website extracts or executive team profiles.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.07,
+                "evidence_density": 0.04
+            }
+        }
+    },
+    "contact_social": {
+        "linkedin_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "twitter_url": {
+            "value": "https://twitter.com/unitedstatesbev",
+            "confidence": 0.98,
+            "source": "HTML direct + validation page",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.73,
+                "evidence_density": 1.21
+            }
+        },
+        "facebook_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "phone": {
+            "value": "203.961.8215",
+            "confidence": 0.9,
+            "source": "To learn more about United States Beverage, call us at  203.961.8215",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.6,
+                "evidence_density": 0.18
+            }
+        }
+    },
+    "hierarchy": {
+        "is_subsidiary": {
+            "value": false,
+            "confidence": 0.8,
+            "source": "United States Beverage is currently the largest independent beer importer in the nation.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.71,
+                "evidence_density": 0.06
+            }
+        },
+        "parent_company": {
+            "value": null,
+            "confidence": 0.2,
+            "source": "No ultimate parent company is mentioned for United States Beverage itself.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.1,
+                "evidence_density": 0.05
+            }
+        },
+        "num_suborganizations": {
+            "value": 2,
+            "confidence": 0.8,
+            "source": "Fisch has overseen a period of significant expansion for USB, including the purchase of Uinta Brewing. Ken also serves as Vice President & General Manager of Gateway Beverage Group, an independent operating, logistics, and consulting company established by the leadership team behind United States Beverage.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.8,
+                "evidence_density": 0.0
+            }
+        },
+        "subsidiaries_list": {
+            "value": [
+                "Uinta Brewing",
+                "Gateway Beverage Group"
+            ],
+            "confidence": 0.8,
+            "source": "Fisch has overseen a period of significant expansion for USB, including the purchase of Uinta Brewing. Ken also serves as Vice President & General Manager of Gateway Beverage Group, an independent operating, logistics, and consulting company established by the leadership team behind United States Beverage.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.7,
+                "evidence_density": 0.14
+            }
+        }
+    },
+    "location_detailed": {
+        "raw_address": {
+            "value": "700 Canal St, Stamford, United States",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE : 700 Canal St, Stamford, United States",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.18,
+                "evidence_density": 0.7
+            }
+        },
+        "city": {
+            "value": "Stamford",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE : 700 Canal St, Stamford, United States",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.74,
+                "evidence_density": 0.15
+            }
+        },
+        "country": {
+            "value": "United States",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE : 700 Canal St, Stamford, United States",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.61,
+                "evidence_density": 0.25
+            }
+        }
+    },
+    "technologies": [
+        {
+            "name": "Apache",
+            "category": "Web Server",
+            "confidence": 0.99,
+            "source": "server: Apache",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.39,
+                "evidence_density": 0.43
+            }
+        },
+        {
+            "name": "WordPress",
+            "category": "CMS",
+            "confidence": 0.99,
+            "source": "rel=\"https://api.w.org/\", wp-*, WordPress (REGEX MATCH)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.71,
+                "evidence_density": 0.16
+            }
+        },
+        {
+            "name": "Yoast SEO",
+            "category": "SEO Plugin",
+            "confidence": 0.95,
+            "source": "yoast-*",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.32,
+                "evidence_density": 1.29
+            }
+        },
+        {
+            "name": "WPBakery Page Builder",
+            "category": "Page Builder",
+            "confidence": 0.95,
+            "source": "wpb-*, vc_row-*, vc_col-*, vc_column-*",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.71,
+                "evidence_density": 0.55
+            }
+        },
+        {
+            "name": "Cornerstone",
+            "category": "Page Builder",
+            "confidence": 0.8,
+            "source": "cornerstone-*, x-*",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.04,
+                "evidence_density": 0.61
+            }
+        },
+        {
+            "name": "Slider Revolution",
+            "category": "Slider Plugin",
+            "confidence": 0.9,
+            "source": "rs-*, revslider-*",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.55,
+                "evidence_density": 1.0
+            }
+        }
+    ],
+    "funding_events": [],
+    "keywords": {
+        "value": "beverage, beer, spirits, ciders, importer, distribution, marketing, craft beer, international brands, non-alcoholic, U.S. market",
+        "confidence": 0.85,
+        "source": "Site content, 'About USB' sections, and news releases",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.61,
+            "evidence_density": 2.42
+        }
+    },
+    "data_quality_score": {
+        "value": 0.68,
+        "confidence": 0.95,
+        "source": "The profile contains high-confidence identity, hierarchy, and technology data, but is missing critical performance metrics including revenue and employee count.",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.94,
+            "evidence_density": 0.03
+        }
+    },
+    "market_intelligence": {
+        "competitors": [
+            "Constellation Brands",
+            "Heineken USA",
+            "Total Beverage Solution",
+            "Deutsch Family Wine & Spirits",
+            "MHW, Ltd."
+        ]
+    }
+}

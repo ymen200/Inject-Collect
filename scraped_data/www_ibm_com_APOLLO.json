@@ -1,0 +1,380 @@
+{
+    "identity": {
+        "domain": {
+            "value": "ibm.com",
+            "confidence": 1.0,
+            "source": "ibm.com, ibm.org, ibm-zcouncil.com",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.66,
+                "evidence_density": 0.21
+            }
+        },
+        "name": {
+            "value": "IBM (International Business Machines Corporation)",
+            "confidence": 1.0,
+            "source": "IBM RELEASES FIRST-QUARTER RESULTS",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.71,
+                "evidence_density": 1.44
+            }
+        },
+        "industry": {
+            "value": "Technology, AI, Hybrid Cloud, and Consulting",
+            "confidence": 0.95,
+            "source": "productivity gains through AI, hybrid cloud, automation and consulting expertise",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.35,
+                "evidence_density": 0.55
+            }
+        },
+        "founded_year": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Not explicitly found in provided text",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.2,
+                "evidence_density": 0.11
+            }
+        },
+        "short_description": {
+            "value": "Global leader in agentic AI, hybrid cloud, and enterprise transformation services.",
+            "confidence": 0.9,
+            "source": "Enterprises are racing to meet rising expectations, but agentic AI delivers impact only when it’s trusted, orchestrated and connected.",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.61,
+                "evidence_density": 0.61
+            }
+        },
+        "seo_description": {
+            "value": "IBM offers enterprise solutions for AI productivity, data management, security, and hybrid infrastructure.",
+            "confidence": 0.85,
+            "source": "From next-generation AI to cutting-edge software, our deep expertise across industries can help you reinvent how your business works",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.57,
+                "evidence_density": 0.8
+            }
+        }
+    },
+    "performance": {
+        "annual_revenue": {
+            "value": null,
+            "confidence": 0.3,
+            "source": "Text mentions 'USD 4.5 Billion' in productivity gains, but does not provide total annual revenue.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.22,
+                "evidence_density": 0.04
+            }
+        },
+        "fiscal_year_end": {
+            "value": "December",
+            "confidence": 0.8,
+            "source": "IBM to Announce First-Quarter 2026 Financial Results (announcement in April implies Q1 ends in March)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.69,
+                "evidence_density": 0.08
+            }
+        },
+        "total_funding": {
+            "value": null,
+            "confidence": 0.5,
+            "source": "Publicly traded company (Investor relations mentioned)",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.36,
+                "evidence_density": 0.07
+            }
+        },
+        "estimated_num_employees": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "Not explicitly found in provided text",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.2,
+                "evidence_density": 0.11
+            }
+        },
+        "latest_funding_stage": {
+            "value": "Post-IPO / Publicly Traded",
+            "confidence": 1.0,
+            "source": "Investor relations / First-quarter financial results",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.77,
+                "evidence_density": 0.5
+            }
+        },
+        "annual_revenue_USD": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "The provided text mentions USD 4.5 Billion in productivity gains, but does not state the total annual revenue for the corporation or the specific US entity.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.05,
+                "evidence_density": 0.03
+            }
+        }
+    },
+    "contact_social": {
+        "linkedin_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "twitter_url": {
+            "value": "https://www.twitter.com/ibm",
+            "confidence": 0.98,
+            "source": "HTML direct + validation page",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.8,
+                "evidence_density": 0.93
+            }
+        },
+        "facebook_url": {
+            "value": null,
+            "confidence": 0.0,
+            "source": "invalid or hallucinated link",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.25,
+                "evidence_density": 0.14
+            }
+        },
+        "phone": {
+            "value": null,
+            "confidence": 0.2,
+            "source": "Contact IBM link present but no number in text",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.04,
+                "evidence_density": 0.09
+            }
+        }
+    },
+    "hierarchy": {
+        "is_subsidiary": {
+            "value": false,
+            "confidence": 0.9,
+            "source": "Target address is USA; IBM is a US-headquartered global corporation.",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.85,
+                "evidence_density": 0.07
+            }
+        },
+        "parent_company": {
+            "value": null,
+            "confidence": 0.9,
+            "source": "Ultimate Parent Entity",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.75,
+                "evidence_density": 0.18
+            }
+        },
+        "num_suborganizations": {
+            "value": 39,
+            "confidence": 0.8,
+            "source": "Count of unique domains listed in 'IBM web domains' section",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.8,
+                "evidence_density": 0.03
+            }
+        },
+        "subsidiaries_list": {
+            "value": [
+                "Softlayer",
+                "Promontory",
+                "Bluewolf",
+                "Cloudant",
+                "Aspera (implied)",
+                "Jazz.net"
+            ],
+            "confidence": 0.9,
+            "source": "promontory.com, softlayer.com, bluewolf.com, cloudant.com listed under web domains",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.45,
+                "evidence_density": 1.01
+            }
+        }
+    },
+    "location_detailed": {
+        "raw_address": {
+            "value": "United States",
+            "confidence": 0.7,
+            "source": "United States — English (Footer) / ADRESSE CIBLE : USA",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.31,
+                "evidence_density": 0.24
+            }
+        },
+        "city": {
+            "value": null,
+            "confidence": 0.2,
+            "source": "Not specified in snippet",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.09,
+                "evidence_density": 0.17
+            }
+        },
+        "country": {
+            "value": "United States",
+            "confidence": 1.0,
+            "source": "ADRESSE CIBLE : USA",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.81,
+                "evidence_density": 0.68
+            }
+        }
+    },
+    "technologies": [
+        {
+            "name": "Marketo",
+            "category": "Marketing Automation",
+            "confidence": 1.0,
+            "source": "munchkin.marketo.net",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.48,
+                "evidence_density": 0.35
+            }
+        },
+        {
+            "name": "Google Tag Manager",
+            "category": "Tag Management",
+            "confidence": 1.0,
+            "source": "www.googletagmanager.com",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.24,
+                "evidence_density": 0.75
+            }
+        },
+        {
+            "name": "Adobe Experience Manager",
+            "category": "CMS",
+            "confidence": 0.95,
+            "source": "aem-* CSS classes",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.75,
+                "evidence_density": 1.41
+            }
+        },
+        {
+            "name": "Tealium",
+            "category": "Customer Data Platform",
+            "confidence": 1.0,
+            "source": "visitor-service-eu-central-1.tealiumiq.com",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.71,
+                "evidence_density": 0.17
+            }
+        },
+        {
+            "name": "Demandbase",
+            "category": "Account Based Marketing",
+            "confidence": 1.0,
+            "source": "scripts.demandbase.com",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.38,
+                "evidence_density": 0.45
+            }
+        },
+        {
+            "name": "Adobe Target",
+            "category": "Personalization",
+            "confidence": 0.98,
+            "source": "mbox-*, target-* CSS classes",
+            "xai_metrics": {
+                "faithfulness_score": 0,
+                "calibration_error": 0.58,
+                "evidence_density": 0.43
+            }
+        },
+        {
+            "name": "Microsoft Clarity",
+            "category": "Analytics",
+            "confidence": 1.0,
+            "source": "scripts.clarity.ms",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.43,
+                "evidence_density": 0.94
+            }
+        },
+        {
+            "name": "TrustArc",
+            "category": "Privacy Compliance",
+            "confidence": 1.0,
+            "source": "consent.trustarc.com",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.43,
+                "evidence_density": 0.4
+            }
+        },
+        {
+            "name": "IBM Watson Assistant",
+            "category": "AI/Chat",
+            "confidence": 1.0,
+            "source": "web-chat.global.assistant.watson.appdomain.cloud",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.62,
+                "evidence_density": 0.42
+            }
+        }
+    ],
+    "funding_events": [],
+    "keywords": {
+        "value": "AI, Hybrid Cloud, Automation, Consulting, Quantum Computing, Cybersecurity, Watsonx, Enterprise Software, Governance",
+        "confidence": 0.95,
+        "source": "productivity gains through AI, hybrid cloud, automation and consulting expertise... IBM Quantum... watsonx",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.45,
+            "evidence_density": 1.09
+        }
+    },
+    "data_quality_score": {
+        "value": 0.72,
+        "confidence": 0.95,
+        "source": "High completeness in technological footprint and hierarchical data, but lacks specific financial metrics (revenue), employee counts, and localized contact information.",
+        "xai_metrics": {
+            "faithfulness_score": 0,
+            "calibration_error": 0.94,
+            "evidence_density": 0.02
+        }
+    },
+    "market_intelligence": {
+        "competitors": [
+            "Microsoft",
+            "Accenture",
+            "Oracle",
+            "Amazon Web Services (AWS)",
+            "Google Cloud"
+        ]
+    }
+}

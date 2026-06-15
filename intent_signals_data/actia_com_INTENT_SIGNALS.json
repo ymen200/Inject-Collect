@@ -1,0 +1,147 @@
+{
+    "intent_summary": {
+        "hiring_dynamic": {
+            "value": "High",
+            "confidence": 0.9,
+            "source": "ACTIA Aerospace engage un investissement industriel structurant avec l’ouverture d’un nouveau site à Toulouse.",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.86,
+                "evidence_density": 0.04
+            }
+        },
+        "growth_signals_detected": {
+            "value": "ACTIA Aerospace renforce son positionnement en tant qu’acteur industriel de référence, capable de proposer une réponse complète, flexible et maîtrisée aux exigences du secteur.",
+            "confidence": 0.8,
+            "source": "Dans un environnement marqué par la fragmentation des chaînes de production électronique et par des enjeux croissants de souveraineté industrielle, ACTIA Aerospace entend ainsi renforcer son positionnement en tant qu’acteur industriel de référence, capable de proposer une réponse complète, flexible et maîtrisée aux exigences du secteur.",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.31,
+                "evidence_density": 0.52
+            }
+        }
+    },
+    "job_offers": [],
+    "news_articles": [
+        {
+            "title": {
+                "value": "ACTIA Aerospace recrute des profils expérimentés",
+                "confidence": 0.9,
+                "source": "ACTIA Aerospace recrute des profils expérimentés",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "date": {
+                "value": "28 mai 2026",
+                "confidence": 0.8,
+                "source": "28 mai 2026",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.2,
+                    "evidence_density": 1.0
+                }
+            },
+            "summary": {
+                "value": "Dans un contexte d’évolution rapide des marchés aéronautiques et spatiaux, ACTIA Aerospace engage un investissement industriel structurant avec l’ouverture d’un nouveau site à Toulouse.",
+                "confidence": 0.8,
+                "source": "Dans un contexte d’évolution rapide des marchés aéronautiques et spatiaux, ACTIA Aerospace engage un...",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.8
+                }
+            }
+        },
+        {
+            "title": {
+                "value": "ACTIA Aerospace se rendra à EUROSATORY",
+                "confidence": 0.9,
+                "source": "ACTIA Aerospace se rendra à EUROSATORY",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "date": {
+                "value": "27 mai 2026",
+                "confidence": 0.8,
+                "source": "27 mai 2026",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.2,
+                    "evidence_density": 1.0
+                }
+            },
+            "summary": {
+                "value": "ACTIA Aerospace sera présent à EUROSATORY 2026, rendez-vous international majeur de la défense, pour...",
+                "confidence": 0.8,
+                "source": "ACTIA Aerospace sera présent à EUROSATORY 2026, rendez-vous international majeur de la défense, pour...",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.2,
+                    "evidence_density": 1.0
+                }
+            }
+        },
+        {
+            "title": {
+                "value": "Busworld Turkey : répondre aux nouvelles attentes des OEM",
+                "confidence": 0.9,
+                "source": "Busworld Turkey : répondre aux nouvelles attentes des OEM",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "date": {
+                "value": "20 mai 2026",
+                "confidence": 0.8,
+                "source": "20 mai 2026",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.2,
+                    "evidence_density": 1.0
+                }
+            },
+            "summary": {
+                "value": "Dans le bus et le car, ACTIA se positionne aujourd’hui comme un architecte de plateformes véhicules...",
+                "confidence": 0.8,
+                "source": "Dans le bus et le car, ACTIA se positionne aujourd’hui comme un architecte de plateformes véhicules...",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.2,
+                    "evidence_density": 1.0
+                }
+            }
+        }
+    ],
+    "strategic_events": [
+        {
+            "type": {
+                "value": "Investissement industriel",
+                "confidence": 0.9,
+                "source": "ACTIA Aerospace engage un investissement industriel structurant avec l’ouverture d’un nouveau site à Toulouse.",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.53,
+                    "evidence_density": 0.23
+                }
+            },
+            "description": {
+                "value": "ACTIA Aerospace renforce son positionnement en tant qu’acteur industriel de référence, capable de proposer une réponse complète, flexible et maîtrisée aux exigences du secteur.",
+                "confidence": 0.8,
+                "source": "Dans un environnement marqué par la fragmentation des chaînes de production électronique et par des enjeux croissants de souveraineté industrielle, ACTIA Aerospace entend ainsi renforcer son positionnement en tant qu’acteur industriel de référence, capable de proposer une réponse complète, flexible et maîtrisée aux exigences du secteur.",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.31,
+                    "evidence_density": 0.52
+                }
+            }
+        }
+    ]
+}

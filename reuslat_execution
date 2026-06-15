@@ -1,0 +1,928 @@
+                  }
+                ]
+              },
+              "social_profiles": {
+                "professional_network": {
+                  "id": 38256,
+                  "url": "https://www.linkedin.com/company/vermeg",
+                  "handle": "vermeg"
+                }
+              },
+              "specialties": [
+                "Insurance Solutions and Banking Solutions"
+              ],
+              "industry": {
+                "main_industry": "IT Services and IT Consulting"
+              }
+            },
+            "start_at": "2017-02-01T00:00:00Z",
+            "end_at": "2020-04-01T00:00:00Z"
+          },
+          {
+            "title": "Chef de projet - Ing\u00e9nieur d\u00e9veloppement logiciels .NET",
+            "seniority": "Head",
+            "company": {
+              "id": "",
+              "name": "Business Component Design - CEGIDE Tunisia",
+              "domain": "",
+              "description": "",
+              "year_founded": 0,
+              "headcount": 0,
+              "headcount_range": "",
+              "company_type": "",
+              "locations": {
+                "headquarters": {},
+                "offices": null
+              },
+              "social_profiles": {},
+              "specialties": [],
+              "industry": {
+                "main_industry": ""
+              }
+            },
+            "start_at": "2015-01-01T00:00:00Z",
+            "end_at": "2017-01-01T00:00:00Z"
+          },
+          {
+            "title": "Team Leader - Ing\u00e9nieur d\u00e9veloppement logiciels .NET",
+            "seniority": "Senior",
+            "company": {
+              "id": "",
+              "name": "Dedalus",
+              "domain": "",
+              "description": "",
+              "year_founded": 0,
+              "headcount": 0,
+              "headcount_range": "",
+              "company_type": "",
+              "locations": {
+                "headquarters": {},
+                "offices": null
+              },
+              "social_profiles": {},
+              "specialties": [],
+              "industry": {
+                "main_industry": ""
+              }
+            },
+            "start_at": "2013-01-01T00:00:00Z",
+            "end_at": "2014-12-01T00:00:00Z"
+          },
+          {
+            "title": "Ing\u00e9nieur d\u00e9veloppement logiciels .NET",
+            "seniority": "Unknown",
+            "company": {
+              "id": "",
+              "name": "Novative",
+              "domain": "",
+              "description": "",
+              "year_founded": 0,
+              "headcount": 0,
+              "headcount_range": "",
+              "company_type": "",
+              "locations": {
+                "headquarters": {},
+                "offices": null
+              },
+              "social_profiles": {},
+              "specialties": [],
+              "industry": {
+                "main_industry": ""
+              }
+            },
+            "start_at": "2010-03-01T00:00:00Z",
+            "end_at": "2012-11-01T00:00:00Z"
+          }
+        ]
+      },
+      "social_profiles": {
+        "professional_network": {
+          "id": 567558159,
+          "url": "https://www.linkedin.com/in/zied-chedly-0130a813a",
+          "handle": "zied-chedly-0130a813a",
+          "connection_count": 992
+        }
+      },
+      "educations": [
+        {
+          "school_name": "\u00c9cole pr\u00e9paratoire des \u00e9tudes d'ing\u00e9nieur - Math\u00e9matiques et Physiques",
+          "degree": "Premier Cycle Universitaire - Math\u00e9matique Physique",
+          "start_at": "2004-01-01T00:00:00Z",
+          "end_at": "2006-01-01T00:00:00Z"
+        },
+        {
+          "school_name": "ENSI - Ecole Nationale des Sciences de l'Informatique",
+          "degree": "Dipl\u00f4me d'ing\u00e9nieur",
+          "start_at": "2006-01-01T00:00:00Z",
+          "end_at": "2009-01-01T00:00:00Z"
+        },
+        {
+          "school_name": "ENSI - Ecole Nationale des Sciences de l'Informatique",
+          "degree": "Master en informatique",
+          "start_at": "2010-01-01T00:00:00Z",
+          "end_at": "2010-01-01T00:00:00Z"
+        },
+        {
+          "school_name": "Esprit School of Business",
+          "degree": "Executive MBA",
+          "start_at": "2022-09-01T00:00:00Z",
+          "end_at": "2023-10-01T00:00:00Z"
+        }
+      ],
+      "skills": [
+        "API REST",
+        "Architecture de solution",
+        "C#",
+        "Curseur AI",
+        "DevForce",
+        "D\u00e9veloppement de logiciel",
+        "D\u00e9veloppement d\u2019API",
+        "Entity Framework",
+        "Feuille de route de produit",
+        "FinTech",
+        "Gestion de projet",
+        "Gestion d\u2019\u00e9quipe",
+        "Git",
+        "JIRA",
+        "Java",
+        "JavaScript",
+        "L'IA g\u00e9n\u00e9rative pour les d\u00e9veloppeurs Web",
+        "Microsoft Office",
+        "Oracle Database",
+        "PostgreSQL",
+        "R\u00e9solution de probl\u00e8mes",
+        "SQL",
+        "UML",
+        "XML",
+        "dotnet",
+        "jQuery",
+        "plsql"
+      ]
+    },
+    {
+      "id": "cd13a470-492c-5814-9c85-e1df72bf2681",
+      "full_name": "Helmi Saad",
+      "first_name": "Helmi",
+      "last_name": "Saad",
+      "location": {
+        "country": "Tunisia",
+        "country_code": "TN",
+        "city": "\u062a\u0648\u0646\u0633",
+        "region": "\u062a\u0648\u0646\u0633"
+      },
+      "employment": {
+        "current": {
+          "title": "Software Developer",
+          "description": "-Developed and optimized a Low-Code/No-Code platform, increasing \nusability and enhancing business functionality.\n-Supported the implementation of a banking consultant app to manage \nclient dossiers for credit applications, streamlining workflows.\n-Worked with cross-functional teams to ship projects on time, ensuring \nclear documentation and maintainable code.\n-Boosted unit test coverage on multiple projects packages enhancing code reliability.",
+          "seniority": "Unknown",
+          "company": {
+            "id": "2289f031-f445-5181-9db7-f827665156d8",
+            "name": "Vermeg for Banking & Insurance Software",
+            "domain": "vermeg.com",
+            "description": "Vermeg is a leading provider of specialized software solutions for the financial services industry. With over 30 years of expertise, VERMEG is covering three main market segments in financial services: Banking, Capital Markets, and Insurance.\n\nWe serve over 160 global banks, including 23 central banks, major commercial and investment banks, as well as CSDs and CCPs. Our expertise in collateral management, optimization, and post-trade services helps institutions navigate compliance, streamline operations, and reduce risk.\n\nWe are proud to be the first choice worldwide for central banks, providing them with comprehensive solutions in collateral management, cash management, and settlement. Our goal is to empower financial institutions to navigate a dynamic market, stand out in their sectors, and deliver lasting positive impact.",
+            "year_founded": 0,
+            "headcount": 2105,
+            "headcount_range": "1001-5000",
+            "company_type": "Privately Held",
+            "locations": {
+              "headquarters": {
+                "line1": "Strawinskylaan 411 (WTC, Tower A, 4th floor)",
+                "line2": "AMSTERDAM, 1077 XX, NL",
+                "region": "Vaud",
+                "city": "Servion",
+                "country": "Switzerland",
+                "country_code": "CH"
+              },
+              "offices": [
+                {
+                  "line1": "2 Chifley Sq",
+                  "line2": "Level 29 Chifley Tower Sydney, New South Wales 2000, AU"
+                },
+                {
+                  "line1": "Avenue des Arts 6-9",
+                  "line2": "Saint-Josse-ten-Noode, Brussels Region 1210, BE"
+                },
+                {
+                  "line1": "Suffolk Street Queensway",
+                  "line2": "Level 17 Alpha Tower Birmingham, England B1 1TT, GB"
+                },
+                {
+                  "line1": "8-10, Avenue de l'arche",
+                  "line2": "Courbevoie, \u00cele-de-France 92400, FR"
+                },
+                {
+                  "line1": "Unit 901, 9th Floor, Harcourt House, 39 Gloucester Road Wanchai",
+                  "line2": "Wan chai, 999077, HK"
+                },
+                {
+                  "line1": "52, Boulevard Marcel Cahen",
+                  "line2": "Luxembourg, L-1311, LU"
+                },
+                {
+                  "line1": "17 Bevis Marks",
+                  "line2": "3rd floor Aldgate, England EC3A 7LN, GB"
+                },
+                {
+                  "line1": "Paseo de la Reforma 296",
+                  "line2": "Tlatelolco, Mexico City 06600, MX"
+                },
+                {
+                  "line1": "205 Lexington Ave",
+                  "line2": "5th Floor New York, NY 10016, US"
+                },
+                {
+                  "line1": "World Trade Tower, 500 Guang Dong Road",
+                  "line2": "15th Floor Shanghai, 200001, CN"
+                },
+                {
+                  "line1": "112 Robinson Rd #11-03",
+                  "line2": "Singapore, 068902, SG"
+                },
+                {
+                  "line1": "Paseo de la Castellana, 141",
+                  "line2": "Madrid, Community of Madrid 28046, ES"
+                },
+                {
+                  "line1": "Hibiya Central Building 1-2-9 Nishi Shimbashi Minato-ku",
+                  "line2": "Minato, Tokyo 105-0003, JP"
+                },
+                {
+                  "line1": "Avenida das Na\u00e7\u00f5es Unidas 04578",
+                  "line2": "12901 \u2013 12 andar Brooklin Novo, S\u00e3o Paulo 04578-910, BR"
+                },
+                {
+                  "line1": "Rue du Lac Biwa, Les Berges du Lac",
+                  "line2": "Tunis, 1053, TN"
+                }
+              ]
+            },
+            "social_profiles": {
+              "professional_network": {
+                "id": 38256,
+                "url": "https://www.linkedin.com/company/vermeg",
+                "handle": "vermeg"
+              }
+            },
+            "specialties": [
+              "Insurance Solutions and Banking Solutions"
+            ],
+            "industry": {
+              "main_industry": "IT Services and IT Consulting"
+            }
+          },
+          "is_current": true,
+          "start_at": "2022-10-01T00:00:00Z",
+          "job_functions": [
+            {
+              "function": "Software",
+              "sub_function": "Software Engineering"
+            }
+          ]
+        },
+        "all": [
+          {
+            "title": "Software Developer",
+            "description": "-Developed and optimized a Low-Code/No-Code platform, increasing \nusability and enhancing business functionality.\n-Supported the implementation of a banking consultant app to manage \nclient dossiers for credit applications, streamlining workflows.\n-Worked with cross-functional teams to ship projects on time, ensuring \nclear documentation and maintainable code.\n-Boosted unit test coverage on multiple projects packages enhancing code reliability.",
+            "seniority": "Unknown",
+            "company": {
+              "id": "2289f031-f445-5181-9db7-f827665156d8",
+              "name": "Vermeg for Banking & Insurance Software",
+              "domain": "vermeg.com",
+              "description": "Vermeg is a leading provider of specialized software solutions for the financial services industry. With over 30 years of expertise, VERMEG is covering three main market segments in financial services: Banking, Capital Markets, and Insurance.\n\nWe serve over 160 global banks, including 23 central banks, major commercial and investment banks, as well as CSDs and CCPs. Our expertise in collateral management, optimization, and post-trade services helps institutions navigate compliance, streamline operations, and reduce risk.\n\nWe are proud to be the first choice worldwide for central banks, providing them with comprehensive solutions in collateral management, cash management, and settlement. Our goal is to empower financial institutions to navigate a dynamic market, stand out in their sectors, and deliver lasting positive impact.",
+              "year_founded": 0,
+              "headcount": 2105,
+              "headcount_range": "1001-5000",
+              "company_type": "Privately Held",
+              "locations": {
+                "headquarters": {
+                  "line1": "Strawinskylaan 411 (WTC, Tower A, 4th floor)",
+                  "line2": "AMSTERDAM, 1077 XX, NL",
+                  "region": "Vaud",
+                  "city": "Servion",
+                  "country": "Switzerland",
+                  "country_code": "CH"
+                },
+                "offices": [
+                  {
+                    "line1": "2 Chifley Sq",
+                    "line2": "Level 29 Chifley Tower Sydney, New South Wales 2000, AU"
+                  },
+                  {
+                    "line1": "Avenue des Arts 6-9",
+                    "line2": "Saint-Josse-ten-Noode, Brussels Region 1210, BE"
+                  },
+                  {
+                    "line1": "Suffolk Street Queensway",
+                    "line2": "Level 17 Alpha Tower Birmingham, England B1 1TT, GB"
+                  },
+                  {
+                    "line1": "8-10, Avenue de l'arche",
+                    "line2": "Courbevoie, \u00cele-de-France 92400, FR"
+                  },
+                  {
+                    "line1": "Unit 901, 9th Floor, Harcourt House, 39 Gloucester Road Wanchai",
+                    "line2": "Wan chai, 999077, HK"
+                  },
+                  {
+                    "line1": "52, Boulevard Marcel Cahen",
+                    "line2": "Luxembourg, L-1311, LU"
+                  },
+                  {
+                    "line1": "17 Bevis Marks",
+                    "line2": "3rd floor Aldgate, England EC3A 7LN, GB"
+                  },
+                  {
+                    "line1": "Paseo de la Reforma 296",
+                    "line2": "Tlatelolco, Mexico City 06600, MX"
+                  },
+                  {
+                    "line1": "205 Lexington Ave",
+                    "line2": "5th Floor New York, NY 10016, US"
+                  },
+                  {
+                    "line1": "World Trade Tower, 500 Guang Dong Road",
+                    "line2": "15th Floor Shanghai, 200001, CN"
+                  },
+                  {
+                    "line1": "112 Robinson Rd #11-03",
+                    "line2": "Singapore, 068902, SG"
+                  },
+                  {
+                    "line1": "Paseo de la Castellana, 141",
+                    "line2": "Madrid, Community of Madrid 28046, ES"
+                  },
+                  {
+                    "line1": "Hibiya Central Building 1-2-9 Nishi Shimbashi Minato-ku",
+                    "line2": "Minato, Tokyo 105-0003, JP"
+                  },
+                  {
+                    "line1": "Avenida das Na\u00e7\u00f5es Unidas 04578",
+                    "line2": "12901 \u2013 12 andar Brooklin Novo, S\u00e3o Paulo 04578-910, BR"
+                  },
+                  {
+                    "line1": "Rue du Lac Biwa, Les Berges du Lac",
+                    "line2": "Tunis, 1053, TN"
+                  }
+                ]
+              },
+              "social_profiles": {
+                "professional_network": {
+                  "id": 38256,
+                  "url": "https://www.linkedin.com/company/vermeg",
+                  "handle": "vermeg"
+                }
+              },
+              "specialties": [
+                "Insurance Solutions and Banking Solutions"
+              ],
+              "industry": {
+                "main_industry": "IT Services and IT Consulting"
+              }
+            },
+            "is_current": true,
+            "start_at": "2022-10-01T00:00:00Z",
+            "job_functions": [
+              {
+                "function": "Software",
+                "sub_function": "Software Engineering"
+              }
+            ]
+          },
+          {
+            "title": "Full-stack Developer",
+            "description": "Automatisation of timesheets so each employee can manage their working time effectively",
+            "seniority": "Unknown",
+            "company": {
+              "id": "b3391246-c4ae-53d2-a0b4-065599f04c3d",
+              "name": "UIB - Groupe Soci\u00e9t\u00e9 G\u00e9n\u00e9rale",
+              "domain": "uib.com.tn",
+              "description": "Cr\u00e9\u00e9e en 1964, l'UIB est un acteur incontournable du paysage bancaire tunisien.\nSon mod\u00e8le est celui d'une banque universelle, dont la vocation est d'offrir une gamme compl\u00e8te de services \u00e0 tout type de client\u00e8le :\n\nParticuliers, Professionnels, PME, Grandes Entreprises, Institutionnels.\n\nAnim\u00e9e d'une puissante dynamique de croissance, l'UIB ne cesse de renforcer son r\u00e9seau commercial avec plus de 130 agences pr\u00e9sentes sur l'ensemble du territoire tunisien, assurant une bonne couverture des zones urbanis\u00e9es.\nPrivatis\u00e9e en 2002 avec le rachat d'une partie de son capital par le Groupe Soci\u00e9t\u00e9 G\u00e9n\u00e9rale, l'UIB s'appuie sur l'ensemble des comp\u00e9tences du groupe pour apporter les conseils et solutions les plus adapt\u00e9es aux besoins de sa client\u00e8le.\n\nL'UIB offre \u00e0 l'ensemble de sa client\u00e8le une gamme compl\u00e8te de produits et de services dans les m\u00e9tiers d'investissement et de march\u00e9s, ceux de la gestion d'actifs et de portefeuilles, ainsi que dans les activit\u00e9s de recouvrement.\n\nFiliales de l'UIB\n\nInternational SICAR - IS\nL'international SICAR, filiale de l'UIB, est une soci\u00e9t\u00e9 d'investissement \u00e0 capital risque (SICAR) qui propose son expertise en mati\u00e8re de prises de participation au sein d'entreprises pour le compte de tiers en vue de les r\u00e9troc\u00e9der \u00e0 terme. Cr\u00e9\u00e9e en 1999 et r\u00e9gie par la loi n\u00b0 88-92 du 02/08/1988 relative aux soci\u00e9t\u00e9s d'investissement, son capital de 5 MD est d\u00e9tenu \u00e0 hauteur de 34% par l'UIB.\n\nUIB Finance\nUIB Finance, filiale de l'UIB, est une soci\u00e9t\u00e9 d'interm\u00e9diation en bourse, qui propose son expertise en mati\u00e8re de gestion de portefeuille, de conseil ainsi que de gestion d'Actifs. Cr\u00e9\u00e9e le 14/11/1995 dans le cadre de la loi 94-117 relative \u00e0 la r\u00e9forme du march\u00e9 financier, son capital de 1,094 MD, est d\u00e9tenu \u00e0 hauteur de 99.84% par l'UIB.",
+              "year_founded": 1964,
+              "headcount": 1345,
+              "headcount_range": "1001-5000",
+              "company_type": "Public Company",
+              "locations": {
+                "headquarters": {
+                  "line1": "Tunis",
+                  "line2": "Rue du Lac Turkana, Tunis, Les berges du lac , Tunisie 1053, TN",
+                  "region": "\u062a\u0648\u0646\u0633",
+                  "city": "\u062a\u0648\u0646\u0633",
+                  "country": "Tunisia",
+                  "country_code": "TN"
+                },
+                "offices": []
+              },
+              "social_profiles": {
+                "professional_network": {
+                  "id": 22320627,
+                  "url": "https://www.linkedin.com/company/uib",
+                  "handle": "uib",
+                  "connection_count": 57668
+                }
+              },
+              "specialties": [],
+              "industry": {
+                "main_industry": "Banking"
+              }
+            },
+            "start_at": "2022-02-01T00:00:00Z",
+            "end_at": "2022-06-01T00:00:00Z",
+            "job_functions": [
+              {
+                "function": "Software",
+                "sub_function": "Fullstack Engineering"
+              }
+            ]
+          },
+          {
+            "title": "Symfony Developer",
+            "description": "A website where customers can rent bikes on specific dates for a period of time according to specific places and circuits.",
+            "seniority": "Unknown",
+            "company": {
+              "id": "1ceac344-efb6-509a-8f26-66efdfa22eba",
+              "name": "SoftSquare IT",
+              "domain": "softsquareit.com",
+              "description": "Notre agence allie les atouts d'une Web Agency au service de votre communication num\u00e9rique, et d'une soci\u00e9t\u00e9 de services informatiques pour vos projets de d\u00e9veloppement Internet.\nSp\u00e9cialis\u00e9e dans la cr\u00e9ation de site internet, conception de site web sur mesure, l'agence softsquareit vous assure la conception, le d\u00e9veloppement et la promotion de votre site internet.",
+              "year_founded": 2014,
+              "headcount": 5,
+              "headcount_range": "2-10",
+              "company_type": "Privately Held",
+              "locations": {
+                "headquarters": {
+                  "line1": "Cyber Parc Djerba Houmt Souk",
+                  "line2": "Djerba, 4180, TN",
+                  "region": "\u062a\u0648\u0646\u0633",
+                  "city": "\u062a\u0648\u0646\u0633",
+                  "country": "Tunisia",
+                  "country_code": "TN"
+                },
+                "offices": []
+              },
+              "social_profiles": {
+                "professional_network": {
+                  "id": 10931626,
+                  "url": "https://www.linkedin.com/company/softsquareit",
+                  "handle": "softsquareit"
+                }
+              },
+              "specialties": [
+                "Web-design",
+                "Web-marketing",
+                "E-commerce",
+                "E-commerce",
+                "Conception graphique",
+                "R\u00e9f\u00e9rencement",
+                "and E-Tourisme"
+              ],
+              "industry": {
+                "main_industry": "Software Development"
+              }
+            },
+            "start_at": "2021-07-01T00:00:00Z",
+            "end_at": "2021-08-01T00:00:00Z",
+            "job_functions": [
+              {
+                "function": "Software",
+                "sub_function": "Backend Engineering"
+              }
+            ]
+          }
+        ]
+      },
+      "social_profiles": {
+        "professional_network": {
+          "id": 885993613,
+          "url": "https://www.linkedin.com/in/helmi-saad",
+          "handle": "helmi-saad",
+          "connection_count": 847
+        }
+      },
+      "educations": [
+        {
+          "school_name": "Lyc\u00e9e Ibn Aarafa",
+          "degree": "High School Diploma",
+          "start_at": "2015-01-01T00:00:00Z",
+          "end_at": "2019-01-01T00:00:00Z"
+        },
+        {
+          "school_name": "ISIMM",
+          "degree": "Bachelor's degree",
+          "start_at": "2019-01-01T00:00:00Z",
+          "end_at": "2022-01-01T00:00:00Z"
+        },
+        {
+          "school_name": "Universit\u00e9 Sesame",
+          "degree": "Engineer's degree",
+          "start_at": "2022-01-01T00:00:00Z",
+          "end_at": "2026-01-01T00:00:00Z"
+        }
+      ],
+      "languages": [
+        {
+          "language": "arabic",
+          "proficiency": "NATIVE_OR_BILINGUAL"
+        },
+        {
+          "language": "english",
+          "proficiency": "FULL_PROFESSIONAL"
+        },
+        {
+          "language": "french",
+          "proficiency": "FULL_PROFESSIONAL"
+        }
+      ],
+      "skills": [
+        "Anglais",
+        "Back-End Web Development",
+        "Cascading Style Sheets (CSS)",
+        "D\u00e9veloppement web",
+        "Engineering",
+        "English",
+        "Front-End Development",
+        "Front-end Coding",
+        "Gestion de projet",
+        "HTML",
+        "Hibernate",
+        "Java",
+        "JavaScript",
+        "Kubernetes",
+        "Maven",
+        "Mockito",
+        "MongoDB",
+        "MySQL",
+        "React.js",
+        "Redux.js",
+        "SQL",
+        "Software Development",
+        "Spring Boot",
+        "Symfony",
+        "Symfony Framework",
+        "Unit Testing",
+        "Veggo",
+        "Web Development",
+        "cloud",
+        "docker",
+        "mongo"
+      ]
+    },
+    {
+      "id": "80f60c6d-b6be-5362-9fc8-c7c6994cf26d",
+      "full_name": "Ghassen Tmimi",
+      "first_name": "Ghassen",
+      "last_name": "Tmimi",
+      "location": {
+        "country": "Tunisia",
+        "country_code": "TN",
+        "region": "\u0648\u0644\u0627\u064a\u0629 \u0623\u0631\u064a\u0627\u0646\u0629"
+      },
+      "employment": {
+        "current": {
+          "title": "Software Developer",
+          "description": "- Collaborate on the Bank of Canada project, developing and maintaining key software components to enhance financial operations and security within the banking sector.\n- Design, implement, and optimize code for banking applications, ensuring compliance with rigorous standards and delivering robust, secure solutions.\n- Work closely with business analysts and quality assurance teams to refine requirements, validate technical specifications, and support seamless integration of new features.\n- Participate in continuous improvement by automating tasks, refining processes, and conducting code reviews to promote high standards and efficient workflows.",
+          "seniority": "Unknown",
+          "company": {
+            "id": "2289f031-f445-5181-9db7-f827665156d8",
+            "name": "Vermeg for Banking & Insurance Software",
+            "domain": "vermeg.com",
+            "description": "Vermeg is a leading provider of specialized software solutions for the financial services industry. With over 30 years of expertise, VERMEG is covering three main market segments in financial services: Banking, Capital Markets, and Insurance.\n\nWe serve over 160 global banks, including 23 central banks, major commercial and investment banks, as well as CSDs and CCPs. Our expertise in collateral management, optimization, and post-trade services helps institutions navigate compliance, streamline operations, and reduce risk.\n\nWe are proud to be the first choice worldwide for central banks, providing them with comprehensive solutions in collateral management, cash management, and settlement. Our goal is to empower financial institutions to navigate a dynamic market, stand out in their sectors, and deliver lasting positive impact.",
+            "year_founded": 0,
+            "headcount": 2105,
+            "headcount_range": "1001-5000",
+            "company_type": "Privately Held",
+            "locations": {
+              "headquarters": {
+                "line1": "Strawinskylaan 411 (WTC, Tower A, 4th floor)",
+                "line2": "AMSTERDAM, 1077 XX, NL",
+                "region": "Vaud",
+                "city": "Servion",
+                "country": "Switzerland",
+                "country_code": "CH"
+              },
+              "offices": [
+                {
+                  "line1": "2 Chifley Sq",
+                  "line2": "Level 29 Chifley Tower Sydney, New South Wales 2000, AU"
+                },
+                {
+                  "line1": "Avenue des Arts 6-9",
+                  "line2": "Saint-Josse-ten-Noode, Brussels Region 1210, BE"
+                },
+                {
+                  "line1": "Suffolk Street Queensway",
+                  "line2": "Level 17 Alpha Tower Birmingham, England B1 1TT, GB"
+                },
+                {
+                  "line1": "8-10, Avenue de l'arche",
+                  "line2": "Courbevoie, \u00cele-de-France 92400, FR"
+                },
+                {
+                  "line1": "Unit 901, 9th Floor, Harcourt House, 39 Gloucester Road Wanchai",
+                  "line2": "Wan chai, 999077, HK"
+                },
+                {
+                  "line1": "52, Boulevard Marcel Cahen",
+                  "line2": "Luxembourg, L-1311, LU"
+                },
+                {
+                  "line1": "17 Bevis Marks",
+                  "line2": "3rd floor Aldgate, England EC3A 7LN, GB"
+                },
+                {
+                  "line1": "Paseo de la Reforma 296",
+                  "line2": "Tlatelolco, Mexico City 06600, MX"
+                },
+                {
+                  "line1": "205 Lexington Ave",
+                  "line2": "5th Floor New York, NY 10016, US"
+                },
+                {
+                  "line1": "World Trade Tower, 500 Guang Dong Road",
+                  "line2": "15th Floor Shanghai, 200001, CN"
+                },
+                {
+                  "line1": "112 Robinson Rd #11-03",
+                  "line2": "Singapore, 068902, SG"
+                },
+                {
+                  "line1": "Paseo de la Castellana, 141",
+                  "line2": "Madrid, Community of Madrid 28046, ES"
+                },
+                {
+                  "line1": "Hibiya Central Building 1-2-9 Nishi Shimbashi Minato-ku",
+                  "line2": "Minato, Tokyo 105-0003, JP"
+                },
+                {
+                  "line1": "Avenida das Na\u00e7\u00f5es Unidas 04578",
+                  "line2": "12901 \u2013 12 andar Brooklin Novo, S\u00e3o Paulo 04578-910, BR"
+                },
+                {
+                  "line1": "Rue du Lac Biwa, Les Berges du Lac",
+                  "line2": "Tunis, 1053, TN"
+                }
+              ]
+            },
+            "social_profiles": {
+              "professional_network": {
+                "id": 38256,
+                "url": "https://www.linkedin.com/company/vermeg",
+                "handle": "vermeg"
+              }
+            },
+            "specialties": [
+              "Insurance Solutions and Banking Solutions"
+            ],
+            "industry": {
+              "main_industry": "IT Services and IT Consulting"
+            }
+          },
+          "is_current": true,
+          "start_at": "2023-10-01T00:00:00Z",
+          "job_functions": [
+            {
+              "function": "Software",
+              "sub_function": "Software Engineering"
+            }
+          ]
+        },
+        "all": [
+          {
+            "title": "Software Developer",
+            "description": "- Collaborate on the Bank of Canada project, developing and maintaining key software components to enhance financial operations and security within the banking sector.\n- Design, implement, and optimize code for banking applications, ensuring compliance with rigorous standards and delivering robust, secure solutions.\n- Work closely with business analysts and quality assurance teams to refine requirements, validate technical specifications, and support seamless integration of new features.\n- Participate in continuous improvement by automating tasks, refining processes, and conducting code reviews to promote high standards and efficient workflows.",
+            "seniority": "Unknown",
+            "company": {
+              "id": "2289f031-f445-5181-9db7-f827665156d8",
+              "name": "Vermeg for Banking & Insurance Software",
+              "domain": "vermeg.com",
+              "description": "Vermeg is a leading provider of specialized software solutions for the financial services industry. With over 30 years of expertise, VERMEG is covering three main market segments in financial services: Banking, Capital Markets, and Insurance.\n\nWe serve over 160 global banks, including 23 central banks, major commercial and investment banks, as well as CSDs and CCPs. Our expertise in collateral management, optimization, and post-trade services helps institutions navigate compliance, streamline operations, and reduce risk.\n\nWe are proud to be the first choice worldwide for central banks, providing them with comprehensive solutions in collateral management, cash management, and settlement. Our goal is to empower financial institutions to navigate a dynamic market, stand out in their sectors, and deliver lasting positive impact.",
+              "year_founded": 0,
+              "headcount": 2105,
+              "headcount_range": "1001-5000",
+              "company_type": "Privately Held",
+              "locations": {
+                "headquarters": {
+                  "line1": "Strawinskylaan 411 (WTC, Tower A, 4th floor)",
+                  "line2": "AMSTERDAM, 1077 XX, NL",
+                  "region": "Vaud",
+                  "city": "Servion",
+                  "country": "Switzerland",
+                  "country_code": "CH"
+                },
+                "offices": [
+                  {
+                    "line1": "2 Chifley Sq",
+                    "line2": "Level 29 Chifley Tower Sydney, New South Wales 2000, AU"
+                  },
+                  {
+                    "line1": "Avenue des Arts 6-9",
+                    "line2": "Saint-Josse-ten-Noode, Brussels Region 1210, BE"
+                  },
+                  {
+                    "line1": "Suffolk Street Queensway",
+                    "line2": "Level 17 Alpha Tower Birmingham, England B1 1TT, GB"
+                  },
+                  {
+                    "line1": "8-10, Avenue de l'arche",
+                    "line2": "Courbevoie, \u00cele-de-France 92400, FR"
+                  },
+                  {
+                    "line1": "Unit 901, 9th Floor, Harcourt House, 39 Gloucester Road Wanchai",
+                    "line2": "Wan chai, 999077, HK"
+                  },
+                  {
+                    "line1": "52, Boulevard Marcel Cahen",
+                    "line2": "Luxembourg, L-1311, LU"
+                  },
+                  {
+                    "line1": "17 Bevis Marks",
+                    "line2": "3rd floor Aldgate, England EC3A 7LN, GB"
+                  },
+                  {
+                    "line1": "Paseo de la Reforma 296",
+                    "line2": "Tlatelolco, Mexico City 06600, MX"
+                  },
+                  {
+                    "line1": "205 Lexington Ave",
+                    "line2": "5th Floor New York, NY 10016, US"
+                  },
+                  {
+                    "line1": "World Trade Tower, 500 Guang Dong Road",
+                    "line2": "15th Floor Shanghai, 200001, CN"
+                  },
+                  {
+                    "line1": "112 Robinson Rd #11-03",
+                    "line2": "Singapore, 068902, SG"
+                  },
+                  {
+                    "line1": "Paseo de la Castellana, 141",
+                    "line2": "Madrid, Community of Madrid 28046, ES"
+                  },
+                  {
+                    "line1": "Hibiya Central Building 1-2-9 Nishi Shimbashi Minato-ku",
+                    "line2": "Minato, Tokyo 105-0003, JP"
+                  },
+                  {
+                    "line1": "Avenida das Na\u00e7\u00f5es Unidas 04578",
+                    "line2": "12901 \u2013 12 andar Brooklin Novo, S\u00e3o Paulo 04578-910, BR"
+                  },
+                  {
+                    "line1": "Rue du Lac Biwa, Les Berges du Lac",
+                    "line2": "Tunis, 1053, TN"
+                  }
+                ]
+              },
+              "social_profiles": {
+                "professional_network": {
+                  "id": 38256,
+                  "url": "https://www.linkedin.com/company/vermeg",
+                  "handle": "vermeg"
+                }
+              },
+              "specialties": [
+                "Insurance Solutions and Banking Solutions"
+              ],
+              "industry": {
+                "main_industry": "IT Services and IT Consulting"
+              }
+            },
+            "is_current": true,
+            "start_at": "2023-10-01T00:00:00Z",
+            "job_functions": [
+              {
+                "function": "Software",
+                "sub_function": "Software Engineering"
+              }
+            ]
+          },
+          {
+            "title": "Intern",
+            "description": "Designing and Implementing an E\u2011learning MMO gaming platform that provides an engaging and\ninteractive environment for students to learn in, using c#, javascript, php.",
+            "seniority": "Intern",
+            "company": {
+              "id": "b79285b1-65fa-5af8-8a9d-3c6b57a38234",
+              "name": "WAZOLAB",
+              "domain": "wazolab.fr",
+              "description": "Nous pouvons vous \u00eatre utiles si vous vous lancez dans un projet de transformation digitale.\nNotre m\u00e9tier est de mettre en place des solutions digitales aux enjeux de transformation digitale des entreprises :\n1- Le Marketing Digital pour travailler ensemble votre image de marque sur le Net et r\u00e9ussir \u00e0 mieux comprendre votre cible\n2- Le Management par le Digital pour mieux structurer vos \u00e9quipes, automatiser certains process et d\u00e9l\u00e9guer certaines t\u00e2ches routini\u00e8res \u00e0 des \"robots\" qui peuvent s'av\u00e9rer assez intelligents.\n3- L'Apprentissage Digital qui est le pilier de toute transformation digitale : Mise en place de plateforme LMS, ing\u00e9nierie p\u00e9dagogique, cr\u00e9ation et/ou transformation de contenus, voire aussi l'animation de plateformes d'apprentissage en ligne.\n\nDepuis plus de 5 ans, nous accompagnons nos clients dans la conception et le d\u00e9ploiement de plateformes LMS pour r\u00e9pondre \u00e0 des enjeux vari\u00e9s :\n- Le Onboarding ou la facilitation de l'int\u00e9gration de nouveaux collaborateurs\n- La r\u00e9tention des talents en leurs proposant des parcours d'apprentissage en phase avec leurs plans de carri\u00e8res\n- La communication interne et la diffusion \u00e0 grande \u00e9chelle d'informations pertinentes sur la strat\u00e9gie de l'entreprise\n- La cr\u00e9ation d'une dynamique concurrentielle entre vos collaborateurs \u00e0 travers des parcours d'apprentissage en mode \"Challenge\"\n- R\u00e9-imaginer la mont\u00e9e en comp\u00e9tence de vos \u00e9quipes sous forme d'activit\u00e9s d'apprentissage Gamifi\u00e9es (Scores, d\u00e9blocage de badges, LeaderBoard, ...)\n\nLa mission que nous nous avons donn\u00e9e est de mettre nos comp\u00e9tences et notre savoir-faire au service d\u2019une exp\u00e9rience d\u2019apprentissage agr\u00e9able et efficace, tout en optimisant vos budgets de digitalisation.\n\nPour vous apporter cette valeur ajout\u00e9e, WAZOLAB s'appuie sur une \u00e9quipe de consultants qui r\u00e9pondent \u00e0 des niveaux d'exigences assez \u00e9lev\u00e9s en termes de qualit\u00e9, d'engagement, de veille technologique et d'innovation.",
+              "year_founded": 2011,
+              "headcount": 42,
+              "headcount_range": "11-50",
+              "company_type": "Privately Held",
+              "locations": {
+                "headquarters": {
+                  "line1": "29, Route de Lattes",
+                  "line2": "P\u00e9rols, Occitanie 34470, FR",
+                  "region": "H\u00e9rault",
+                  "city": "P\u00e9rols",
+                  "country": "France",
+                  "country_code": "FR"
+                },
+                "offices": []
+              },
+              "social_profiles": {
+                "professional_network": {
+                  "id": 13027886,
+                  "url": "https://www.linkedin.com/company/wazolab",
+                  "handle": "wazolab",
+                  "connection_count": 1720
+                }
+              },
+              "specialties": [],
+              "industry": {
+                "main_industry": "IT Services and IT Consulting"
+              }
+            },
+            "start_at": "2023-02-01T00:00:00Z",
+            "end_at": "2023-06-01T00:00:00Z",
+            "job_functions": [
+              {
+                "function": "Not Employed",
+                "sub_function": "Student"
+              }
+            ]
+          },
+          {
+            "title": "Global Virtual Intern",
+            "description": "implementing a learning platform that helps companies create a learning program on RadicalX and\nsuccessfully hire a team on a contract basis using ReactJS and NodeJS",
+            "seniority": "Intern",
+            "company": {
+              "id": "f9eff41c-b81d-5a98-b097-b82f3ca7b058",
+              "name": "Reality AI Lab",
+              "domain": "realityai.tech",
+              "description": "At the Reality AI for Social Good Lab, we\u2019re dedicated to leveraging AI responsibly.  Our core mission is to democratize AI technology, making it a catalyst for education, social mobility, and equitable progress across global communities.",
+              "year_founded": 0,
+              "headcount": 279,
+              "headcount_range": "501-1000",
+              "company_type": "Privately Held",
+              "locations": {
+                "headquarters": {
+                  "line1": "447 Broadway",
+                  "line2": "New York, New York 10013, US",
+                  "region": "New York",
+                  "city": "New York",
+                  "country": "United States",
+                  "country_code": "US"
+                },
+                "offices": []
+              },
+              "social_profiles": {
+                "professional_network": {
+                  "id": 11784315,
+                  "url": "https://www.linkedin.com/company/reality-ai-lab",
+                  "handle": "reality-ai-lab",
+                  "connection_count": 115522
+                }
+              },
+              "specialties": [
+                "Experiential Learning",
+                "Future of Work",
+                "and Generative AI"
+              ],
+              "industry": {
+                "main_industry": "Software Development"
+              }
+            },
+            "start_at": "2022-09-01T00:00:00Z",
+            "end_at": "2023-01-01T00:00:00Z"
+          }
+        ]
+      },
+      "social_profiles": {
+        "professional_network": {
+          "id": 1025151596,
+          "url": "https://www.linkedin.com/in/ghassentmimi",
+          "handle": "ghassentmimi",
+          "connection_count": 702
+        }
+      },
+      "educations": [
+        {
+          "school_name": "Higher Institute of Computer Science - Tunisia ISI",
+          "start_at": "2021-01-01T00:00:00Z",
+          "end_at": "2023-01-01T00:00:00Z"
+        },
+        {
+          "school_name": "Ecole Sup\u00e9rieure Priv\u00e9e d'Ing\u00e9nierie et de Technologies - ESPRIT",
+          "degree": "Engineer's degree",
+          "start_at": "2023-09-01T00:00:00Z",
+          "end_at": "2027-09-01T00:00:00Z"
+        }
+      ],
+      "skills": [
+        "Angular",
+        "C (Programming Language)",
+        "English",
+        "Java",
+        "Python (Programming Language)",
+        "React.js",
+        "Spring Boot"
+      ]
+    }
+  ],
+  "metadata": {
+    "total": 1177,
+    "credits": 0,
+    "offset": 0,
+    "search_after": "WzM0LjIxMDY4LCI4MGY2MGM2ZC1iNmJlLTUzNjItOWZjOC1jN2M2OTk0Y2YyNmQiXQ=="
+  }
+}
+--------------------------------
+ℹ️ Le processus s'arrête car la recherche n'a rien renvoyé.

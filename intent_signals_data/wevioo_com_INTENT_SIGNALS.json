@@ -1,0 +1,340 @@
+{
+    "intent_summary": {
+        "hiring_dynamic": {
+            "value": "High",
+            "confidence": 0.9,
+            "source": "Nous sommes toujours à la recherche de talents passionnés pour repousser les limites du possible.",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.86,
+                "evidence_density": 0.04
+            }
+        },
+        "growth_signals_detected": {
+            "value": "Expansion de l'équipe et développement de nouveaux projets",
+            "confidence": 0.8,
+            "source": "Nous accompagnons chaque talent dans son développement personnel et professionnel.",
+            "xai_metrics": {
+                "faithfulness_score": 1,
+                "calibration_error": 0.37,
+                "evidence_density": 0.71
+            }
+        }
+    },
+    "job_offers": [
+        {
+            "title": {
+                "value": "Product Owner",
+                "confidence": 0.9,
+                "source": "Product Owner",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "location": {
+                "value": "Tunis",
+                "confidence": 0.9,
+                "source": "Tunis",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "department": {
+                "value": "Ingénierie des systèmes embarqués",
+                "confidence": 0.8,
+                "source": "Ingénierie des systèmes embarqués",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.2,
+                    "evidence_density": 1.0
+                }
+            }
+        },
+        {
+            "title": {
+                "value": "Consultant AMOA bancaire confirmé",
+                "confidence": 0.9,
+                "source": "Consultant AMOA bancaire confirmé",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "location": {
+                "value": "Tunis",
+                "confidence": 0.9,
+                "source": "Tunis",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "department": {
+                "value": "Ingénierie logicielle",
+                "confidence": 0.8,
+                "source": "Ingénierie logicielle",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.2,
+                    "evidence_density": 1.0
+                }
+            }
+        },
+        {
+            "title": {
+                "value": "Ingénieur Data science/IA Confirmé",
+                "confidence": 0.9,
+                "source": "Ingénieur Data science/IA Confirmé",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "location": {
+                "value": "Tunis",
+                "confidence": 0.9,
+                "source": "Tunis",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "department": {
+                "value": "Consulting",
+                "confidence": 0.8,
+                "source": "Consulting",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.2,
+                    "evidence_density": 1.0
+                }
+            }
+        },
+        {
+            "title": {
+                "value": "Consultant en management",
+                "confidence": 0.9,
+                "source": "Consultant en management",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "location": {
+                "value": "Tunis",
+                "confidence": 0.9,
+                "source": "Tunis",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "department": {
+                "value": "Business development",
+                "confidence": 0.8,
+                "source": "Business development",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.2,
+                    "evidence_density": 1.0
+                }
+            }
+        },
+        {
+            "title": {
+                "value": "Ingénieur Cognos confirmé",
+                "confidence": 0.9,
+                "source": "Ingénieur Cognos confirmé",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "location": {
+                "value": "Tunis",
+                "confidence": 0.9,
+                "source": "Tunis",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "department": {
+                "value": "Systèmes et réseaux",
+                "confidence": 0.8,
+                "source": "Systèmes et réseaux",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.2,
+                    "evidence_density": 1.0
+                }
+            }
+        }
+    ],
+    "news_articles": [
+        {
+            "title": {
+                "value": "Comment l’IA transforme la souscription en assurance et accélère la croissance des assureurs",
+                "confidence": 0.9,
+                "source": "Comment l’IA transforme la souscription en assurance et accélère la croissance des assureurs",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "date": {
+                "value": "6 avril, 2026",
+                "confidence": 0.8,
+                "source": "6 avril, 2026",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.2,
+                    "evidence_density": 1.0
+                }
+            },
+            "summary": {
+                "value": "Actualités",
+                "confidence": 0.7,
+                "source": "Actualités",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.3,
+                    "evidence_density": 1.0
+                }
+            }
+        },
+        {
+            "title": {
+                "value": "L’IA générative au service de la relation client : hyperpersonnalisation et gestion optimisée",
+                "confidence": 0.9,
+                "source": "L’IA générative au service de la relation client : hyperpersonnalisation et gestion optimisée",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "date": {
+                "value": "2 avril, 2026",
+                "confidence": 0.8,
+                "source": "2 avril, 2026",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.2,
+                    "evidence_density": 1.0
+                }
+            },
+            "summary": {
+                "value": "Actualités",
+                "confidence": 0.7,
+                "source": "Actualités",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.3,
+                    "evidence_density": 1.0
+                }
+            }
+        },
+        {
+            "title": {
+                "value": "Le Low-Code au service de l’assurance : innovation, rapidité et optimisation des coûts",
+                "confidence": 0.9,
+                "source": "Le Low-Code au service de l’assurance : innovation, rapidité et optimisation des coûts",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "date": {
+                "value": "26 mars, 2026",
+                "confidence": 0.8,
+                "source": "26 mars, 2026",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.2,
+                    "evidence_density": 1.0
+                }
+            },
+            "summary": {
+                "value": "Actualités",
+                "confidence": 0.7,
+                "source": "Actualités",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.3,
+                    "evidence_density": 1.0
+                }
+            }
+        },
+        {
+            "title": {
+                "value": "Low-Code et IA : accélérer le développement d’applications web et mobiles pour l’assurance",
+                "confidence": 0.9,
+                "source": "Low-Code et IA : accélérer le développement d’applications web et mobiles pour l’assurance",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.1,
+                    "evidence_density": 1.0
+                }
+            },
+            "date": {
+                "value": "19 mars, 2026",
+                "confidence": 0.8,
+                "source": "19 mars, 2026",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.2,
+                    "evidence_density": 1.0
+                }
+            },
+            "summary": {
+                "value": "Actualités",
+                "confidence": 0.7,
+                "source": "Actualités",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.3,
+                    "evidence_density": 1.0
+                }
+            }
+        }
+    ],
+    "strategic_events": [
+        {
+            "type": {
+                "value": "Partenariat",
+                "confidence": 0.8,
+                "source": "Nous sommes toujours à la recherche de talents passionnés pour repousser les limites du possible.",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.69,
+                    "evidence_density": 0.11
+                }
+            },
+            "description": {
+                "value": "Expansion de l'équipe et développement de nouveaux projets",
+                "confidence": 0.7,
+                "source": "Nous accompagnons chaque talent dans son développement personnel et professionnel.",
+                "xai_metrics": {
+                    "faithfulness_score": 1,
+                    "calibration_error": 0.27,
+                    "evidence_density": 0.71
+                }
+            }
+        }
+    ]
+}
